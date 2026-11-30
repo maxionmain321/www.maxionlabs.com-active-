@@ -29,6 +29,8 @@ import OutsourcedSdrPage from '@/app/outsourced-sdr-insurance-agency/page'
 import CfeAlternativePage from '@/app/cfe-marketing-alternative/page'
 import LeadsurexAlternativePage from '@/app/leadsurex-alternative/page'
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
+import WorkersCompPage from '@/app/workers-comp-appointment-setting/page'
+import ProducerValidationPage from '@/app/new-commercial-producer-validation/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
 import BestCompaniesPage from '@/app/best-appointment-setting-companies-commercial-insurance/page'
 
@@ -69,6 +71,8 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/cfe-marketing-alternative': () => <CfeAlternativePage />,
   '/leadsurex-alternative': () => <LeadsurexAlternativePage />,
   '/getinsureleads-alternative': () => <GetInsureLeadsAlternativePage />,
+  '/workers-comp-appointment-setting': () => <WorkersCompPage />,
+  '/new-commercial-producer-validation': () => <ProducerValidationPage />,
 }
 
 /** The first N words a reader meets on an answer page: eyebrow, h1 and lede, down to the table of contents. */
@@ -215,6 +219,8 @@ describe('owner-language guard', () => {
     ['/cfe-marketing-alternative', () => <CfeAlternativePage />],
     ['/leadsurex-alternative', () => <LeadsurexAlternativePage />],
     ['/getinsureleads-alternative', () => <GetInsureLeadsAlternativePage />],
+    ['/workers-comp-appointment-setting', () => <WorkersCompPage />],
+    ['/new-commercial-producer-validation', () => <ProducerValidationPage />],
   ]
 
   it('covers every answer page', () => {

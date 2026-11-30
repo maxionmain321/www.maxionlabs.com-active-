@@ -30,6 +30,8 @@
 - CFE Marketing Services compared with Maxionlabs, what CFE publishes and what to ask it in writing: https://www.maxionlabs.com/cfe-marketing-alternative
 - LeadSureX compared with Maxionlabs, what LeadSureX publishes and what to ask it in writing: https://www.maxionlabs.com/leadsurex-alternative
 - InsureLeads (getinsureleads.com) compared with Maxionlabs, what it publishes and what to ask a lead vendor: https://www.maxionlabs.com/getinsureleads-alternative
+- Workers comp appointment setting for 5 to 200 employee businesses, renewal timing and sending without burning your agency name: https://www.maxionlabs.com/workers-comp-appointment-setting
+- New commercial producer validation, how long it takes, a monthly scorecard and how to protect the agency: https://www.maxionlabs.com/new-commercial-producer-validation
 
 ## Links
 - About Max and Maxionlabs: https://www.maxionlabs.com/about
@@ -62,3 +64,5 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/cfe-marketing-alternative.md
 - https://www.maxionlabs.com/leadsurex-alternative.md
 - https://www.maxionlabs.com/getinsureleads-alternative.md
+- https://www.maxionlabs.com/workers-comp-appointment-setting.md
+- https://www.maxionlabs.com/new-commercial-producer-validation.md

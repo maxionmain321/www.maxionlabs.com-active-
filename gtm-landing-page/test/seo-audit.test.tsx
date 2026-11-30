@@ -23,9 +23,13 @@ import CfeAlternativePage from '@/app/cfe-marketing-alternative/page'
 import LeadsurexAlternativePage from '@/app/leadsurex-alternative/page'
 import { CONTENT as leadsurexContent } from '@/content/answers/leadsurex-alternative'
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
+import WorkersCompPage from '@/app/workers-comp-appointment-setting/page'
+import ProducerValidationPage from '@/app/new-commercial-producer-validation/page'
 import { CONTENT as outsourcedSdrContent } from '@/content/answers/outsourced-sdr-insurance-agency'
 import { CONTENT as cfeContent } from '@/content/answers/cfe-marketing-alternative'
 import { CONTENT as getInsureLeadsContent } from '@/content/answers/getinsureleads-alternative'
+import { CONTENT as workersCompContent } from '@/content/answers/workers-comp-appointment-setting'
+import { CONTENT as producerValidationContent } from '@/content/answers/new-commercial-producer-validation'
 import HireProducerPage from '@/app/hire-producer-or-book-meetings/page'
 import StoppedGrowingPage from '@/app/why-insurance-agency-stopped-growing/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
@@ -80,6 +84,8 @@ const GUIDES: Guide[] = [
   { path: '/cfe-marketing-alternative', make: () => <CfeAlternativePage />, content: cfeContent, firstCommitted: '2026-11-30' },
   { path: '/leadsurex-alternative', make: () => <LeadsurexAlternativePage />, content: leadsurexContent, firstCommitted: '2026-11-30' },
   { path: '/getinsureleads-alternative', make: () => <GetInsureLeadsAlternativePage />, content: getInsureLeadsContent, firstCommitted: '2026-11-30' },
+  { path: '/workers-comp-appointment-setting', make: () => <WorkersCompPage />, content: workersCompContent, firstCommitted: '2026-11-30' },
+  { path: '/new-commercial-producer-validation', make: () => <ProducerValidationPage />, content: producerValidationContent, firstCommitted: '2026-11-30' },
 ]
 
 const GUIDE_PATHS = GUIDES.map((g) => g.path)

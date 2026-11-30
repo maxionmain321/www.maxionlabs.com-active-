@@ -12,6 +12,8 @@ import { PAGE as outsourcedSdr } from '@/content/answers/outsourced-sdr-insuranc
 import { PAGE as cfeAlternative } from '@/content/answers/cfe-marketing-alternative'
 import { PAGE as leadsurexAlternative } from '@/content/answers/leadsurex-alternative'
 import { PAGE as getInsureLeadsAlternative } from '@/content/answers/getinsureleads-alternative'
+import { PAGE as workersComp } from '@/content/answers/workers-comp-appointment-setting'
+import { PAGE as producerValidation } from '@/content/answers/new-commercial-producer-validation'
 import { PRICING_PAGE } from '@/content/answers/pricing'
 import { RESULTS_HUB, caseStudyPages } from '@/content/case-studies'
 
@@ -56,7 +58,7 @@ export const STATIC_PAGES: SitePage[] = [
 ]
 
 /** Answer pages own their metadata in content/answers/<route>.tsx; listed here in priority order. */
-export const ANSWER_PAGES: SitePage[] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative]
+export const ANSWER_PAGES: SitePage[] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation]
 
 /** The /results hub first, then one row per case study, from the same data the pages render. */
 export const RESULTS_PAGES: SitePage[] = [RESULTS_HUB, ...caseStudyPages()]

@@ -460,6 +460,44 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     },
     page: '/getinsureleads-alternative',
   },
+  {
+    query: 'workers comp appointment setting',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check zero-citation question 2026-11-30, owner-worded call question: "how do I get workers comp appointments with 5 to 200 employee businesses without hurting my agency relationships"; ChatGPT-search answers cited many different domains, none ours, run file _system/data/ai-visibility/runs-calls.csv). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. The 2026-11-30 AI answers cited state regulators, trade associations and carriers (insurance.ca.gov, content.naic.org, pianational.org, ffvamutual.com), so the reader is an agency owner or a producer; the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/workers-comp-appointment-setting',
+  },
+  {
+    query: 'new commercial producer validation',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check zero-citation question 2026-11-30, owner-worded call question: "how long does a new commercial insurance producer take to validate and how do I protect the draw"; ChatGPT-search answers cited many different domains, none ours, run file _system/data/ai-visibility/runs-calls.csv). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. The 2026-11-30 AI answers cited a mix of carrier blogs, state regulators and law sites (pieinsurance.com, nipr.com, ldi.la.gov, law.counselstack.com), so the reader may be an owner or a producer; the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/new-commercial-producer-validation',
+  },
 ]
 
 /** A query has evidence when Google autocomplete returned it (or an extension of it) or Ahrefs puts it in a bucket. */
@@ -486,6 +524,10 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   '/cfe-marketing-alternative',
   '/leadsurex-alternative',
   '/getinsureleads-alternative',
+  // AI-check zero-citation question 2026-11-30: ChatGPT-search answers cited 9 and 8 different domains for these owner questions
+  // (3 answers each) and never us. No Google autocomplete or volume measured for either wording.
+  '/workers-comp-appointment-setting',
+  '/new-commercial-producer-validation',
 ]
 
 /**
