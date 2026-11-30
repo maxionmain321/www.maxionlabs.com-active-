@@ -64,7 +64,7 @@ const MEETING_TERMS: Term[] = [
     id: 'qualified-appointment',
     term: 'Qualified appointment',
     definition:
-      'A meeting that clears four conditions you write down before anything sends: above your floor, a need now or inside 3 months, your counties and carriers, and the owner or signer in the room. Miss one and it does not count. On this site I say qualified sales meeting, and it means the same thing.',
+      'A qualified appointment is a meeting that clears four conditions you write down before anything sends: above your floor, a need now or inside 3 months, your counties and carriers, and the owner or signer in the room. Miss one and it does not count. On this site I say qualified sales meeting, and it means the same thing.',
     href: '/pricing#qualified',
     label: 'the four conditions in writing',
   },
@@ -72,7 +72,7 @@ const MEETING_TERMS: Term[] = [
     id: 'premium-floor',
     term: 'Premium floor',
     definition:
-      'The smallest account you will spend a producer hour on. Say $25,000 in premium, or 20 enrolled lives for a benefits shop. The floor is yours, not ours, and a meeting under it does not count.',
+      'Your premium floor is the smallest account you will spend a producer hour on. Say $25,000 in premium, or 20 enrolled lives for a benefits shop. The floor is yours, not ours, and a meeting under it does not count.',
     href: '/why-insurance-agency-stopped-growing#the-check',
     label: 'the calendar-and-book check',
   },
@@ -80,7 +80,7 @@ const MEETING_TERMS: Term[] = [
     id: 'appetite',
     term: 'Appetite',
     definition:
-      'The kinds of business your carriers will actually write, in the counties you work. A prospect your markets will not touch is worth nothing, whatever the premium. It is one of the four conditions on a qualified sales meeting.',
+      'Appetite is the kinds of business your carriers will actually write, in the counties you work. A prospect your markets will not touch is worth nothing, whatever the premium. It is one of the four conditions on a qualified sales meeting.',
     href: '/commercial-insurance-appointment-setting#what-counts',
     label: 'what counts as a meeting',
   },
@@ -88,7 +88,7 @@ const MEETING_TERMS: Term[] = [
     id: 'decision-maker',
     term: 'Decision maker',
     definition:
-      'The owner, or whoever signs the policy. A meeting with someone who has to go ask somebody else is not qualified. Owners on my calls tell me they close a lot better once the decision maker is in the room.',
+      'The decision maker is the owner, or whoever signs the policy. A meeting with someone who has to go ask somebody else is not qualified. Owners on my calls tell me they close a lot better once the decision maker is in the room.',
     href: '/pricing#producer',
     label: 'what better meetings do to your close rate',
   },
@@ -104,7 +104,7 @@ const MEETING_TERMS: Term[] = [
     id: 'show-rate',
     term: 'Show rate',
     definition:
-      'The share of set meetings that actually happen. A low show rate leaves producers waiting while the calendar looks full. We count held meetings only, so a no-show never counts toward the number.',
+      'Show rate is the share of set meetings that actually happen. A low show rate leaves producers waiting while the calendar looks full. We count held meetings only, so a no-show never counts toward the number.',
     href: '/commercial-insurance-appointment-setting#what-counts',
     label: 'what counts and what does not',
   },
@@ -112,7 +112,7 @@ const MEETING_TERMS: Term[] = [
     id: 'no-show-replacement',
     term: 'No-show replacement',
     definition:
-      'When a set meeting does not happen, it does not count and we set another in its place. Ask any vendor in writing whether a no-show is replaced, credited or only rescheduled. Those are three different deals.',
+      'No-show replacement means that when a set meeting does not happen, it does not count and we set another in its place. Ask any vendor in writing whether a no-show is replaced, credited or only rescheduled. Those are three different deals.',
     href: '/best-appointment-setting-companies-commercial-insurance#in-writing',
     label: 'what each vendor puts in writing',
   },
@@ -123,7 +123,7 @@ const TIMING_TERMS: Term[] = [
     id: 'x-date',
     term: 'X-date',
     definition:
-      'The date an account’s policy expires. Producers have bought lists of them for years, and most owners already pull one. We do not buy X-date lists, we take the date from the owner on the call, so it is confirmed and not guessed.',
+      'An X-date is the date an account’s policy expires. Producers have bought lists of them for years, and most owners already pull one. We do not buy X-date lists, we take the date from the owner on the call, so it is confirmed and not guessed.',
     href: '/commercial-insurance-leads#aged-and-lists',
     label: 'aged leads and X-date lists',
   },
@@ -131,7 +131,7 @@ const TIMING_TERMS: Term[] = [
     id: 'renewal-window',
     term: 'Renewal window',
     definition:
-      'The stretch before a policy renews when the owner is open to talking to a new broker. Inside it you are usually one of several bids on a desk. Our test is a need now or inside 3 months, from the renewal date the owner gives us.',
+      'The renewal window is the stretch before a policy renews when the owner is open to talking to a new broker. Inside it you are usually one of several bids on a desk. Our test is a need now or inside 3 months, from the renewal date the owner gives us.',
     href: '/commercial-insurance-appointment-setting#four-jobs',
     label: 'why the renewal date matters',
   },
@@ -150,7 +150,7 @@ const BUYING_TERMS: Term[] = [
     id: 'live-transfer',
     term: 'Live transfer',
     definition:
-      'A call centre dials a list, gets a business owner to say sure, and puts the call through to you while they are still on the line. You get a conversation, not a qualified sales meeting. Whether the account clears your floor is on you.',
+      'A live transfer is when a call centre dials a list, gets a business owner to say sure, and puts the call through to you while they are still on the line. You get a conversation, not a qualified sales meeting. Whether the account clears your floor is on you.',
     href: '/commercial-insurance-leads#transfers-and-appointments',
     label: 'live transfers and per-appointment vendors',
   },
@@ -158,7 +158,7 @@ const BUYING_TERMS: Term[] = [
     id: 'territory-lock',
     term: 'Territory lock',
     definition:
-      'We work with one agency in your counties, and nobody else there while you are a client. It is included in the plan, not an add-on. It is also why a meeting set for you never lands on a neighbour’s calendar.',
+      'A territory lock means we work with one agency in your counties, and nobody else there while you are a client. It is included in the plan, not an add-on. It is also why a meeting set for you never lands on a neighbour’s calendar.',
     href: '/pricing#cost',
     label: 'what the plan includes',
   },
@@ -166,7 +166,7 @@ const BUYING_TERMS: Term[] = [
     id: 'cost-per-qualified-meeting',
     term: 'Cost per qualified meeting',
     definition:
-      'What you pay divided by the qualified meetings held, not the meetings set. Judge any vendor on it, us included. For bought leads the same test is cost per bound account.',
+      'Cost per qualified meeting is what you pay divided by the qualified meetings held, not the meetings set. Judge any vendor on it, us included. For bought leads the same test is cost per bound account.',
     href: '/cost-per-qualified-meeting-calculator',
     label: 'work out your own break-even with the calculator',
   },
@@ -174,7 +174,7 @@ const BUYING_TERMS: Term[] = [
     id: 'producer-validation',
     term: 'Producer validation',
     definition:
-      'The point where a new producer has written enough to pay for themselves. About half never get there, and you carry the draw for years to find out. It is why more qualified meetings for the producers you have is a different bet from hiring another.',
+      'Producer validation is the point where a new producer has written enough to pay for themselves. About half never get there, and you carry the draw for years to find out. It is why more qualified meetings for the producers you have is a different bet from hiring another.',
     href: '/new-commercial-producer-validation',
     label: 'how long validation takes, with a monthly scorecard',
   },
