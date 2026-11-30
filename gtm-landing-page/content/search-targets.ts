@@ -517,6 +517,25 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     },
     page: '/cost-per-qualified-meeting-calculator',
   },
+  {
+    query: 'commercial insurance appointment glossary',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'Glossary page, SEO backlog item 11 (2026-11-30). Not Google demand: Google autocomplete and Serpstat volume not measured. The page answers the definitional questions owners and AI answers raise about the terms in a vendor proposal.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. Insurance glossaries online are written for agents and consumers, so the page says inside the first 200 words that it is not for solo agents or personal lines shops.',
+      checked: '2026-11-30',
+    },
+    page: '/commercial-insurance-appointment-glossary',
+  },
 ]
 
 /** A query has evidence when Google autocomplete returned it (or an extension of it) or Ahrefs puts it in a bucket. */
@@ -549,6 +568,8 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   '/new-commercial-producer-validation',
   // AI-check question 2026-11-28: "how much should I pay for a qualified commercial insurance meeting". No Google autocomplete or volume measured.
   '/cost-per-qualified-meeting-calculator',
+  // glossary, backlog item 11, 2026-11-30: a definitions page, no Google autocomplete or volume measured.
+  '/commercial-insurance-appointment-glossary',
 ]
 
 /**

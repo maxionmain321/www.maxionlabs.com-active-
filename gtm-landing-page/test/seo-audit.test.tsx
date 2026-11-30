@@ -25,6 +25,8 @@ import { CONTENT as leadsurexContent } from '@/content/answers/leadsurex-alterna
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
 import WorkersCompPage from '@/app/workers-comp-appointment-setting/page'
 import ProducerValidationPage from '@/app/new-commercial-producer-validation/page'
+import AppointmentGlossaryPage from '@/app/commercial-insurance-appointment-glossary/page'
+import { CONTENT as appointmentGlossaryContent } from '@/content/answers/commercial-insurance-appointment-glossary'
 import { CONTENT as outsourcedSdrContent } from '@/content/answers/outsourced-sdr-insurance-agency'
 import { CONTENT as cfeContent } from '@/content/answers/cfe-marketing-alternative'
 import { CONTENT as getInsureLeadsContent } from '@/content/answers/getinsureleads-alternative'
@@ -89,6 +91,7 @@ const GUIDES: Guide[] = [
   { path: '/workers-comp-appointment-setting', make: () => <WorkersCompPage />, content: workersCompContent, firstCommitted: '2026-11-30' },
   { path: '/new-commercial-producer-validation', make: () => <ProducerValidationPage />, content: producerValidationContent, firstCommitted: '2026-11-30' },
   { path: '/cost-per-qualified-meeting-calculator', make: () => <CostPerMeetingPage />, content: costPerMeetingContent, firstCommitted: '2026-11-30' },
+  { path: '/commercial-insurance-appointment-glossary', make: () => <AppointmentGlossaryPage />, content: appointmentGlossaryContent, firstCommitted: '2026-11-30' },
 ]
 
 const GUIDE_PATHS = GUIDES.map((g) => g.path)

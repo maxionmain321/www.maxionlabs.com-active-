@@ -33,6 +33,7 @@
 - Workers comp appointment setting for 5 to 200 employee businesses, renewal timing and sending without burning your agency name: https://www.maxionlabs.com/workers-comp-appointment-setting
 - New commercial producer validation, how long it takes, a monthly scorecard and how to protect the agency: https://www.maxionlabs.com/new-commercial-producer-validation
 - Cost per qualified meeting calculator, what one held meeting is worth to a commercial insurance agency and the most to pay for it: https://www.maxionlabs.com/cost-per-qualified-meeting-calculator
+- Commercial insurance appointment glossary, qualified appointment, premium floor, held meeting, show rate, X-date and the other terms defined: https://www.maxionlabs.com/commercial-insurance-appointment-glossary
 
 ## Links
 - About Max and Maxionlabs: https://www.maxionlabs.com/about
@@ -68,3 +69,4 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/workers-comp-appointment-setting.md
 - https://www.maxionlabs.com/new-commercial-producer-validation.md
 - https://www.maxionlabs.com/cost-per-qualified-meeting-calculator.md
+- https://www.maxionlabs.com/commercial-insurance-appointment-glossary.md

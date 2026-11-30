@@ -22,6 +22,7 @@ import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page
 import WorkersCompPage from '@/app/workers-comp-appointment-setting/page'
 import ProducerValidationPage from '@/app/new-commercial-producer-validation/page'
 import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page'
+import AppointmentGlossaryPage from '@/app/commercial-insurance-appointment-glossary/page'
 
 /**
  * Path to the element the live page renders: the same components and content objects, so the Markdown copy cannot
@@ -47,6 +48,7 @@ const ELEMENTS: Record<string, () => ReactElement> = {
   '/workers-comp-appointment-setting': () => <WorkersCompPage />,
   '/new-commercial-producer-validation': () => <ProducerValidationPage />,
   '/cost-per-qualified-meeting-calculator': () => <CostPerMeetingPage />,
+  '/commercial-insurance-appointment-glossary': () => <AppointmentGlossaryPage />,
   ...Object.fromEntries(CASE_STUDIES.map((c) => [`${RESULTS_PATH}/${c.slug}`, () => <CaseStudyPage study={c} />])),
 }
 
