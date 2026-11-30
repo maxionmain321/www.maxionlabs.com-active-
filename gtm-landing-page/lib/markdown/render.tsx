@@ -17,6 +17,7 @@ import ValuationPage from '@/app/insurance-agency-valuation/page'
 import StoppedGrowingPage from '@/app/why-insurance-agency-stopped-growing/page'
 import OutsourcedSdrPage from '@/app/outsourced-sdr-insurance-agency/page'
 import CfeAlternativePage from '@/app/cfe-marketing-alternative/page'
+import LeadsurexAlternativePage from '@/app/leadsurex-alternative/page'
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
 
 /**
@@ -38,6 +39,7 @@ const ELEMENTS: Record<string, () => ReactElement> = {
   '/insurance-agency-valuation': () => <ValuationPage />,
   '/outsourced-sdr-insurance-agency': () => <OutsourcedSdrPage />,
   '/cfe-marketing-alternative': () => <CfeAlternativePage />,
+  '/leadsurex-alternative': () => <LeadsurexAlternativePage />,
   '/getinsureleads-alternative': () => <GetInsureLeadsAlternativePage />,
   ...Object.fromEntries(CASE_STUDIES.map((c) => [`${RESULTS_PATH}/${c.slug}`, () => <CaseStudyPage study={c} />])),
 }

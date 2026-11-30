@@ -106,6 +106,7 @@ describe('alternate link', () => {
       '/insurance-agency-valuation': () => import('@/app/insurance-agency-valuation/page'),
       '/outsourced-sdr-insurance-agency': () => import('@/app/outsourced-sdr-insurance-agency/page'),
       '/cfe-marketing-alternative': () => import('@/app/cfe-marketing-alternative/page'),
+      '/leadsurex-alternative': () => import('@/app/leadsurex-alternative/page'),
       '/getinsureleads-alternative': () => import('@/app/getinsureleads-alternative/page'),
     }
     for (const [p, load] of Object.entries(mods)) {

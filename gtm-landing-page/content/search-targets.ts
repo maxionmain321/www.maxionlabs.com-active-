@@ -423,6 +423,25 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     page: '/cfe-marketing-alternative',
   },
   {
+    query: 'leadsurex alternative',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check cited rival 2026-11-28, page requested by Max 2026-11-30). leadsurex.com sells commercial insurance appointment setting to agencies and exclusive appointments to agents (read 2026-11-30). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. LeadSureX sells to commercial lines agencies (brokerages with 2 to 50 producers named as the fit) and to individual agents buying single appointments (leadsurex.com, read 2026-11-30), so a reader can be an owner or a producer. The page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/leadsurex-alternative',
+  },
+  {
     query: 'getinsureleads alternative',
     side: 'mixed',
     evidence: {
@@ -465,6 +484,7 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   '/outsourced-sdr-insurance-agency',
   // AI-check cited rival 2026-11-28: comparison pages for rivals the ChatGPT-search check cites. No Google autocomplete or volume measured.
   '/cfe-marketing-alternative',
+  '/leadsurex-alternative',
   '/getinsureleads-alternative',
 ]
 

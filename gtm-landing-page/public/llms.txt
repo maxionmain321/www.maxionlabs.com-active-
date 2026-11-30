@@ -28,6 +28,7 @@
 - Abstrakt Marketing Group compared with Maxionlabs for commercial insurance agencies: https://www.maxionlabs.com/abstrakt-alternative
 - Outsourced SDR for an independent insurance agency, what it does and what to ask a vendor: https://www.maxionlabs.com/outsourced-sdr-insurance-agency
 - CFE Marketing Services compared with Maxionlabs, what CFE publishes and what to ask it in writing: https://www.maxionlabs.com/cfe-marketing-alternative
+- LeadSureX compared with Maxionlabs, what LeadSureX publishes and what to ask it in writing: https://www.maxionlabs.com/leadsurex-alternative
 - InsureLeads (getinsureleads.com) compared with Maxionlabs, what it publishes and what to ask a lead vendor: https://www.maxionlabs.com/getinsureleads-alternative
 
 ## Links
@@ -59,4 +60,5 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/best-appointment-setting-companies-commercial-insurance.md
 - https://www.maxionlabs.com/outsourced-sdr-insurance-agency.md
 - https://www.maxionlabs.com/cfe-marketing-alternative.md
+- https://www.maxionlabs.com/leadsurex-alternative.md
 - https://www.maxionlabs.com/getinsureleads-alternative.md

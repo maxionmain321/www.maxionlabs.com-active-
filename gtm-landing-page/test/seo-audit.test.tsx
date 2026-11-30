@@ -20,6 +20,8 @@ import LeadsPage from '@/app/commercial-insurance-leads/page'
 import ValuationPage from '@/app/insurance-agency-valuation/page'
 import OutsourcedSdrPage from '@/app/outsourced-sdr-insurance-agency/page'
 import CfeAlternativePage from '@/app/cfe-marketing-alternative/page'
+import LeadsurexAlternativePage from '@/app/leadsurex-alternative/page'
+import { CONTENT as leadsurexContent } from '@/content/answers/leadsurex-alternative'
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
 import { CONTENT as outsourcedSdrContent } from '@/content/answers/outsourced-sdr-insurance-agency'
 import { CONTENT as cfeContent } from '@/content/answers/cfe-marketing-alternative'
@@ -76,6 +78,7 @@ const GUIDES: Guide[] = [
   { path: '/best-appointment-setting-companies-commercial-insurance', make: () => <BestCompaniesPage />, content: bestCompanies, firstCommitted: '2026-11-21' },
   { path: '/outsourced-sdr-insurance-agency', make: () => <OutsourcedSdrPage />, content: outsourcedSdrContent, firstCommitted: '2026-11-30' },
   { path: '/cfe-marketing-alternative', make: () => <CfeAlternativePage />, content: cfeContent, firstCommitted: '2026-11-30' },
+  { path: '/leadsurex-alternative', make: () => <LeadsurexAlternativePage />, content: leadsurexContent, firstCommitted: '2026-11-30' },
   { path: '/getinsureleads-alternative', make: () => <GetInsureLeadsAlternativePage />, content: getInsureLeadsContent, firstCommitted: '2026-11-30' },
 ]
 

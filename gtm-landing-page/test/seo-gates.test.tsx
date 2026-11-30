@@ -27,6 +27,7 @@ import HireProducerPage from '@/app/hire-producer-or-book-meetings/page'
 import ValuationPage from '@/app/insurance-agency-valuation/page'
 import OutsourcedSdrPage from '@/app/outsourced-sdr-insurance-agency/page'
 import CfeAlternativePage from '@/app/cfe-marketing-alternative/page'
+import LeadsurexAlternativePage from '@/app/leadsurex-alternative/page'
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
 import BestCompaniesPage from '@/app/best-appointment-setting-companies-commercial-insurance/page'
@@ -66,6 +67,7 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/best-appointment-setting-companies-commercial-insurance': () => <BestCompaniesPage />,
   '/outsourced-sdr-insurance-agency': () => <OutsourcedSdrPage />,
   '/cfe-marketing-alternative': () => <CfeAlternativePage />,
+  '/leadsurex-alternative': () => <LeadsurexAlternativePage />,
   '/getinsureleads-alternative': () => <GetInsureLeadsAlternativePage />,
 }
 
@@ -211,6 +213,7 @@ describe('owner-language guard', () => {
     ['/best-appointment-setting-companies-commercial-insurance', () => <BestCompaniesPage />],
     ['/outsourced-sdr-insurance-agency', () => <OutsourcedSdrPage />],
     ['/cfe-marketing-alternative', () => <CfeAlternativePage />],
+    ['/leadsurex-alternative', () => <LeadsurexAlternativePage />],
     ['/getinsureleads-alternative', () => <GetInsureLeadsAlternativePage />],
   ]
 
