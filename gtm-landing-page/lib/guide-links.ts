@@ -18,4 +18,5 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/getinsureleads-alternative', label: 'Maxionlabs and InsureLeads compared' },
   { path: '/workers-comp-appointment-setting', label: 'Workers comp appointment setting' },
   { path: '/new-commercial-producer-validation', label: 'New producer validation' },
+  { path: '/cost-per-qualified-meeting-calculator', label: 'Cost per qualified meeting calculator' },
 ]

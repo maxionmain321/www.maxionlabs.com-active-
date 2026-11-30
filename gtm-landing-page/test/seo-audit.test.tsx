@@ -30,6 +30,8 @@ import { CONTENT as cfeContent } from '@/content/answers/cfe-marketing-alternati
 import { CONTENT as getInsureLeadsContent } from '@/content/answers/getinsureleads-alternative'
 import { CONTENT as workersCompContent } from '@/content/answers/workers-comp-appointment-setting'
 import { CONTENT as producerValidationContent } from '@/content/answers/new-commercial-producer-validation'
+import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page'
+import { CONTENT as costPerMeetingContent } from '@/content/answers/cost-per-qualified-meeting-calculator'
 import HireProducerPage from '@/app/hire-producer-or-book-meetings/page'
 import StoppedGrowingPage from '@/app/why-insurance-agency-stopped-growing/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
@@ -86,6 +88,7 @@ const GUIDES: Guide[] = [
   { path: '/getinsureleads-alternative', make: () => <GetInsureLeadsAlternativePage />, content: getInsureLeadsContent, firstCommitted: '2026-11-30' },
   { path: '/workers-comp-appointment-setting', make: () => <WorkersCompPage />, content: workersCompContent, firstCommitted: '2026-11-30' },
   { path: '/new-commercial-producer-validation', make: () => <ProducerValidationPage />, content: producerValidationContent, firstCommitted: '2026-11-30' },
+  { path: '/cost-per-qualified-meeting-calculator', make: () => <CostPerMeetingPage />, content: costPerMeetingContent, firstCommitted: '2026-11-30' },
 ]
 
 const GUIDE_PATHS = GUIDES.map((g) => g.path)

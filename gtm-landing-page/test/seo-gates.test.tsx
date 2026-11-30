@@ -31,6 +31,7 @@ import LeadsurexAlternativePage from '@/app/leadsurex-alternative/page'
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
 import WorkersCompPage from '@/app/workers-comp-appointment-setting/page'
 import ProducerValidationPage from '@/app/new-commercial-producer-validation/page'
+import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
 import BestCompaniesPage from '@/app/best-appointment-setting-companies-commercial-insurance/page'
 
@@ -73,6 +74,7 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/getinsureleads-alternative': () => <GetInsureLeadsAlternativePage />,
   '/workers-comp-appointment-setting': () => <WorkersCompPage />,
   '/new-commercial-producer-validation': () => <ProducerValidationPage />,
+  '/cost-per-qualified-meeting-calculator': () => <CostPerMeetingPage />,
 }
 
 /** The first N words a reader meets on an answer page: eyebrow, h1 and lede, down to the table of contents. */
@@ -221,6 +223,7 @@ describe('owner-language guard', () => {
     ['/getinsureleads-alternative', () => <GetInsureLeadsAlternativePage />],
     ['/workers-comp-appointment-setting', () => <WorkersCompPage />],
     ['/new-commercial-producer-validation', () => <ProducerValidationPage />],
+    ['/cost-per-qualified-meeting-calculator', () => <CostPerMeetingPage />],
   ]
 
   it('covers every answer page', () => {

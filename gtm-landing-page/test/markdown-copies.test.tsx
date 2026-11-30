@@ -110,6 +110,7 @@ describe('alternate link', () => {
       '/getinsureleads-alternative': () => import('@/app/getinsureleads-alternative/page'),
       '/workers-comp-appointment-setting': () => import('@/app/workers-comp-appointment-setting/page'),
       '/new-commercial-producer-validation': () => import('@/app/new-commercial-producer-validation/page'),
+      '/cost-per-qualified-meeting-calculator': () => import('@/app/cost-per-qualified-meeting-calculator/page'),
     }
     for (const [p, load] of Object.entries(mods)) {
       const m = await load()

@@ -498,6 +498,25 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     },
     page: '/new-commercial-producer-validation',
   },
+  {
+    query: 'cost per qualified meeting calculator',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check question 2026-11-28: how much should I pay for a qualified commercial insurance meeting). Cost per meeting against the commission on one account is an objection on 6 of 19 insurance sales calls (knowledge_base/maxionlabs-acquisition/seo-call-mined-questions-2026-11-30.md, RECORDED). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. The question comes from agency owners on sales calls and from our AI check, but "cost per qualified meeting" is generic B2B wording that SDR vendors and sales teams also search, so the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/cost-per-qualified-meeting-calculator',
+  },
 ]
 
 /** A query has evidence when Google autocomplete returned it (or an extension of it) or Ahrefs puts it in a bucket. */
@@ -528,6 +547,8 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   // (3 answers each) and never us. No Google autocomplete or volume measured for either wording.
   '/workers-comp-appointment-setting',
   '/new-commercial-producer-validation',
+  // AI-check question 2026-11-28: "how much should I pay for a qualified commercial insurance meeting". No Google autocomplete or volume measured.
+  '/cost-per-qualified-meeting-calculator',
 ]
 
 /**
