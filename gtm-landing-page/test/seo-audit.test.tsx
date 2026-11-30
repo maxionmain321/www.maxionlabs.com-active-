@@ -30,6 +30,10 @@ import { CONTENT as targetListContent } from '@/content/answers/target-list-nobo
 import PilotPage from '@/app/appointment-setting-pilot-insurance-agency/page'
 import { CONTENT as pilotContent } from '@/content/answers/appointment-setting-pilot-insurance-agency'
 import AppointmentGlossaryPage from '@/app/commercial-insurance-appointment-glossary/page'
+import VirtualAssistantPage from '@/app/virtual-assistant-cold-calling-insurance-agency/page'
+import BenefitsProspectingPage from '@/app/employee-benefits-prospecting-switch-brokers/page'
+import { CONTENT as vaContent } from '@/content/answers/virtual-assistant-cold-calling-insurance-agency'
+import { CONTENT as ebContent } from '@/content/answers/employee-benefits-prospecting-switch-brokers'
 import { CONTENT as appointmentGlossaryContent } from '@/content/answers/commercial-insurance-appointment-glossary'
 import { CONTENT as outsourcedSdrContent } from '@/content/answers/outsourced-sdr-insurance-agency'
 import { CONTENT as cfeContent } from '@/content/answers/cfe-marketing-alternative'
@@ -98,6 +102,8 @@ const GUIDES: Guide[] = [
   { path: '/commercial-insurance-appointment-glossary', make: () => <AppointmentGlossaryPage />, content: appointmentGlossaryContent, firstCommitted: '2026-11-30' },
   { path: '/target-list-nobody-to-call', make: () => <TargetListPage />, content: targetListContent, firstCommitted: '2026-11-30' },
   { path: '/appointment-setting-pilot-insurance-agency', make: () => <PilotPage />, content: pilotContent, firstCommitted: '2026-11-30' },
+  { path: '/virtual-assistant-cold-calling-insurance-agency', make: () => <VirtualAssistantPage />, content: vaContent, firstCommitted: '2026-11-30' },
+  { path: '/employee-benefits-prospecting-switch-brokers', make: () => <BenefitsProspectingPage />, content: ebContent, firstCommitted: '2026-11-30' },
 ]
 
 const GUIDE_PATHS = GUIDES.map((g) => g.path)

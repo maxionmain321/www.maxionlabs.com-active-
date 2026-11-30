@@ -574,6 +574,44 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     },
     page: '/commercial-insurance-appointment-glossary',
   },
+  {
+    query: 'virtual assistant cold calling insurance agency',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check zero-citation question 2026-11-30, owner-worded call question: "I hired a VA to call for us and it did not work, what should an independent insurance agency do differently"; ChatGPT-search answers cited 7 different domains, none ours, run file _system/data/ai-visibility/runs-calls.csv). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. The question is worded the way agency owners say it on calls, but a producer or solo agent can ask it too, so the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/virtual-assistant-cold-calling-insurance-agency',
+  },
+  {
+    query: 'employee benefits prospecting switch brokers',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check zero-citation question 2026-11-30, owner-worded call question: "how do I find prospects for employee benefits groups of 10 to 100 employees who are ready to switch brokers"; ChatGPT-search answers cited 7 different domains, none ours, run file _system/data/ai-visibility/runs-calls.csv). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. The question is worded the way benefits agency owners say it on calls, but a producer or solo agent can ask it too, so the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/employee-benefits-prospecting-switch-brokers',
+  },
 ]
 
 /** A query has evidence when Google autocomplete returned it (or an extension of it) or Ahrefs puts it in a bucket. */
@@ -612,6 +650,10 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   // and never us. No Google autocomplete or volume measured for either wording.
   '/target-list-nobody-to-call',
   '/appointment-setting-pilot-insurance-agency',
+  // AI-check zero-citation question 2026-11-30: ChatGPT-search answers cited 7 different domains for each of these owner questions
+  // and never us. No Google autocomplete or volume measured for either wording.
+  '/virtual-assistant-cold-calling-insurance-agency',
+  '/employee-benefits-prospecting-switch-brokers',
 ]
 
 /**

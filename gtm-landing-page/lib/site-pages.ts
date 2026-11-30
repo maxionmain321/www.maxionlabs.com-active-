@@ -13,6 +13,8 @@ import { PAGE as cfeAlternative } from '@/content/answers/cfe-marketing-alternat
 import { PAGE as leadsurexAlternative } from '@/content/answers/leadsurex-alternative'
 import { PAGE as getInsureLeadsAlternative } from '@/content/answers/getinsureleads-alternative'
 import { PAGE as workersComp } from '@/content/answers/workers-comp-appointment-setting'
+import { PAGE as vaCalling } from '@/content/answers/virtual-assistant-cold-calling-insurance-agency'
+import { PAGE as benefitsProspecting } from '@/content/answers/employee-benefits-prospecting-switch-brokers'
 import { PAGE as producerValidation } from '@/content/answers/new-commercial-producer-validation'
 import { PAGE as costPerMeeting } from '@/content/answers/cost-per-qualified-meeting-calculator'
 import { PAGE as appointmentGlossary } from '@/content/answers/commercial-insurance-appointment-glossary'
@@ -62,7 +64,7 @@ export const STATIC_PAGES: SitePage[] = [
 ]
 
 /** Answer pages own their metadata in content/answers/<route>.tsx; listed here in priority order. */
-export const ANSWER_PAGES: SitePage[] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation, costPerMeeting, appointmentGlossary, targetList, pilot]
+export const ANSWER_PAGES: SitePage[] = [] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation, costPerMeeting, appointmentGlossary, targetList, pilot, vaCalling, benefitsProspecting]
 
 /** The /results hub first, then one row per case study, from the same data the pages render. */
 export const RESULTS_PAGES: SitePage[] = [RESULTS_HUB, ...caseStudyPages()]

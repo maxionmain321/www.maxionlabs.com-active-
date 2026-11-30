@@ -25,6 +25,8 @@ import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page
 import AppointmentGlossaryPage from '@/app/commercial-insurance-appointment-glossary/page'
 import TargetListPage from '@/app/target-list-nobody-to-call/page'
 import PilotPage from '@/app/appointment-setting-pilot-insurance-agency/page'
+import VirtualAssistantPage from '@/app/virtual-assistant-cold-calling-insurance-agency/page'
+import BenefitsProspectingPage from '@/app/employee-benefits-prospecting-switch-brokers/page'
 
 /**
  * Path to the element the live page renders: the same components and content objects, so the Markdown copy cannot
@@ -53,6 +55,8 @@ const ELEMENTS: Record<string, () => ReactElement> = {
   '/commercial-insurance-appointment-glossary': () => <AppointmentGlossaryPage />,
   '/target-list-nobody-to-call': () => <TargetListPage />,
   '/appointment-setting-pilot-insurance-agency': () => <PilotPage />,
+  '/virtual-assistant-cold-calling-insurance-agency': () => <VirtualAssistantPage />,
+  '/employee-benefits-prospecting-switch-brokers': () => <BenefitsProspectingPage />,
   ...Object.fromEntries(CASE_STUDIES.map((c) => [`${RESULTS_PATH}/${c.slug}`, () => <CaseStudyPage study={c} />])),
 }
 

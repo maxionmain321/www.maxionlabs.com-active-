@@ -22,4 +22,6 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/commercial-insurance-appointment-glossary', label: 'Commercial insurance appointment glossary' },
   { path: '/target-list-nobody-to-call', label: 'A target list and nobody to call' },
   { path: '/appointment-setting-pilot-insurance-agency', label: 'What an appointment setting pilot should include' },
+  { path: '/virtual-assistant-cold-calling-insurance-agency', label: 'Why a VA cold calling for your agency failed' },
+  { path: '/employee-benefits-prospecting-switch-brokers', label: 'Employee benefits prospecting for groups ready to switch brokers' },
 ]
