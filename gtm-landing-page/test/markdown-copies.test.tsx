@@ -112,6 +112,8 @@ describe('alternate link', () => {
       '/new-commercial-producer-validation': () => import('@/app/new-commercial-producer-validation/page'),
       '/cost-per-qualified-meeting-calculator': () => import('@/app/cost-per-qualified-meeting-calculator/page'),
       '/commercial-insurance-appointment-glossary': () => import('@/app/commercial-insurance-appointment-glossary/page'),
+      '/target-list-nobody-to-call': () => import('@/app/target-list-nobody-to-call/page'),
+      '/appointment-setting-pilot-insurance-agency': () => import('@/app/appointment-setting-pilot-insurance-agency/page'),
     }
     for (const [p, load] of Object.entries(mods)) {
       const m = await load()

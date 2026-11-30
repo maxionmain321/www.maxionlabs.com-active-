@@ -32,6 +32,8 @@ import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page
 import WorkersCompPage from '@/app/workers-comp-appointment-setting/page'
 import ProducerValidationPage from '@/app/new-commercial-producer-validation/page'
 import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page'
+import TargetListPage from '@/app/target-list-nobody-to-call/page'
+import PilotPage from '@/app/appointment-setting-pilot-insurance-agency/page'
 import AppointmentGlossaryPage from '@/app/commercial-insurance-appointment-glossary/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
 import BestCompaniesPage from '@/app/best-appointment-setting-companies-commercial-insurance/page'
@@ -77,6 +79,8 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/new-commercial-producer-validation': () => <ProducerValidationPage />,
   '/cost-per-qualified-meeting-calculator': () => <CostPerMeetingPage />,
   '/commercial-insurance-appointment-glossary': () => <AppointmentGlossaryPage />,
+  '/target-list-nobody-to-call': () => <TargetListPage />,
+  '/appointment-setting-pilot-insurance-agency': () => <PilotPage />,
 }
 
 /** The first N words a reader meets on an answer page: eyebrow, h1 and lede, down to the table of contents. */
@@ -227,6 +231,8 @@ describe('owner-language guard', () => {
     ['/new-commercial-producer-validation', () => <ProducerValidationPage />],
     ['/cost-per-qualified-meeting-calculator', () => <CostPerMeetingPage />],
     ['/commercial-insurance-appointment-glossary', () => <AppointmentGlossaryPage />],
+    ['/target-list-nobody-to-call', () => <TargetListPage />],
+    ['/appointment-setting-pilot-insurance-agency', () => <PilotPage />],
   ]
 
   it('covers every answer page', () => {

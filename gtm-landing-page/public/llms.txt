@@ -34,6 +34,8 @@
 - New commercial producer validation, how long it takes, a monthly scorecard and how to protect the agency: https://www.maxionlabs.com/new-commercial-producer-validation
 - Cost per qualified meeting calculator, what one held meeting is worth to a commercial insurance agency and the most to pay for it: https://www.maxionlabs.com/cost-per-qualified-meeting-calculator
 - Commercial insurance appointment glossary, qualified appointment, premium floor, held meeting, show rate, X-date and the other terms defined: https://www.maxionlabs.com/commercial-insurance-appointment-glossary
+- A target list and nobody to make the phone calls, four ways to get it worked and what each needs: https://www.maxionlabs.com/target-list-nobody-to-call
+- What an appointment setting pilot for an insurance agency should include, a week-by-week scorecard, the terms to get in writing and a fair length: https://www.maxionlabs.com/appointment-setting-pilot-insurance-agency
 
 ## Links
 - About Max and Maxionlabs: https://www.maxionlabs.com/about
@@ -70,3 +72,5 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/new-commercial-producer-validation.md
 - https://www.maxionlabs.com/cost-per-qualified-meeting-calculator.md
 - https://www.maxionlabs.com/commercial-insurance-appointment-glossary.md
+- https://www.maxionlabs.com/target-list-nobody-to-call.md
+- https://www.maxionlabs.com/appointment-setting-pilot-insurance-agency.md

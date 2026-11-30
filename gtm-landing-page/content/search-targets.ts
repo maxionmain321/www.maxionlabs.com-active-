@@ -499,6 +499,44 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     page: '/new-commercial-producer-validation',
   },
   {
+    query: 'target list nobody to make the phone calls',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check zero-citation question 2026-11-30, owner-worded call question: "we have a list of who we want to write but nobody to make the phone calls, what do we do"; ChatGPT-search answers cited 8 different domains, none ours, run file _system/data/ai-visibility/runs-calls.csv). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'owner',
+      basis:
+        'Not a live Google SERP read. The question comes from agency owners on sales calls (we have the list, nobody to call), so the reader is an owner or a decision-maker who owns the list; the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/target-list-nobody-to-call',
+  },
+  {
+    query: 'appointment setting pilot insurance agency',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check zero-citation question 2026-11-30, owner-worded call question: "what should an appointment setting pilot for an insurance agency include and what should it cost"; ChatGPT-search answers cited 8 different domains, none ours, run file _system/data/ai-visibility/runs-calls.csv). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'owner',
+      basis:
+        'Not a live Google SERP read. The question is an owner weighing a vendor pilot, so the reader is an agency owner or principal; the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/appointment-setting-pilot-insurance-agency',
+  },
+  {
     query: 'cost per qualified meeting calculator',
     side: 'owner',
     evidence: {
@@ -570,6 +608,10 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   '/cost-per-qualified-meeting-calculator',
   // glossary, backlog item 11, 2026-11-30: a definitions page, no Google autocomplete or volume measured.
   '/commercial-insurance-appointment-glossary',
+  // AI-check zero-citation questions 2026-11-30: ChatGPT-search answers cited 8 different domains for each owner-worded call question
+  // and never us. No Google autocomplete or volume measured for either wording.
+  '/target-list-nobody-to-call',
+  '/appointment-setting-pilot-insurance-agency',
 ]
 
 /**
