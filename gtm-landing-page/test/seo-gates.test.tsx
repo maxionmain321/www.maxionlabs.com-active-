@@ -29,6 +29,7 @@ import OutsourcedSdrPage from '@/app/outsourced-sdr-insurance-agency/page'
 import CfeAlternativePage from '@/app/cfe-marketing-alternative/page'
 import LeadsurexAlternativePage from '@/app/leadsurex-alternative/page'
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
+import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
 import BestCompaniesPage from '@/app/best-appointment-setting-companies-commercial-insurance/page'
 
@@ -69,6 +70,7 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/cfe-marketing-alternative': () => <CfeAlternativePage />,
   '/leadsurex-alternative': () => <LeadsurexAlternativePage />,
   '/getinsureleads-alternative': () => <GetInsureLeadsAlternativePage />,
+  '/cost-per-qualified-meeting-calculator': () => <CostPerMeetingPage />,
 }
 
 /** The first N words a reader meets on an answer page: eyebrow, h1 and lede, down to the table of contents. */
@@ -215,6 +217,7 @@ describe('owner-language guard', () => {
     ['/cfe-marketing-alternative', () => <CfeAlternativePage />],
     ['/leadsurex-alternative', () => <LeadsurexAlternativePage />],
     ['/getinsureleads-alternative', () => <GetInsureLeadsAlternativePage />],
+    ['/cost-per-qualified-meeting-calculator', () => <CostPerMeetingPage />],
   ]
 
   it('covers every answer page', () => {

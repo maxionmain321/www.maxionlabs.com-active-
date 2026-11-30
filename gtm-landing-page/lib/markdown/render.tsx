@@ -19,6 +19,7 @@ import OutsourcedSdrPage from '@/app/outsourced-sdr-insurance-agency/page'
 import CfeAlternativePage from '@/app/cfe-marketing-alternative/page'
 import LeadsurexAlternativePage from '@/app/leadsurex-alternative/page'
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
+import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page'
 
 /**
  * Path to the element the live page renders: the same components and content objects, so the Markdown copy cannot
@@ -41,6 +42,7 @@ const ELEMENTS: Record<string, () => ReactElement> = {
   '/cfe-marketing-alternative': () => <CfeAlternativePage />,
   '/leadsurex-alternative': () => <LeadsurexAlternativePage />,
   '/getinsureleads-alternative': () => <GetInsureLeadsAlternativePage />,
+  '/cost-per-qualified-meeting-calculator': () => <CostPerMeetingPage />,
   ...Object.fromEntries(CASE_STUDIES.map((c) => [`${RESULTS_PATH}/${c.slug}`, () => <CaseStudyPage study={c} />])),
 }
 

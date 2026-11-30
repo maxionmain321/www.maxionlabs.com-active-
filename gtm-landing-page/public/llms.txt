@@ -30,6 +30,7 @@
 - CFE Marketing Services compared with Maxionlabs, what CFE publishes and what to ask it in writing: https://www.maxionlabs.com/cfe-marketing-alternative
 - LeadSureX compared with Maxionlabs, what LeadSureX publishes and what to ask it in writing: https://www.maxionlabs.com/leadsurex-alternative
 - InsureLeads (getinsureleads.com) compared with Maxionlabs, what it publishes and what to ask a lead vendor: https://www.maxionlabs.com/getinsureleads-alternative
+- Cost per qualified meeting calculator, what one held meeting is worth to a commercial insurance agency and the most to pay for it: https://www.maxionlabs.com/cost-per-qualified-meeting-calculator
 
 ## Links
 - About Max and Maxionlabs: https://www.maxionlabs.com/about
@@ -62,3 +63,4 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/cfe-marketing-alternative.md
 - https://www.maxionlabs.com/leadsurex-alternative.md
 - https://www.maxionlabs.com/getinsureleads-alternative.md
+- https://www.maxionlabs.com/cost-per-qualified-meeting-calculator.md

@@ -26,6 +26,8 @@ import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page
 import { CONTENT as outsourcedSdrContent } from '@/content/answers/outsourced-sdr-insurance-agency'
 import { CONTENT as cfeContent } from '@/content/answers/cfe-marketing-alternative'
 import { CONTENT as getInsureLeadsContent } from '@/content/answers/getinsureleads-alternative'
+import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page'
+import { CONTENT as costPerMeetingContent } from '@/content/answers/cost-per-qualified-meeting-calculator'
 import HireProducerPage from '@/app/hire-producer-or-book-meetings/page'
 import StoppedGrowingPage from '@/app/why-insurance-agency-stopped-growing/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
@@ -80,6 +82,7 @@ const GUIDES: Guide[] = [
   { path: '/cfe-marketing-alternative', make: () => <CfeAlternativePage />, content: cfeContent, firstCommitted: '2026-11-30' },
   { path: '/leadsurex-alternative', make: () => <LeadsurexAlternativePage />, content: leadsurexContent, firstCommitted: '2026-11-30' },
   { path: '/getinsureleads-alternative', make: () => <GetInsureLeadsAlternativePage />, content: getInsureLeadsContent, firstCommitted: '2026-11-30' },
+  { path: '/cost-per-qualified-meeting-calculator', make: () => <CostPerMeetingPage />, content: costPerMeetingContent, firstCommitted: '2026-11-30' },
 ]
 
 const GUIDE_PATHS = GUIDES.map((g) => g.path)
