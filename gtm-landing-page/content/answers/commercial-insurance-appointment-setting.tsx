@@ -31,7 +31,7 @@ import { AppointmentSettingRecordToCalendar } from '@/components/drawings/Appoin
  * Numbers, each opened live 2026-11-16:
  *  - "If you can close 50 percent of the time, the cost of a sale becomes $1,000 each." Insurance Journal, Dec 2018 (source 1)
  *  - 57% of producers validate, three-year validation schedule: IA Magazine, Jun 2021 (source 2)
- *  - $52,866 average base for a sales development rep, 2026: Payscale (source 3)
+ *  - $53,192 average base for a sales development rep, 2026: Payscale (source 3)
  *  - "Each shared lead is sold to no more than four buyers": MediaAlpha for Agents FAQ (source 4)
  *  - average agency retention around 84%: IA Magazine, Liberty Mutual study (source 5)
  *  - offer facts from 00_foundation/offer-v3.md only, never the price (Max 2026-11-21: the number lives on /pricing): 12 then 15 qualified sales meetings held live,
@@ -186,7 +186,7 @@ export const CONTENT: AnswerPageProps = {
             quoting the same renewal.
           </p>
           <p>
-            A caller on your payroll is cleanest, Payscale puts the average base at $52,866, plus data,
+            A caller on your payroll is cleanest, Payscale puts the average base at $53,192, plus data,
             email infrastructure and 3 to 6 months of ramp.
           </p>
           <Table
@@ -218,7 +218,7 @@ export const CONTENT: AnswerPageProps = {
                 'What you pay',
                 'Per appointment or per hour',
                 'Per lead, shared unless you pay for exclusive',
-                'About $52,866 base, plus tools and your time',
+                'About $53,192 base, plus tools and your time',
                 'A monthly plan sized to your agency, credit per miss',
               ],
             ]}
@@ -374,7 +374,7 @@ export const CONTENT: AnswerPageProps = {
       url: 'https://www.iamagazine.com/2021/06/29/3-reasons-producer-validation-rates-are-so-low/',
     },
     {
-      label: 'Payscale, Sales Development Representative (SDR) salary, United States: average base $52,866 in 2026 (read November 16, 2026)',
+      label: 'Payscale, Sales Development Representative (SDR) salary, United States: average base $53,192 in 2026 (read November 30, 2026)',
       url: 'https://www.payscale.com/research/US/Job=Sales_Development_Representative_(SDR)/Salary',
     },
     {

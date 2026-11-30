@@ -9,8 +9,7 @@ import { ComparisonTable, type AnswerPageProps } from '@/components/answer/Answe
  * leadsurex.com were cited. No Google autocomplete or volume was measured, so it sits in PAGES_WITHOUT_EVIDENCE.
  *
  * Facts, each with its tier:
- *  - Payscale, average SDR salary 2026 $53,192: MEASURED, page opened 2026-11-30. The older $52,866 on /pricing and
- *    /commercial-insurance-appointment-setting (read 2026-11-16) no longer matches the live page: flagged to Max, not fixed here.
+ *  - Payscale, average SDR salary 2026 $53,192: MEASURED, page opened 2026-11-30. Same figure now on /pricing and the appointment-setting page (updated 2026-11-30).
  *  - "$1,000 each" at a 50% close: Insurance Journal, Randy Schwantz, Dec 2018, line opened 2026-11-30.
  *  - Our column is how we work, from 00_foundation/offer-v3.md and /pricing (never the price, Max 2026-11-21).
  *  - The "in-house" column states only what an in-house SDR is by construction (your payroll, your domain, your hours).

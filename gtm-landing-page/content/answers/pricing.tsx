@@ -31,7 +31,7 @@ import { PricingOneNumber, PricingFourChecks, PricingFloorNotTarget, SetVsHeld, 
  *  - Insurance Journal (Dec 2018), Randy Schwantz: 50% close, "the cost of a sale becomes $1,000 each", three-to-four
  *    appointments a month with a setter against five or ten a year alone.
  *  - EverQuote Pro: leads sold "to a maximum of three agents".
- *  - Payscale (2026): SDR average $52,866. Built In (2026): $57,921 base, $83,110 total.
+ *  - Payscale (2026): SDR average $53,192. Built In (2026): $57,921 base, $83,110 total.
  *  - IA Magazine (Jul 2026), Liberty Mutual study: average agency retention around 84%.
  *  Offer terms from 00_foundation/offer-v3.md only. Owner quotes from industry-voice-2026-11-14.md and the homepage
  *  owner-reply table, role and state only, no names. Nothing here is a result claim.
@@ -214,7 +214,7 @@ export const PRICING_PAGE: AnswerPageProps = {
         <>
           <Idea>Done well it&apos;s the cheapest meeting there is, because the salary is fixed.</Idea>
           <p>
-            Payscale puts the average SDR at $52,866 in 2026, Built In at $57,921 base and $83,110 total. Add data, a
+            Payscale puts the average SDR at $53,192 in 2026, Built In at $57,921 base and $83,110 total. Add data, a
             dialer, domains, a CRM seat and your hours managing them, call it $7,000 to $8,000 a month, my estimate, and
             it runs whether 15 meetings land or 3.
           </p>
@@ -343,7 +343,7 @@ export const PRICING_PAGE: AnswerPageProps = {
       url: 'https://go.everquote.com/pro',
     },
     {
-      label: 'Payscale, Sales Development Representative salary (2026): average $52,866',
+      label: 'Payscale, Sales Development Representative salary (2026): average $53,192',
       url: 'https://www.payscale.com/research/US/Job=Sales_Development_Representative_(SDR)/Salary',
     },
     {

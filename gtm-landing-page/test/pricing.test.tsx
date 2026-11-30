@@ -159,7 +159,7 @@ describe('/pricing, what it costs and how it compares (plain-book format)', () =
 
   it('keeps every sourced number from v1', () => {
     const { articleText } = renderPricing()
-    for (const n of ['$62,280', '57%', '43 in 100', 'two or three years', '$1,000', 'maximum of three', '$52,866', '$57,921', '$83,110', '$186,840']) {
+    for (const n of ['$62,280', '57%', '43 in 100', 'two or three years', '$1,000', 'maximum of three', '$53,192', '$57,921', '$83,110', '$186,840']) {
       expect(articleText, n).toContain(n)
     }
   })
