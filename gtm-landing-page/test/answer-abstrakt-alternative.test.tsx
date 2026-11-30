@@ -202,4 +202,24 @@ describe('/abstrakt-alternative (plain-book format, v2)', () => {
     }
     expect(long).toEqual([])
   })
+  it('answers the cost and pricing query: title, H1, a cost section with the published tiers, terms and dated nofollow sources (read 2026-11-30)', () => {
+    const { container } = render(<Page />)
+    expect(String(metadata.title)).toMatch(/cost/i)
+    expect(container.querySelector('article h1')!.textContent).toMatch(/cost/i)
+    expect(container.querySelector('article h1')!.textContent).toMatch(/reviews/i)
+    const sec = container.querySelector('section#price')!
+    expect(sec.querySelector('h2')!.textContent).toMatch(/how much does abstrakt marketing group cost/i)
+    const t = sec.textContent ?? ''
+    for (const n of ['$5,000', '$7,500', '$9,500', '$11,500', '$13,500']) expect(t).toContain(n)
+    expect(t).toMatch(/13-month/)
+    expect(t).toMatch(/7-month/)
+    expect(t).toMatch(/45-day/)
+    expect(t).toContain('2026-11-30')
+    expect(t).toMatch(/not published/i)
+    expect(t).not.toContain('$4,725')
+    expect(sec.querySelector('a[href="/pricing"]')).not.toBeNull()
+    const blog = sec.querySelector('a[href="https://www.abstraktmg.com/how-much-to-pay-for-b2b-appointment-setting-services"]')
+    expect(blog).not.toBeNull()
+    expect(blog!.getAttribute('rel')).toContain('nofollow')
+  })
 })

@@ -57,9 +57,9 @@ export const UPDATED = '2026-11-16'
 
 export const PAGE: SitePage = {
   path: '/commercial-insurance-appointment-setting',
-  title: 'Commercial insurance appointment setting: what you get, and what to check first',
+  title: 'Commercial insurance appointment setting services: what you get, and what to check first',
   description:
-    'Insurance appointment setting services, judged by an agency owner. The four jobs, what counts as a meeting, vendors vs an in-house caller, and the price.',
+    'Appointment setting services for commercial insurance agencies: what a qualified meeting is, the four jobs a vendor must do, and where pricing sits.',
   kind: 'answer',
   changeFrequency: 'monthly',
   updated: UPDATED,
@@ -115,9 +115,9 @@ function Idea({ children }: { children: React.ReactNode }) {
 
 export const CONTENT: AnswerPageProps = {
   eyebrow: 'For owners of commercial P&C and benefits agencies with 2 or more producers. Not for solo agents or personal lines shops.',
-  h1: 'Commercial insurance appointment setting: what you actually get, and what to check before you pay for it',
+  h1: 'Commercial insurance appointment setting services: what you actually get, and what to check before you pay for it',
   lede:
-    "Commercial insurance appointment setting is a vendor getting your producers qualified sales meetings with owners of accounts above your floor, and ours are held live, on plans sized to your agency. Every owner who asks me has been burned already, a telemarketer, a lead company, somebody's cousin dialling from home. Any appointment service does four jobs, find the businesses, get the owner to say yes, check that yes against your rules, hand the meeting to your producer. Most vendors get paid at job two and skip job three. Solo agent or personal lines shop, this page isn't for you.",
+    "Commercial insurance appointment setting is a service that gets your producers qualified sales meetings with owners of accounts above your floor, and ours are held live, on plans sized to your agency (pricing page). Qualified means premium above your floor, need inside 3 months, your counties and carriers, the decider in the room. Every owner asking me got burned already, a telemarketer, a lead company, somebody's cousin at home. Any service does four jobs, find the businesses, get the owner to say yes, check that yes against your rules, hand the meeting to your producer, most vendors skip job three. Solo agent or personal lines shop, this page isn't for you.",
   published: PUBLISHED,
   updated: UPDATED,
   sections: [

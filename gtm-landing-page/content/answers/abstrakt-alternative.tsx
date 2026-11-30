@@ -43,13 +43,13 @@ import { AbstraktTwoRoutes, AbstraktTwoClocks, AbstraktPriceStack } from '@/comp
 
 /** First commit of this file (git log --diff-filter=A) and the last content change. Article datePublished / dateModified, sitemap lastmod. */
 export const PUBLISHED = '2026-11-16'
-export const UPDATED = '2026-11-16'
+export const UPDATED = '2026-11-30'
 
 export const PAGE: SitePage = {
   path: '/abstrakt-alternative',
-  title: 'Abstrakt Marketing Group reviews and an alternative built only for commercial insurance agencies',
+  title: 'Abstrakt Marketing Group Cost, Reviews and an Alternative',
   description:
-    'What Abstrakt Marketing Group is, who it fits, what its pages say about price, terms and guarantee, and the four-question vendor test to run on them and on us.',
+    'What Abstrakt Marketing Group costs, how it charges, who it fits, what the reviews say, and the four-question vendor test to run on them and on us.',
   kind: 'answer',
   changeFrequency: 'monthly',
   updated: UPDATED,
@@ -130,6 +130,7 @@ function Table({ caption, head, rows }: { caption: string; head: string[]; rows:
 const AB = {
   home: 'https://www.abstraktmg.com/',
   pricing: 'https://www.abstraktmg.com/outbound-pricing-packages/',
+  costPost: 'https://www.abstraktmg.com/how-much-to-pay-for-b2b-appointment-setting-services',
   b2b: 'https://www.abstraktmg.com/b2b-appointment-setting/',
   insurance: 'https://www.abstraktmg.com/industries/commercial-insurance-lead-generation/',
   agencies: 'https://www.abstraktmg.com/appointment-setting-for-insurance-agencies/',
@@ -186,9 +187,9 @@ const CHOOSE_ROWS: React.ReactNode[][] = [
 
 export const CONTENT: AnswerPageProps = {
   eyebrow: 'For owners of commercial P&C and benefits agencies with 2 or more producers. Not for solo agents or personal lines shops.',
-  h1: 'Abstrakt Marketing Group reviews, and what you’re actually buying, from them or from us',
+  h1: 'Abstrakt Marketing Group cost and reviews, and what you’re actually buying, from them or from us',
   lede:
-    'Abstrakt Marketing Group is a 500-person phone team in St. Louis. They "book sales appointments for commercial trades and B2B companies", 45 industries, insurance one of them. Outbound BDR starts at $5,000 a month, checked at year end. Maxionlabs works only with commercial P&C and benefits agencies, emails owners off a public record, and sells qualified sales meetings on plans sized to your agency, checked monthly. One four-question vendor test, run on both of us. If you sell several things or want a phone team in your name, Abstrakt fits better. If you’re a solo agent or a personal lines shop, neither of us is built for you.',
+    'Abstrakt Marketing Group is a 500-person phone team in St. Louis. They "book sales appointments for commercial trades and B2B companies", 45 industries, insurance one of them. Outbound BDR starts at $5,000 a month on a 13-month, 7-month or 45-day term, checked at year end. Maxionlabs works only with commercial P&C and benefits agencies, emails owners off a public record, and sells qualified sales meetings on plans sized to your agency, checked monthly. One four-question vendor test, run on both of us. If you sell several things or want a phone team in your name, Abstrakt fits better. If you’re a solo agent or a personal lines shop, neither of us is built for you.',
   published: PUBLISHED,
   updated: UPDATED,
   path: '/abstrakt-alternative',
@@ -211,7 +212,6 @@ export const CONTENT: AnswerPageProps = {
             <A href={AB.insurance}>commercial insurance page</A> ({READ}) opens &ldquo;We don&apos;t sell leads. We
             deliver qualified buyers.&rdquo;
           </p>
-          <p>It shows $79K average deal, $2.0M largest, 34 deals in 2 years.</p>
         </>
       ),
     },
@@ -220,7 +220,6 @@ export const CONTENT: AnswerPageProps = {
       heading: 'The four-question vendor test, run it on us too',
       body: (
         <>
-          <Idea>Most owners I talk to have paid for appointments before and got burned on a question they never asked.</Idea>
           <Quote
             text="they would schedule a phone appointment for me, not a live appointment."
             who="Agency owner, on our first call. $1,200 a month, 12 phone appointments, none closed in six months, he stopped paying"
@@ -245,7 +244,6 @@ export const CONTENT: AnswerPageProps = {
             P&amp;C and benefits, $2M to $15M agencies where{' '}
             <A href="/why-insurance-agency-stopped-growing">nobody owns new business</A>.
           </p>
-          <p>They&apos;ve dialled in your agency&apos;s name for 17 years. We don&apos;t dial at all.</p>
           <p>
             We watch public records in your territory, a new operating authority, a Form 5500 plan year, an OSHA
             citation, and email the owner from a domain we own. Every yes gets a call from us, then a brief for your
@@ -282,13 +280,33 @@ export const CONTENT: AnswerPageProps = {
     },
     {
       id: 'price',
-      heading: 'Abstrakt starts at $5,000 a month, our plans are sized to your agency, the difference is underneath',
+      heading: 'How much does Abstrakt Marketing Group cost? From $5,000 a month, our plans are sized to your agency',
       body: (
         <>
           <p>
-            Abstrakt&apos;s $5,000 buys a BDR team, a partner success manager, weekly floor coaching, the results portal
-            and the tools (<A href={AB.pricing}>pricing page</A>, {READ}). The insurance number and contract length are
-            not published, so ask.
+            Outbound BDR starts at $5,000 a month and buys a BDR team, a success manager, floor coaching,
+            the results portal and the tools (<A href={AB.pricing}>pricing page</A>, read 2026-11-30). Their{' '}
+            <A href={AB.costPost}>cost post</A> (read 2026-11-30) lists five tiers on a 13-month term.
+          </p>
+          <Table
+            caption="Monthly fee on a 13-month term, cost post, read 2026-11-30."
+            head={['Tier', 'Monthly fee']}
+            rows={[
+              ['Starter', '$5,000'],
+              ['Standard', '$7,500'],
+              ['Advanced', '$9,500'],
+              ['Elite', '$11,500'],
+              ['Enterprise', '$13,500'],
+            ]}
+          />
+          <p>
+            A 7-month term adds $250 a month ($750 on Starter) and a 45-day term adds $750
+            a month ($1,250 on Starter). Inbound SDR, the website add-on, is $1,000 a month on a 1-year agreement or $1,500 month to
+            month (<A href={AB.pricing}>pricing page</A>, read 2026-11-30). No setup fee is listed.
+          </p>
+          <p>
+            Not published, so ask in writing: cancellation terms, a refund, and the appointment number for insurance.
+            They say the number is agreed in writing before launch (<A href={AB.pricing}>pricing page</A>, read 2026-11-30).
           </p>
           <p>
             Our plans add the CSV of every business in your territory above your floor, and your counties locked, never
@@ -352,7 +370,6 @@ export const CONTENT: AnswerPageProps = {
             </a>{' '}
             and I&apos;ll show you how many owners in your counties show a trigger today.
           </p>
-          <p>If the left column is you, run the four questions on Abstrakt.</p>
           <ul className={`list-disc pl-5 flex flex-col gap-1 text-sm ${MUTED}`} data-testid="abstrakt-pages">
             <li>
               <A href={AB.home}>Homepage</A>

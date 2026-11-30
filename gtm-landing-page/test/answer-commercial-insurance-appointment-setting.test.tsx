@@ -51,6 +51,25 @@ describe('/commercial-insurance-appointment-setting (plain-book format, v2)', ()
     expect(metadata.alternates?.canonical).toBe(`https://www.maxionlabs.com${ROUTE}`)
   })
 
+  it('SERP snippet: title and description lead with "appointment setting services", and the lede defines a qualified appointment up front', () => {
+    const title = String(metadata.title)
+    const desc = String(metadata.description)
+    expect(title).toMatch(/^Commercial Insurance Appointment Setting Services/)
+    expect(title.length).toBeLessThanOrEqual(60)
+    expect(desc).toMatch(/appointment setting services/i)
+    expect(desc.length).toBeLessThanOrEqual(155)
+    expect(PAGE.title).toMatch(/appointment setting services/i)
+    expect(CONTENT.h1).toMatch(/commercial insurance appointment setting services/i)
+    const lede = CONTENT.lede
+    expect(lede.split(/\s+/)[0]).toBe('Commercial')
+    expect(lede).toMatch(/premium above your floor/i)
+    expect(lede).toMatch(/decider in the room/i)
+    expect(lede).toMatch(/pricing page/i)
+    expect(lede).not.toMatch(/\d,\d{3}/)
+    expect(lede).not.toContain('\u2014')
+    expect(title + desc).not.toContain('\u2014')
+  })
+
   it('has one h1 in the words the owner typed, commercial insurance appointment setting', () => {
     const { container } = renderPage()
     const h1s = container.querySelectorAll('h1')

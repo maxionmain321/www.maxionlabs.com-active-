@@ -37,15 +37,39 @@ function readerCopy(article: Element): string {
   return parts.join(' ')
 }
 
+describe('weekly SEO pass 2026-11-30: insurance agency growth', () => {
+  it('carries the target query in the title and the meta description', () => {
+    expect(PAGE.title).toMatch(/insurance agency growth/i)
+    expect(PAGE.description).toMatch(/insurance agency growth/i)
+  })
+
+  it('answers why an agency stops growing and what restarts it in a 3 sentence lede', () => {
+    const { container } = renderPage()
+    const lede = container.querySelector('article h1 + p')?.textContent ?? ''
+    expect(lede).toMatch(/stops growing/i)
+    expect(lede).toMatch(/restarts growth/i)
+    expect(lede).toMatch(/one owner/i)
+    const sentences = lede.split(/[.?!]\s+(?=[A-Z])/).filter((x) => x.trim())
+    expect(sentences.length).toBeLessThanOrEqual(3)
+  })
+
+  it('has one h2 that uses the insurance agency growth phrasing, besides the strategies h2', () => {
+    const { container } = renderPage()
+    const h2s = [...container.querySelectorAll('article h2')].map((h) => h.textContent ?? '')
+    expect(h2s.filter((t) => /insurance agency growth/i.test(t) && !/strategies/i.test(t))).toHaveLength(1)
+  })
+})
+
 describe('answer page: how to grow an insurance agency when new business went flat (plain-book format, v2)', () => {
   it('registers the route with the answer kind, a monthly change frequency and the searched query', () => {
     expect(PAGE.path).toBe(ROUTE)
     expect(PAGE.kind).toBe('answer')
     expect(PAGE.changeFrequency).toBe('monthly')
-    expect(PAGE.targetQuery).toBe('how to grow an insurance agency')
+    expect(PAGE.targetQuery).toBe('insurance agency growth')
     expect(PAGE.title.length).toBeGreaterThan(10)
     expect(PAGE.title.length).toBeLessThan(60)
     expect(PAGE.description.length).toBeLessThan(160)
+    expect(PAGE.description.length).toBeGreaterThan(130)
   })
 
   it('has exactly one h1 that carries the searched phrase, how to grow an insurance agency', () => {

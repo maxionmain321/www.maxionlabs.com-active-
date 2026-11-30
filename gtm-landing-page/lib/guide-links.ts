@@ -12,4 +12,5 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/insurance-agency-valuation', label: 'What new business does to your agency valuation' },
   { path: '/abstrakt-alternative', label: 'Maxionlabs and Abstrakt compared' },
   { path: '/best-appointment-setting-companies-commercial-insurance', label: 'Appointment setting companies compared' },
+  { path: '/outsourced-sdr-insurance-agency', label: 'Outsourced SDR for an insurance agency' },
 ]

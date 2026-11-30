@@ -18,6 +18,8 @@ import { metadata as layoutMetadata } from '@/app/layout'
 import AppointmentSettingPage from '@/app/commercial-insurance-appointment-setting/page'
 import LeadsPage from '@/app/commercial-insurance-leads/page'
 import ValuationPage from '@/app/insurance-agency-valuation/page'
+import OutsourcedSdrPage from '@/app/outsourced-sdr-insurance-agency/page'
+import { CONTENT as outsourcedSdrContent } from '@/content/answers/outsourced-sdr-insurance-agency'
 import HireProducerPage from '@/app/hire-producer-or-book-meetings/page'
 import StoppedGrowingPage from '@/app/why-insurance-agency-stopped-growing/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
@@ -68,6 +70,7 @@ const GUIDES: Guide[] = [
   { path: '/insurance-agency-valuation', make: () => <ValuationPage />, content: valuationContent, firstCommitted: '2026-11-23' },
   { path: '/abstrakt-alternative', make: () => <AbstraktPage />, content: abstrakt, firstCommitted: '2026-11-16' },
   { path: '/best-appointment-setting-companies-commercial-insurance', make: () => <BestCompaniesPage />, content: bestCompanies, firstCommitted: '2026-11-21' },
+  { path: '/outsourced-sdr-insurance-agency', make: () => <OutsourcedSdrPage />, content: outsourcedSdrContent, firstCommitted: '2026-11-30' },
 ]
 
 const GUIDE_PATHS = GUIDES.map((g) => g.path)

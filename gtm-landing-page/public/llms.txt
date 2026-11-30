@@ -26,6 +26,7 @@
 - Why an independent commercial agency stops growing, three causes: https://www.maxionlabs.com/why-insurance-agency-stopped-growing
 - What a year of new commercial business does to an insurance agency valuation, and the perpetuation plan: https://www.maxionlabs.com/insurance-agency-valuation
 - Abstrakt Marketing Group compared with Maxionlabs for commercial insurance agencies: https://www.maxionlabs.com/abstrakt-alternative
+- Outsourced SDR for an independent insurance agency, what it does and what to ask a vendor: https://www.maxionlabs.com/outsourced-sdr-insurance-agency
 
 ## Links
 - About Max and Maxionlabs: https://www.maxionlabs.com/about
@@ -54,3 +55,4 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/insurance-agency-valuation.md
 - https://www.maxionlabs.com/abstrakt-alternative.md
 - https://www.maxionlabs.com/best-appointment-setting-companies-commercial-insurance.md
+- https://www.maxionlabs.com/outsourced-sdr-insurance-agency.md

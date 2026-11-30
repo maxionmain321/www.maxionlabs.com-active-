@@ -3,9 +3,9 @@ import { mdAlternate } from '@/lib/markdown/paths'
 import { AnswerPage } from '@/components/answer/AnswerPage'
 import { CONTENT, PAGE } from '@/content/answers/commercial-insurance-appointment-setting'
 
-const TITLE = 'Commercial Insurance Appointment Setting: Cost and Fit'
+const TITLE = 'Commercial Insurance Appointment Setting Services and Cost'
 const DESCRIPTION =
-  'Insurance appointment setting services, judged by an agency owner. The four jobs, what counts as a meeting, vendors vs an in-house caller, and the price.'
+  'Appointment setting services for commercial insurance agencies: what a qualified meeting is, the four jobs a vendor must do, and where pricing sits.'
 
 export const metadata: Metadata = {
   title: TITLE,

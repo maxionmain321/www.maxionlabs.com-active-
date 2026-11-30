@@ -262,7 +262,6 @@ export const SEARCH_TARGETS: SearchTarget[] = [
         '6 of 10 results are written for agency owners or founders (two LinkedIn pieces, an r/InsuranceAgent owner thread, Brightway, a YouTube agency-growth video, Ease), 4 are solo agents starting out or growing a personal book.',
       checked: SERP_DATE,
     },
-    page: '/why-insurance-agency-stopped-growing',
   },
   {
     query: 'insurance agency growth',
@@ -280,6 +279,7 @@ export const SEARCH_TARGETS: SearchTarget[] = [
         '9 of 9 results are written for agency owners (Renaissance, two r/InsuranceAgent owner threads, Zywave, Sage, SIAA, Applied GA, a LinkedIn growth-strategies piece, Kaplan).',
       checked: SERP_DATE,
     },
+    page: '/why-insurance-agency-stopped-growing',
   },
   {
     query: 'abstrakt marketing group reviews',
@@ -384,6 +384,25 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     },
     page: '/insurance-agency-valuation',
   },
+  {
+    query: 'outsourced SDR for an independent insurance agency',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check gap 2026-11-28). OPS _system/data/ai-visibility/runs.csv: ChatGPT-search was asked this exact question 7 times on 2026-11-28 and cited Maxionlabs 0 times; cfemarketingservices.com, callingagency.com, abstraktmg.com and leadsurex.com were cited (cited-domain read from the caller brief, the local runs.csv held only the 2026-11-16 and 2026-11-21 runs of this question on 2026-11-30). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-28',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. The cited sources are vendors selling outsourced SDR or appointment services to insurance agencies (cfemarketingservices.com, callingagency.com, abstraktmg.com, leadsurex.com); the reader is an agency owner, but the vendor pages also serve producers and solo agents, so the page says who it is not for.',
+      checked: '2026-11-28',
+    },
+    page: '/outsourced-sdr-insurance-agency',
+  },
 ]
 
 /** A query has evidence when Google autocomplete returned it (or an extension of it) or Ahrefs puts it in a bucket. */
@@ -404,6 +423,8 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   // An AI-answer page, not a search page: Max approved it 2026-11-21 (MAX-738) because ChatGPT answers this buyer question
   // from vendor-written lists. No autocomplete string, Serpstat volume unmeasured (limits exceeded). See its registry row.
   '/best-appointment-setting-companies-commercial-insurance',
+  // AI-check gap 2026-11-28: ChatGPT-search asked this 7 times, cited us 0 times. No Google autocomplete or volume measured.
+  '/outsourced-sdr-insurance-agency',
 ]
 
 /**

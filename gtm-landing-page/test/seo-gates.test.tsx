@@ -25,6 +25,7 @@ import LeadsPage from '@/app/commercial-insurance-leads/page'
 import StoppedGrowingPage from '@/app/why-insurance-agency-stopped-growing/page'
 import HireProducerPage from '@/app/hire-producer-or-book-meetings/page'
 import ValuationPage from '@/app/insurance-agency-valuation/page'
+import OutsourcedSdrPage from '@/app/outsourced-sdr-insurance-agency/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
 import BestCompaniesPage from '@/app/best-appointment-setting-companies-commercial-insurance/page'
 
@@ -61,6 +62,7 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/insurance-agency-valuation': () => <ValuationPage />,
   '/abstrakt-alternative': () => <AbstraktPage />,
   '/best-appointment-setting-companies-commercial-insurance': () => <BestCompaniesPage />,
+  '/outsourced-sdr-insurance-agency': () => <OutsourcedSdrPage />,
 }
 
 /** The first N words a reader meets on an answer page: eyebrow, h1 and lede, down to the table of contents. */
@@ -203,6 +205,7 @@ describe('owner-language guard', () => {
     ['/insurance-agency-valuation', () => <ValuationPage />],
     ['/abstrakt-alternative', () => <AbstraktPage />],
     ['/best-appointment-setting-companies-commercial-insurance', () => <BestCompaniesPage />],
+    ['/outsourced-sdr-insurance-agency', () => <OutsourcedSdrPage />],
   ]
 
   it('covers every answer page', () => {

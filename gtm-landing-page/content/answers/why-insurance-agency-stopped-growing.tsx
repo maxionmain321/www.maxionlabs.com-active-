@@ -54,13 +54,13 @@ export const UPDATED = '2026-11-16'
 
 export const PAGE: SitePage = {
   path: '/why-insurance-agency-stopped-growing',
-  title: 'How to grow an insurance agency when new business is flat',
+  title: 'Insurance agency growth flat? Find which of 3 causes',
   description:
-    'New business flat? One of three causes, the service trap, nobody owns new business, or too many small accounts. A 10 minute check says which, and the fix.',
+    'Insurance agency growth flat? It is one of three causes: the service trap, nobody owns new business, or too many small accounts. A 10 minute check says which.',
   kind: 'answer',
   changeFrequency: 'monthly',
   updated: UPDATED,
-  targetQuery: 'how to grow an insurance agency',
+  targetQuery: 'insurance agency growth',
 }
 
 const TH = `text-left align-top px-3 py-2.5 text-xs uppercase tracking-wide ${MUTED} font-medium border-b ${LINE}`
@@ -114,13 +114,13 @@ export const CONTENT: AnswerPageProps = {
   eyebrow: 'For owners of commercial P&C and benefits agencies with 2 or more producers. Not for solo agents or personal lines shops.',
   h1: 'How to grow an insurance agency when new business went flat, and which of the 3 causes is yours',
   lede:
-    "When an owner asks how to grow the agency, the real question is why new business stopped. One of three causes. The service trap, producers spend the week on renewals. Nobody owns new business, so it's referrals plus whoever had a slow week. Too many small accounts, so the service desk is full. One 10 minute check tells you which, the calendar-and-book check.",
+    "An insurance agency stops growing when producers get stuck in the service trap, nobody owns new business, or too many small accounts fill the service desk. The calendar-and-book check tells you which one is yours in about 10 minutes. What restarts growth is giving new business one owner and a weekly block, and taking service off that desk.",
   published: PUBLISHED,
   updated: UPDATED,
   sections: [
     {
       id: 'three-causes',
-      heading: 'New business goes flat for one of three causes',
+      heading: 'Why insurance agency growth goes flat: one of three causes',
       body: (
         <>
           <p>
