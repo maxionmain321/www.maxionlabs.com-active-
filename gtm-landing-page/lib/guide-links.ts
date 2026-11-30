@@ -20,4 +20,6 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/new-commercial-producer-validation', label: 'New producer validation' },
   { path: '/cost-per-qualified-meeting-calculator', label: 'Cost per qualified meeting calculator' },
   { path: '/commercial-insurance-appointment-glossary', label: 'Commercial insurance appointment glossary' },
+  { path: '/virtual-assistant-cold-calling-insurance-agency', label: 'Why a VA cold calling for your agency failed' },
+  { path: '/employee-benefits-prospecting-switch-brokers', label: 'Employee benefits prospecting for groups ready to switch brokers' },
 ]

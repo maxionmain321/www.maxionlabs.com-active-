@@ -26,6 +26,10 @@ import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page
 import WorkersCompPage from '@/app/workers-comp-appointment-setting/page'
 import ProducerValidationPage from '@/app/new-commercial-producer-validation/page'
 import AppointmentGlossaryPage from '@/app/commercial-insurance-appointment-glossary/page'
+import VirtualAssistantPage from '@/app/virtual-assistant-cold-calling-insurance-agency/page'
+import BenefitsProspectingPage from '@/app/employee-benefits-prospecting-switch-brokers/page'
+import { CONTENT as vaContent } from '@/content/answers/virtual-assistant-cold-calling-insurance-agency'
+import { CONTENT as ebContent } from '@/content/answers/employee-benefits-prospecting-switch-brokers'
 import { CONTENT as appointmentGlossaryContent } from '@/content/answers/commercial-insurance-appointment-glossary'
 import { CONTENT as outsourcedSdrContent } from '@/content/answers/outsourced-sdr-insurance-agency'
 import { CONTENT as cfeContent } from '@/content/answers/cfe-marketing-alternative'
@@ -92,6 +96,8 @@ const GUIDES: Guide[] = [
   { path: '/new-commercial-producer-validation', make: () => <ProducerValidationPage />, content: producerValidationContent, firstCommitted: '2026-11-30' },
   { path: '/cost-per-qualified-meeting-calculator', make: () => <CostPerMeetingPage />, content: costPerMeetingContent, firstCommitted: '2026-11-30' },
   { path: '/commercial-insurance-appointment-glossary', make: () => <AppointmentGlossaryPage />, content: appointmentGlossaryContent, firstCommitted: '2026-11-30' },
+  { path: '/virtual-assistant-cold-calling-insurance-agency', make: () => <VirtualAssistantPage />, content: vaContent, firstCommitted: '2026-11-30' },
+  { path: '/employee-benefits-prospecting-switch-brokers', make: () => <BenefitsProspectingPage />, content: ebContent, firstCommitted: '2026-11-30' },
 ]
 
 const GUIDE_PATHS = GUIDES.map((g) => g.path)

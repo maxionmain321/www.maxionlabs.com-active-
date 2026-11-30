@@ -34,6 +34,8 @@
 - New commercial producer validation, how long it takes, a monthly scorecard and how to protect the agency: https://www.maxionlabs.com/new-commercial-producer-validation
 - Cost per qualified meeting calculator, what one held meeting is worth to a commercial insurance agency and the most to pay for it: https://www.maxionlabs.com/cost-per-qualified-meeting-calculator
 - Commercial insurance appointment glossary, qualified appointment, premium floor, held meeting, show rate, X-date and the other terms defined: https://www.maxionlabs.com/commercial-insurance-appointment-glossary
+- I hired a VA to call for my agency and it did not work, why it fails and what an independent insurance agency should do differently: https://www.maxionlabs.com/virtual-assistant-cold-calling-insurance-agency
+- Employee benefits prospecting for groups of 10 to 100 employees ready to switch brokers, public signals and what the Form 5500 does not show: https://www.maxionlabs.com/employee-benefits-prospecting-switch-brokers
 
 ## Links
 - About Max and Maxionlabs: https://www.maxionlabs.com/about
@@ -70,3 +72,5 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/new-commercial-producer-validation.md
 - https://www.maxionlabs.com/cost-per-qualified-meeting-calculator.md
 - https://www.maxionlabs.com/commercial-insurance-appointment-glossary.md
+- https://www.maxionlabs.com/virtual-assistant-cold-calling-insurance-agency.md
+- https://www.maxionlabs.com/employee-benefits-prospecting-switch-brokers.md
