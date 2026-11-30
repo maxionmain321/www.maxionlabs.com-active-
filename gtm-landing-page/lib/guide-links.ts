@@ -13,4 +13,6 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/abstrakt-alternative', label: 'Maxionlabs and Abstrakt compared' },
   { path: '/best-appointment-setting-companies-commercial-insurance', label: 'Appointment setting companies compared' },
   { path: '/outsourced-sdr-insurance-agency', label: 'Outsourced SDR for an insurance agency' },
+  { path: '/cfe-marketing-alternative', label: 'Maxionlabs and CFE Marketing Services compared' },
+  { path: '/getinsureleads-alternative', label: 'Maxionlabs and InsureLeads compared' },
 ]

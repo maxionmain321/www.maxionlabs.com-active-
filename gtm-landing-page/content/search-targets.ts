@@ -403,6 +403,44 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     },
     page: '/outsourced-sdr-insurance-agency',
   },
+  {
+    query: 'cfe marketing services alternative',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check cited rival 2026-11-28). cfemarketingservices.com is the rival our weekly ChatGPT-search check cited most often (OPS _system/data/ai-visibility/runs.csv, read from the caller brief 2026-11-30; the local file was not re-opened). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. CFE sells appointment setting to US B2B companies and lists commercial insurance agencies as one industry (cfemarketingservices.com, read 2026-11-30), so a reader of this query can be an agency owner or a buyer from any industry. The page says who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/cfe-marketing-alternative',
+  },
+  {
+    query: 'getinsureleads alternative',
+    side: 'mixed',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check cited rival 2026-11-28, page requested by Max 2026-11-30). getinsureleads.com sells leads to agents, mostly personal lines (read 2026-11-30). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. InsureLeads sells leads to individual agents and agencies, mostly Medicare, final expense, life, auto and home, with Commercial Truck the one commercial line (getinsureleads.com, read 2026-11-30). The reader is often a producer or solo agent, so the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/getinsureleads-alternative',
+  },
 ]
 
 /** A query has evidence when Google autocomplete returned it (or an extension of it) or Ahrefs puts it in a bucket. */
@@ -425,6 +463,9 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   '/best-appointment-setting-companies-commercial-insurance',
   // AI-check gap 2026-11-28: ChatGPT-search asked this 7 times, cited us 0 times. No Google autocomplete or volume measured.
   '/outsourced-sdr-insurance-agency',
+  // AI-check cited rival 2026-11-28: comparison pages for rivals the ChatGPT-search check cites. No Google autocomplete or volume measured.
+  '/cfe-marketing-alternative',
+  '/getinsureleads-alternative',
 ]
 
 /**

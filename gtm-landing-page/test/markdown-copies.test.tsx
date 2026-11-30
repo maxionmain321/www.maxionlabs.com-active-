@@ -105,6 +105,8 @@ describe('alternate link', () => {
       '/why-insurance-agency-stopped-growing': () => import('@/app/why-insurance-agency-stopped-growing/page'),
       '/insurance-agency-valuation': () => import('@/app/insurance-agency-valuation/page'),
       '/outsourced-sdr-insurance-agency': () => import('@/app/outsourced-sdr-insurance-agency/page'),
+      '/cfe-marketing-alternative': () => import('@/app/cfe-marketing-alternative/page'),
+      '/getinsureleads-alternative': () => import('@/app/getinsureleads-alternative/page'),
     }
     for (const [p, load] of Object.entries(mods)) {
       const m = await load()
