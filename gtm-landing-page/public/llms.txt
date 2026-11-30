@@ -30,6 +30,8 @@
 - CFE Marketing Services compared with Maxionlabs, what CFE publishes and what to ask it in writing: https://www.maxionlabs.com/cfe-marketing-alternative
 - LeadSureX compared with Maxionlabs, what LeadSureX publishes and what to ask it in writing: https://www.maxionlabs.com/leadsurex-alternative
 - InsureLeads (getinsureleads.com) compared with Maxionlabs, what it publishes and what to ask a lead vendor: https://www.maxionlabs.com/getinsureleads-alternative
+- Lead Orchard compared with Maxionlabs, what Lead Orchard publishes and what to ask it in writing: https://www.maxionlabs.com/lead-orchard-alternative
+- Quality Contact Solutions compared with Maxionlabs, what it publishes on pricing and insurance work and what to ask it in writing: https://www.maxionlabs.com/quality-contact-solutions-alternative
 - Workers comp appointment setting for 5 to 200 employee businesses, renewal timing and sending without burning your agency name: https://www.maxionlabs.com/workers-comp-appointment-setting
 - New commercial producer validation, how long it takes, a monthly scorecard and how to protect the agency: https://www.maxionlabs.com/new-commercial-producer-validation
 - Cost per qualified meeting calculator, what one held meeting is worth to a commercial insurance agency and the most to pay for it: https://www.maxionlabs.com/cost-per-qualified-meeting-calculator
@@ -66,6 +68,8 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/cfe-marketing-alternative.md
 - https://www.maxionlabs.com/leadsurex-alternative.md
 - https://www.maxionlabs.com/getinsureleads-alternative.md
+- https://www.maxionlabs.com/lead-orchard-alternative.md
+- https://www.maxionlabs.com/quality-contact-solutions-alternative.md
 - https://www.maxionlabs.com/workers-comp-appointment-setting.md
 - https://www.maxionlabs.com/new-commercial-producer-validation.md
 - https://www.maxionlabs.com/cost-per-qualified-meeting-calculator.md

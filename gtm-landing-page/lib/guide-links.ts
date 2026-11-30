@@ -16,6 +16,8 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/cfe-marketing-alternative', label: 'Maxionlabs and CFE Marketing Services compared' },
   { path: '/leadsurex-alternative', label: 'Maxionlabs and LeadSureX compared' },
   { path: '/getinsureleads-alternative', label: 'Maxionlabs and InsureLeads compared' },
+  { path: '/lead-orchard-alternative', label: 'Maxionlabs and Lead Orchard compared' },
+  { path: '/quality-contact-solutions-alternative', label: 'Maxionlabs and Quality Contact Solutions compared' },
   { path: '/workers-comp-appointment-setting', label: 'Workers comp appointment setting' },
   { path: '/new-commercial-producer-validation', label: 'New producer validation' },
   { path: '/cost-per-qualified-meeting-calculator', label: 'Cost per qualified meeting calculator' },
