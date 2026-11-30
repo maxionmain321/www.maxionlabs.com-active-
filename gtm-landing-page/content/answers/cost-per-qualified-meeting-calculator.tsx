@@ -41,7 +41,7 @@ export const CONTENT: AnswerPageProps = {
   eyebrow: 'For owners of commercial P&C and benefits agencies with 2 or more producers. Not for solo agents or personal lines shops.',
   h1: 'How much should you pay for a qualified sales meeting with a commercial insurance owner?',
   lede:
-    'Up to what one held meeting is likely to earn you in the first year, and not a dollar more. That is your break-even price. In the example below, an account with $25,000 of premium at a 12% commission leaves $1,800 net after producer pay and servicing, and with 1 in 5 held meetings closing, one meeting is worth $360. Those are example numbers, not a market figure. Put in yours and the page works out your own break-even.',
+    'Up to what one held meeting is likely to earn you in the first year, and not a dollar more. That is your break-even price. In the example below, an account with $50,000 of premium at a 12% commission leaves $3,600 net after producer pay and servicing, and with 1 in 5 held meetings closing, one meeting is worth $720. Those are example numbers, not a market figure. Put in yours and the page works out your own break-even.',
   published: PUBLISHED,
   updated: UPDATED,
   sections: [
@@ -83,17 +83,17 @@ export const CONTENT: AnswerPageProps = {
             </p>
             <p className={`${SERIF} text-lg ${INK}`}>The example, worked by hand</p>
             <ol className="list-decimal pl-5 flex flex-col gap-2">
-              <li>$25,000 x 12% = $3,000 of commission on one account in its first year.</li>
-              <li>$3,000 minus 40% = $1,800 net first year, after producer split and servicing.</li>
-              <li>$1,800 x 20% = $360 for one held meeting, because 1 in 5 closes.</li>
+              <li>$50,000 x 12% = $6,000 of commission on one account in its first year.</li>
+              <li>$6,000 minus 40% = $3,600 net first year, after producer split and servicing.</li>
+              <li>$3,600 x 20% = $720 for one held meeting, because 1 in 5 closes.</li>
               <li>1 in 5 means about 5 held meetings for each account you win.</li>
             </ol>
             <p>
-              If you keep the account, each renewal year adds about $1,800 net. That is not counted in the break-even,
+              If you keep the account, each renewal year adds about $3,600 net. That is not counted in the break-even,
               and there is no multi-year total here.
             </p>
             <p className={`text-sm ${MUTED} leading-relaxed`}>
-              All four inputs are illustrative. The $25,000, the 12% and the 20% are mine to show the arithmetic, not a
+              All four inputs are illustrative. The $50,000, the 12% and the 20% are mine to show the arithmetic, not a
               benchmark, and I did not find a published figure I could open for any of them. The 40% is our assumption,
               so use your own producer pay and servicing, plus owner time if it applies. Break-even is the floor, not
               a reason to buy. You want profit above it, and the first year only, so the cash comes in over the year.
@@ -152,7 +152,7 @@ export const CONTENT: AnswerPageProps = {
   faq: [
     {
       q: 'How much should I pay for a qualified commercial insurance meeting?',
-      a: 'No more than the net first-year contribution it is likely to earn: premium x commission rate x (1 - producer split and servicing %) x close rate. In our example, $25,000 x 12% x 60% x 20% is $360. Those are illustrative numbers, not a market figure, and yours will differ. It counts the first year only.',
+      a: 'No more than the net first-year contribution it is likely to earn: premium x commission rate x (1 - producer split and servicing %) x close rate. In our example, $50,000 x 12% x 60% x 20% is $720. Those are illustrative numbers, not a market figure, and yours will differ. It counts the first year only.',
     },
     {
       q: 'What close rate should I use?',

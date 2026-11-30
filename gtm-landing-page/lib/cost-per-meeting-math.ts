@@ -2,7 +2,7 @@
  * Arithmetic for the calculator on /cost-per-qualified-meeting-calculator. Doctrine: 00_foundation/offer-v3.md
  * "First-year break-even": net first-year contribution per account x close rate on held meetings. Net means commission
  * minus producer pay and servicing. Never a gross or multi-year commission figure as proof. Every default is an
- * illustration, not a market figure: $25,000 premium is the example account the other guides use, 12% is a round
+ * illustration, not a market figure: $50,000 premium is an example mid-size commercial account, 12% is a round
  * commission, 40% producer split plus servicing is our assumption, 1 in 5 is the offer-v3 close-rate assumption
  * (assumed, not measured). No benchmark is shown because none was read live.
  */
@@ -16,7 +16,7 @@ export type MeetingInput = {
 }
 
 export const DEFAULTS: MeetingInput = {
-  premium: 25_000,
+  premium: 50_000,
   commissionPct: 12,
   costPct: 40,
   closePct: 20,
