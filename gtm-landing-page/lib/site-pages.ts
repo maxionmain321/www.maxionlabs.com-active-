@@ -66,7 +66,7 @@ export const STATIC_PAGES: SitePage[] = [
 ]
 
 /** Answer pages own their metadata in content/answers/<route>.tsx; listed here in priority order. */
-export const ANSWER_PAGES: SitePage[] = [] = [] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation, costPerMeeting, appointmentGlossary, targetList, pilot, vaCalling, benefitsProspecting, ] = [appointmentSetting, prospectingIncumbent, ownerTopProducer]
+export const ANSWER_PAGES: SitePage[] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation, costPerMeeting, appointmentGlossary, targetList, pilot, vaCalling, benefitsProspecting, prospectingIncumbent, ownerTopProducer]
 
 /** The /results hub first, then one row per case study, from the same data the pages render. */
 export const RESULTS_PAGES: SitePage[] = [RESULTS_HUB, ...caseStudyPages()]
