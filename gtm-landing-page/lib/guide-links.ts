@@ -20,4 +20,6 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/new-commercial-producer-validation', label: 'New producer validation' },
   { path: '/cost-per-qualified-meeting-calculator', label: 'Cost per qualified meeting calculator' },
   { path: '/commercial-insurance-appointment-glossary', label: 'Commercial insurance appointment glossary' },
+  { path: '/prospecting-when-incumbent-agent-finds-out', label: 'Prospecting when the incumbent agent finds out' },
+  { path: '/owner-top-producer-add-outbound', label: 'Owner is the top producer: add outbound' },
 ]

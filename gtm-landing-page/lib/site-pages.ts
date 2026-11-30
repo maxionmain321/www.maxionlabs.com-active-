@@ -16,6 +16,8 @@ import { PAGE as workersComp } from '@/content/answers/workers-comp-appointment-
 import { PAGE as producerValidation } from '@/content/answers/new-commercial-producer-validation'
 import { PAGE as costPerMeeting } from '@/content/answers/cost-per-qualified-meeting-calculator'
 import { PAGE as appointmentGlossary } from '@/content/answers/commercial-insurance-appointment-glossary'
+import { PAGE as prospectingIncumbent } from '@/content/answers/prospecting-when-incumbent-agent-finds-out'
+import { PAGE as ownerTopProducer } from '@/content/answers/owner-top-producer-add-outbound'
 import { PRICING_PAGE } from '@/content/answers/pricing'
 import { RESULTS_HUB, caseStudyPages } from '@/content/case-studies'
 
@@ -60,7 +62,7 @@ export const STATIC_PAGES: SitePage[] = [
 ]
 
 /** Answer pages own their metadata in content/answers/<route>.tsx; listed here in priority order. */
-export const ANSWER_PAGES: SitePage[] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation, costPerMeeting, appointmentGlossary]
+export const ANSWER_PAGES: SitePage[] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation, costPerMeeting, appointmentGlossary, prospectingIncumbent, ownerTopProducer]
 
 /** The /results hub first, then one row per case study, from the same data the pages render. */
 export const RESULTS_PAGES: SitePage[] = [RESULTS_HUB, ...caseStudyPages()]

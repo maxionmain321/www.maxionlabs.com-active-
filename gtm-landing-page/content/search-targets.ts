@@ -480,6 +480,44 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     page: '/workers-comp-appointment-setting',
   },
   {
+    query: 'prospecting when incumbent agent finds out',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check zero-citation question 2026-11-30, owner-worded call question: "how do I get a first meeting with a business owner when the incumbent agent will find out"; ChatGPT-search answers cited 7 different domains, none ours, run file _system/data/ai-visibility/runs-calls.csv). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. The question is an agency owner or producer asking how to approach an owner who has an agent, so the reader may be a producer; the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/prospecting-when-incumbent-agent-finds-out',
+  },
+  {
+    query: 'owner top producer add outbound',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check zero-citation question 2026-11-30, owner-worded call question: "the owner is the top producer and growth stops when I step out, how do I add outbound without hiring"; ChatGPT-search answers cited 7 different domains, none ours, run file _system/data/ai-visibility/runs-calls.csv). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. The asker is an agency owner who is also the top producer, so the reader is owner-side; the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/owner-top-producer-add-outbound',
+  },
+  {
     query: 'new commercial producer validation',
     side: 'owner',
     evidence: {
@@ -570,6 +608,10 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   '/cost-per-qualified-meeting-calculator',
   // glossary, backlog item 11, 2026-11-30: a definitions page, no Google autocomplete or volume measured.
   '/commercial-insurance-appointment-glossary',
+  // AI-check zero-citation question 2026-11-30: ChatGPT-search cited 7 different domains for each of these owner questions and never us.
+  // No Google autocomplete or volume measured for either wording.
+  '/prospecting-when-incumbent-agent-finds-out',
+  '/owner-top-producer-add-outbound',
 ]
 
 /**

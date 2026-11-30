@@ -34,6 +34,8 @@
 - New commercial producer validation, how long it takes, a monthly scorecard and how to protect the agency: https://www.maxionlabs.com/new-commercial-producer-validation
 - Cost per qualified meeting calculator, what one held meeting is worth to a commercial insurance agency and the most to pay for it: https://www.maxionlabs.com/cost-per-qualified-meeting-calculator
 - Commercial insurance appointment glossary, qualified appointment, premium floor, held meeting, show rate, X-date and the other terms defined: https://www.maxionlabs.com/commercial-insurance-appointment-glossary
+- Prospecting when the incumbent agent finds out, what to say, what not to say and when to reach out before renewal: https://www.maxionlabs.com/prospecting-when-incumbent-agent-finds-out
+- Owner is the top producer, which sales tasks to hand off, which to keep, and a worksheet for the hours freed: https://www.maxionlabs.com/owner-top-producer-add-outbound
 
 ## Links
 - About Max and Maxionlabs: https://www.maxionlabs.com/about
@@ -70,3 +72,5 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/new-commercial-producer-validation.md
 - https://www.maxionlabs.com/cost-per-qualified-meeting-calculator.md
 - https://www.maxionlabs.com/commercial-insurance-appointment-glossary.md
+- https://www.maxionlabs.com/prospecting-when-incumbent-agent-finds-out.md
+- https://www.maxionlabs.com/owner-top-producer-add-outbound.md

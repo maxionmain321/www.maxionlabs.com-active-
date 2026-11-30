@@ -23,6 +23,8 @@ import WorkersCompPage from '@/app/workers-comp-appointment-setting/page'
 import ProducerValidationPage from '@/app/new-commercial-producer-validation/page'
 import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page'
 import AppointmentGlossaryPage from '@/app/commercial-insurance-appointment-glossary/page'
+import ProspectingIncumbentPage from '@/app/prospecting-when-incumbent-agent-finds-out/page'
+import OwnerTopProducerPage from '@/app/owner-top-producer-add-outbound/page'
 
 /**
  * Path to the element the live page renders: the same components and content objects, so the Markdown copy cannot
@@ -49,6 +51,8 @@ const ELEMENTS: Record<string, () => ReactElement> = {
   '/new-commercial-producer-validation': () => <ProducerValidationPage />,
   '/cost-per-qualified-meeting-calculator': () => <CostPerMeetingPage />,
   '/commercial-insurance-appointment-glossary': () => <AppointmentGlossaryPage />,
+  '/prospecting-when-incumbent-agent-finds-out': () => <ProspectingIncumbentPage />,
+  '/owner-top-producer-add-outbound': () => <OwnerTopProducerPage />,
   ...Object.fromEntries(CASE_STUDIES.map((c) => [`${RESULTS_PATH}/${c.slug}`, () => <CaseStudyPage study={c} />])),
 }
 
