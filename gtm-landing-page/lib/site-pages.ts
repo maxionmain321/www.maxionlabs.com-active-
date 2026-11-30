@@ -12,6 +12,8 @@ import { PAGE as outsourcedSdr } from '@/content/answers/outsourced-sdr-insuranc
 import { PAGE as cfeAlternative } from '@/content/answers/cfe-marketing-alternative'
 import { PAGE as leadsurexAlternative } from '@/content/answers/leadsurex-alternative'
 import { PAGE as getInsureLeadsAlternative } from '@/content/answers/getinsureleads-alternative'
+import { PAGE as leadOrchardAlternative } from '@/content/answers/lead-orchard-alternative'
+import { PAGE as qcsAlternative } from '@/content/answers/quality-contact-solutions-alternative'
 import { PAGE as workersComp } from '@/content/answers/workers-comp-appointment-setting'
 import { PAGE as vaCalling } from '@/content/answers/virtual-assistant-cold-calling-insurance-agency'
 import { PAGE as benefitsProspecting } from '@/content/answers/employee-benefits-prospecting-switch-brokers'
@@ -66,7 +68,7 @@ export const STATIC_PAGES: SitePage[] = [
 ]
 
 /** Answer pages own their metadata in content/answers/<route>.tsx; listed here in priority order. */
-export const ANSWER_PAGES: SitePage[] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation, costPerMeeting, appointmentGlossary, targetList, pilot, vaCalling, benefitsProspecting, prospectingIncumbent, ownerTopProducer]
+export const ANSWER_PAGES: SitePage[] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation, costPerMeeting, appointmentGlossary, targetList, pilot, vaCalling, benefitsProspecting, prospectingIncumbent, ownerTopProducer, leadOrchardAlternative, qcsAlternative]
 
 /** The /results hub first, then one row per case study, from the same data the pages render. */
 export const RESULTS_PAGES: SitePage[] = [RESULTS_HUB, ...caseStudyPages()]

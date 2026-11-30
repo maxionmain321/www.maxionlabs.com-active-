@@ -29,6 +29,8 @@ import OutsourcedSdrPage from '@/app/outsourced-sdr-insurance-agency/page'
 import CfeAlternativePage from '@/app/cfe-marketing-alternative/page'
 import LeadsurexAlternativePage from '@/app/leadsurex-alternative/page'
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
+import LeadOrchardAlternativePage from '@/app/lead-orchard-alternative/page'
+import QualityContactSolutionsAlternativePage from '@/app/quality-contact-solutions-alternative/page'
 import WorkersCompPage from '@/app/workers-comp-appointment-setting/page'
 import ProducerValidationPage from '@/app/new-commercial-producer-validation/page'
 import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page'
@@ -79,6 +81,8 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/cfe-marketing-alternative': () => <CfeAlternativePage />,
   '/leadsurex-alternative': () => <LeadsurexAlternativePage />,
   '/getinsureleads-alternative': () => <GetInsureLeadsAlternativePage />,
+  '/lead-orchard-alternative': () => <LeadOrchardAlternativePage />,
+  '/quality-contact-solutions-alternative': () => <QualityContactSolutionsAlternativePage />,
   '/workers-comp-appointment-setting': () => <WorkersCompPage />,
   '/new-commercial-producer-validation': () => <ProducerValidationPage />,
   '/cost-per-qualified-meeting-calculator': () => <CostPerMeetingPage />,
@@ -235,6 +239,8 @@ describe('owner-language guard', () => {
     ['/cfe-marketing-alternative', () => <CfeAlternativePage />],
     ['/leadsurex-alternative', () => <LeadsurexAlternativePage />],
     ['/getinsureleads-alternative', () => <GetInsureLeadsAlternativePage />],
+    ['/lead-orchard-alternative', () => <LeadOrchardAlternativePage />],
+    ['/quality-contact-solutions-alternative', () => <QualityContactSolutionsAlternativePage />],
     ['/workers-comp-appointment-setting', () => <WorkersCompPage />],
     ['/new-commercial-producer-validation', () => <ProducerValidationPage />],
     ['/cost-per-qualified-meeting-calculator', () => <CostPerMeetingPage />],

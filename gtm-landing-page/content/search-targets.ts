@@ -461,6 +461,44 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     page: '/getinsureleads-alternative',
   },
   {
+    query: 'lead orchard alternative',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check cited rival 2026-11-28, page requested by Max 2026-11-30). leadorchard.com sells exclusive commercial P&C insurance appointments to agents (read 2026-11-30). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. Lead Orchard sells appointments to commercial P&C agents, with plans split by business size and no agency size named (leadorchard.com, read 2026-11-30), so a reader can be an owner or a producer. The page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/lead-orchard-alternative',
+  },
+  {
+    query: 'quality contact solutions alternative',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check cited rival 2026-11-28, page requested by Max 2026-11-30). qualitycontactsolutions.com sells outsourced call center programs, with an insurance agency page (read 2026-11-30). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-11-30',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. Quality Contact Solutions runs outbound call center programs for insurance agencies and other industries, and its insurance page does not say commercial lines (qualitycontactsolutions.com, read 2026-11-30). The reader can be an owner or a producer, so the page says in the first 200 words who it is not for.',
+      checked: '2026-11-30',
+    },
+    page: '/quality-contact-solutions-alternative',
+  },
+  {
     query: 'workers comp appointment setting',
     side: 'owner',
     evidence: {
@@ -676,6 +714,8 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   '/cfe-marketing-alternative',
   '/leadsurex-alternative',
   '/getinsureleads-alternative',
+  '/lead-orchard-alternative',
+  '/quality-contact-solutions-alternative',
   // AI-check zero-citation question 2026-11-30: ChatGPT-search answers cited 9 and 8 different domains for these owner questions
   // (3 answers each) and never us. No Google autocomplete or volume measured for either wording.
   '/workers-comp-appointment-setting',
