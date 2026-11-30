@@ -116,6 +116,8 @@ describe('alternate link', () => {
       '/appointment-setting-pilot-insurance-agency': () => import('@/app/appointment-setting-pilot-insurance-agency/page'),
       '/virtual-assistant-cold-calling-insurance-agency': () => import('@/app/virtual-assistant-cold-calling-insurance-agency/page'),
       '/employee-benefits-prospecting-switch-brokers': () => import('@/app/employee-benefits-prospecting-switch-brokers/page'),
+      '/prospecting-when-incumbent-agent-finds-out': () => import('@/app/prospecting-when-incumbent-agent-finds-out/page'),
+      '/owner-top-producer-add-outbound': () => import('@/app/owner-top-producer-add-outbound/page'),
     }
     for (const [p, load] of Object.entries(mods)) {
       const m = await load()

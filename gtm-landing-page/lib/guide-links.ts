@@ -24,4 +24,6 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/appointment-setting-pilot-insurance-agency', label: 'What an appointment setting pilot should include' },
   { path: '/virtual-assistant-cold-calling-insurance-agency', label: 'Why a VA cold calling for your agency failed' },
   { path: '/employee-benefits-prospecting-switch-brokers', label: 'Employee benefits prospecting for groups ready to switch brokers' },
+  { path: '/prospecting-when-incumbent-agent-finds-out', label: 'Prospecting when the incumbent agent finds out' },
+  { path: '/owner-top-producer-add-outbound', label: 'Owner is the top producer: add outbound' },
 ]

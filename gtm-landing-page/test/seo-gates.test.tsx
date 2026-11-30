@@ -37,6 +37,8 @@ import PilotPage from '@/app/appointment-setting-pilot-insurance-agency/page'
 import AppointmentGlossaryPage from '@/app/commercial-insurance-appointment-glossary/page'
 import VirtualAssistantPage from '@/app/virtual-assistant-cold-calling-insurance-agency/page'
 import BenefitsProspectingPage from '@/app/employee-benefits-prospecting-switch-brokers/page'
+import ProspectingIncumbentPage from '@/app/prospecting-when-incumbent-agent-finds-out/page'
+import OwnerTopProducerPage from '@/app/owner-top-producer-add-outbound/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
 import BestCompaniesPage from '@/app/best-appointment-setting-companies-commercial-insurance/page'
 
@@ -85,6 +87,8 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/appointment-setting-pilot-insurance-agency': () => <PilotPage />,
   '/virtual-assistant-cold-calling-insurance-agency': () => <VirtualAssistantPage />,
   '/employee-benefits-prospecting-switch-brokers': () => <BenefitsProspectingPage />,
+  '/prospecting-when-incumbent-agent-finds-out': () => <ProspectingIncumbentPage />,
+  '/owner-top-producer-add-outbound': () => <OwnerTopProducerPage />,
 }
 
 /** The first N words a reader meets on an answer page: eyebrow, h1 and lede, down to the table of contents. */
@@ -239,6 +243,8 @@ describe('owner-language guard', () => {
     ['/appointment-setting-pilot-insurance-agency', () => <PilotPage />],
     ['/virtual-assistant-cold-calling-insurance-agency', () => <VirtualAssistantPage />],
     ['/employee-benefits-prospecting-switch-brokers', () => <BenefitsProspectingPage />],
+    ['/prospecting-when-incumbent-agent-finds-out', () => <ProspectingIncumbentPage />],
+    ['/owner-top-producer-add-outbound', () => <OwnerTopProducerPage />],
   ]
 
   it('covers every answer page', () => {
