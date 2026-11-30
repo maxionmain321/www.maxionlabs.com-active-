@@ -64,7 +64,7 @@ import { TwoBuckets, CalendarTest, ProducerTimeline, StackedCost, MeetingsFunnel
 
 /** First commit of this file (git log --diff-filter=A) and the last content change. Article datePublished / dateModified, sitemap lastmod. */
 export const PUBLISHED = '2026-11-15'
-export const UPDATED = '2026-11-16'
+export const UPDATED = '2026-11-30'
 
 export const PAGE: SitePage = {
   path: '/hire-producer-or-book-meetings',
@@ -159,7 +159,7 @@ export const CONTENT: AnswerPageProps = {
           <Idea>Two numbers per producer, off the calendar.</Idea>
           <ol className="list-decimal pl-5 flex flex-col gap-2">
             <li>
-              Sales meetings held last month above your floor, $25,000 in premium or 20 enrolled lives, renewal
+              Sales meetings held last month above your floor, $25,000 in premium or 20 enrolled lives. Renewal
               reviews and service calls don&apos;t count.
             </li>
             <li>Who got each one, the producer, a referral partner, you, or it walked in.</li>
@@ -180,7 +180,6 @@ export const CONTENT: AnswerPageProps = {
           </p>
           <Quote text="They have three years to succeed but not three years to fail." who="Steve Goble, The Mahoney Group, in IA Magazine, February 2024" />
           <ProducerTimeline />
-          <p>Short of meetings, you can test that in 30 days for a lot less.</p>
         </>
       ),
     },
@@ -191,7 +190,7 @@ export const CONTENT: AnswerPageProps = {
         <>
           <Idea>Put your own fee next to the draw. The real difference is what the year buys.</Idea>
           <p>
-            The producer column is a $60,000 draw, near the BLS median for insurance sales agents, $62,280 in May 2025.
+            The producer column is a $60,000 draw, near the BLS median, $62,280 in May 2025.
           </p>
           <StackedCost />
           <Table
@@ -230,7 +229,30 @@ export const CONTENT: AnswerPageProps = {
               ],
             ]}
           />
-          <p>One column buys a coin flip on a person who still needs meetings.</p>
+        </>
+      ),
+    },
+    {
+      id: 'referrals-and-own-calling',
+      heading: 'We already have referrals and our own cold calling, why add more?',
+      body: (
+        <>
+          <p>
+            Outbound adds when your referrals and your own dialing leave producers with open hours, and it doesn&apos;t add
+            when their calendars are already full. Run the test above: count last month&apos;s sales meetings above your
+            floor and who got each one.
+          </p>
+          <ul className="list-disc pl-5 flex flex-col gap-2">
+            <li>
+              <strong>It adds when</strong> the same few partners send most of your new business, or your dialing only happens
+              in the gaps between service work, and a producer is waiting on the next meeting.
+            </li>
+            <li>
+              <strong>It doesn&apos;t add</strong> when producers are full, or referrals and your own calls already fill the
+              calendar with accounts above your floor.
+            </li>
+          </ul>
+          <p>Referrals and your own calling keep running, this is a third lane.</p>
         </>
       ),
     },
@@ -239,18 +261,18 @@ export const CONTENT: AnswerPageProps = {
       heading: 'When hiring another producer is the right call',
       body: (
         <>
-          <Idea>Some agencies should hire.</Idea>
+<Idea>Some agencies should hire.</Idea>
           <ol className="list-decimal pl-5 flex flex-col gap-2">
             <li>
               <strong>Your producers are full.</strong> Good sales meetings every week, the only limit is hours.
-              IdealTraits says the same, hire when you need new revenue and service can absorb more clients.
+              IdealTraits says the same.
             </li>
             <li>
               <strong>You&apos;re opening a new line, office or market,</strong> like benefits into a P&amp;C shop, and
               nobody on the team can run those meetings.
             </li>
             <li>
-              <strong>You&apos;re the only producer</strong> and you want out of production.
+              <strong>You&apos;re the only producer</strong> and want out of production.
             </li>
             <li>
               <strong>You have what a producer needs to validate,</strong> a mentor with time, cash to carry the draw a
@@ -265,7 +287,7 @@ export const CONTENT: AnswerPageProps = {
       heading: 'An insurance producer agreement sets the pay and skips where the meetings come from',
       body: (
         <>
-          <Idea>What ranks for this is carrier forms and state statutes. Yours is the deal with the producer you hire.</Idea>
+          <Idea>What ranks is carrier forms. Yours is the deal with the producer you hire.</Idea>
           <ol className="list-decimal pl-5 flex flex-col gap-2">
             <li>The draw, and when it steps down, IA Magazine&apos;s owners run 100% into year two or three.</li>
             <li>The split on new business against renewals.</li>
@@ -273,8 +295,8 @@ export const CONTENT: AnswerPageProps = {
             <li>The validation date, and what happens on it.</li>
           </ol>
           <p>
-            Almost none say who sets his meetings and how many a month. Put that line in, or it&apos;s a pay plan for
-            an empty calendar. The paper is your lawyer&apos;s job, the five lines are yours.
+            Almost none say who sets his meetings and how many a month. Put that line in, or it&apos;s pay for
+            an empty calendar.
           </p>
         </>
       ),
@@ -289,14 +311,14 @@ export const CONTENT: AnswerPageProps = {
             producer finding 5 to 10 appointments a year could be taking 3 to 4 a month.
           </p>
           <p>
-            It leaves out the managing, the list, the call reviews, the script, the rehire, that&apos;s usually you.
+            It leaves out the managing, the list, the script, the rehire, that&apos;s usually you.
           </p>
           <Quote
             text="we struggle with that. If we were good at that, we wouldn't need to pay you to do it."
             who="President, commercial P&C agency, Tennessee"
           />
           <p>
-            Right if you want to run a sales desk and have the list, the bought kind is on the{' '}
+            Right if you want to run a sales desk and have the list. Bought ones are on the{' '}
             <a href="/commercial-insurance-leads" className="underline underline-offset-2">
               commercial insurance lead generation
             </a>{' '}
@@ -312,15 +334,12 @@ export const CONTENT: AnswerPageProps = {
         <>
           <Idea>One month is a sample, three months is a book that renews.</Idea>
           <p>
-            A $25,000 account at 12% commission is about $3,000 of agency commission a year, gross, before producer pay
-            and servicing, only an illustration. 12 + 15 + 15 is 42 qualified sales meetings, close 1 in 5, about 8
+            A $25,000 account at 12% commission is about $3,000 of agency commission a year, gross, before producer pay, only an illustration. 12 + 15 + 15 is 42 qualified sales meetings, close 1 in 5, about 8
             bound accounts, about $25,000 of gross commission a year against 3 months of plan fees. At 84% retention, the Liberty Mutual figure in IA Magazine, year
             two is about $21,000 for nothing more.
           </p>
           <MeetingsFunnel paid={null} />
-          <p>
-            The floor is only a floor, a $75,000 or $100,000 account counts as one meeting, no extra charge.
-          </p>
+          <p>The floor is only a floor, a $75,000 or $100,000 account counts as one meeting, no extra charge.</p>
         </>
       ),
     },
@@ -337,8 +356,7 @@ export const CONTENT: AnswerPageProps = {
             <a href="/pricing" className="underline underline-offset-2">
               what qualified sales meetings cost
             </a>
-            . Plans are sized to your agency: the standard is 15 qualified appointments a month, with smaller starting plans and plans built around fewer, larger accounts. Held live, no-shows replaced, credit per meeting we miss, your counties locked and
-            never resold.
+            . Plans are sized to your agency: the standard is 15 qualified appointments a month, with smaller starting plans and plans built around fewer, larger accounts. Held live, no-shows replaced, credit per meeting we miss, counties locked.
           </p>
           <p>
             <a href="/commercial-insurance-appointment-setting" className="underline underline-offset-2">
@@ -351,7 +369,7 @@ export const CONTENT: AnswerPageProps = {
             <a href="/#book-call" className="underline underline-offset-2">
               book a call
             </a>{' '}
-            with the two numbers, if you&apos;re short of producers I&apos;ll say so.
+            with the two numbers. Short of producers, I&apos;ll say so.
           </p>
         </>
       ),
@@ -364,7 +382,7 @@ export const CONTENT: AnswerPageProps = {
     },
     {
       q: 'How long does it take a new insurance producer to validate?',
-      a: 'About three years, some plan for five. Most firms know within six months to a year, says Reagan Consulting.',
+      a: 'About three years, some plan for five.',
     },
     {
       q: 'What percentage of insurance producers validate?',
@@ -372,15 +390,15 @@ export const CONTENT: AnswerPageProps = {
     },
     {
       q: 'Should I hire a producer or an account manager first?',
-      a: 'Producers full, service keeping up, the producer. Clients waiting on certificates and renewals, the account manager. Producers not full, service fine, neither, you are short of sales meetings.',
+      a: 'Producers full, service keeping up, the producer. Clients waiting on certificates and renewals, the account manager. Neither, if you are short of sales meetings.',
     },
     {
       q: 'How should I pay a first producer, salary or commission?',
-      a: 'A salary or a 100% draw, then commission as the book grows, usually from year two or three. A 2012 benchmark of 451 commercial producers found salary plus commission, straight commission and draw all in use.',
+      a: 'A salary or a 100% draw, then commission as the book grows, usually from year two or three. A 2012 benchmark of 451 commercial producers found all three structures in use.',
     },
     {
       q: 'What should an insurance producer agreement cover?',
-      a: 'The draw and when it steps down, the split on new business and renewals, who owns the book if he leaves, the validation date, and who sets his meetings. A lawyer in your state writes the paper.',
+      a: 'The draw and when it steps down, the split on new business and renewals, who owns the book if he leaves, the validation date, and who sets his meetings.',
     },
   ],
   sources: [

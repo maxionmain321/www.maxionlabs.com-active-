@@ -116,4 +116,21 @@ describe('/best-appointment-setting-companies-commercial-insurance (comparison p
     expect(container.textContent).not.toContain('$500')
     expect(String(metadata.description)).not.toMatch(/first[- ]meeting|booked/i)
   })
+
+  // Call-mined objection, 2026-11-30: "Do you have commercial insurance proof I can call?"
+  it('answers the commercial-insurance-proof question honestly, quotes only a QUOTABLE row, and tells the buyer what to ask any vendor for', () => {
+    const { container } = render(<Page />)
+    const sec = container.querySelector('section#insurance-proof')
+    expect(sec).not.toBeNull()
+    expect(sec!.querySelector('h2')?.textContent).toBe('Do you have commercial insurance proof I can call?')
+    const t = sec!.textContent ?? ''
+    const first2 = t.replace(sec!.querySelector('h2')!.textContent ?? '', '').split(/(?<=[.?!])\s+/).slice(0, 2).join(' ')
+    expect(first2).toMatch(/not yet|no published commercial insurance/i)
+    expect(t).toMatch(/19 qualified meetings held in one month/)
+    expect(t).toMatch(/reference call/i)
+    expect(t).toMatch(/held/i)
+    expect(PAGE.updated).toBe('2026-11-30')
+    // The comparison table's competitor cells are untouched.
+    expect(PROVIDERS.map((p) => p.name)).toEqual(['Maxionlabs', 'Abstrakt Marketing Group', 'CFE Marketing', 'LeadSureX', 'InsureLeads (getinsureleads.com)', 'EverQuote'])
+  })
 })

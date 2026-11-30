@@ -53,7 +53,7 @@ import {
 
 /** First commit of this file (git log --diff-filter=A) and the last content change. Article datePublished / dateModified, sitemap lastmod. */
 export const PUBLISHED = "2026-11-15";
-export const UPDATED = "2026-11-16";
+export const UPDATED = "2026-11-30";
 
 export const PAGE: SitePage = {
   path: "/commercial-insurance-leads",
@@ -112,9 +112,9 @@ export const CONTENT: AnswerPageProps = {
       body: (
         <>
           <p>
-            A shared commercial lead lands on a Tuesday, like a landscaper with
-            6 trucks asking for a quote. Who in your shop calls him in the next
-            5 minutes? In most agencies I talk to at $2M to $15M, nobody.
+            A shared commercial lead lands on a Tuesday, a landscaper with 6
+            trucks asking for a quote. Who in your shop calls him in the next 5
+            minutes? In most agencies I talk to at $2M to $15M, nobody.
           </p>
           <Quote
             text="We have a system that we could identify who we want to write business with, but we don't have anybody to make the phone calls and make the appointments for us."
@@ -142,9 +142,7 @@ export const CONTENT: AnswerPageProps = {
           </p>
           <LeadsCostPerBound />
           <p>
-            About 2.5 times per bound account, about 6 times the account. And who
-            decided this was a prospect, a form at 11pm, a vendor&apos;s
-            filter, or a person who asked about premium and renewal first?
+            About 2.5 times per bound account, about 6 times the account.
           </p>
         </>
       ),
@@ -251,18 +249,13 @@ export const CONTENT: AnswerPageProps = {
           </Idea>
           <p>
             Intent you didn&apos;t create, at a price a producer can put on a
-            card. EverQuote publishes the rule, a maximum of 3 agents per lead.
+            card. EverQuote&apos;s rule is a maximum of 3 agents per lead.
           </p>
           <Quote
             text="if you call somebody and they say, yeah, I got five people shopping this, you can be number six."
             who="President, commercial P&C agency, Pennsylvania, on the leads he bought"
           />
           <LeadsSharedRace />
-          <p>
-            Exclusive fixes the vendor side at 2 to 4 times the price, $45 to
-            $120 against $10 to $45 on ActiveProspect&apos;s list, and the buyer
-            can still fill in 3 forms in one evening.
-          </p>
         </>
       ),
     },
@@ -274,15 +267,12 @@ export const CONTENT: AnswerPageProps = {
         <>
           <p>
             Aged leads are web leads that didn&apos;t sell fresh, resold at
-            $0.50 to $15 a name. X-date lists are the renewal dates for every
-            business in a county, and most owners already pull one. Cost per
-            name is pennies, cost per bound account is almost all wages.
+            $0.50 to $15 a name. X-date lists are renewal dates, and most owners already pull one.
           </p>
           <LeadsListOnShelf />
           <p>
             With a caller on payroll a list is the cheapest fuel there is,
-            without one it&apos;s the dearest thing on this page. We don&apos;t
-            sell lists and we don&apos;t dial X-date files.
+            without one it&apos;s the dearest thing on this page.
           </p>
         </>
       ),
@@ -296,9 +286,8 @@ export const CONTENT: AnswerPageProps = {
           <p>
             A call centre dials a list, gets a business owner to say sure, put
             me through, and hands you the line, $30 to $120 a commercial live
-            transfer on Phonexa. It fixes the dialing, and the fastest way to a
-            caller&apos;s count is a quote request from anyone who&apos;ll take
-            one.
+            transfer on Phonexa. It fixes the dialing, but the fastest way to a
+            caller&apos;s count is a quote request from anyone.
           </p>
           <p>
             Randy Schwantz said it in Insurance Journal in 2018, hourly callers,
@@ -310,12 +299,48 @@ export const CONTENT: AnswerPageProps = {
             who="Executive VP, six-producer commercial P&C agency, Arizona"
           />
           <p>
-            The unit was wrong. Put in writing{" "}
+            The unit was wrong. Write down{" "}
             <a href="/commercial-insurance-appointment-setting" className={A}>
               what counts as a commercial insurance appointment
             </a>
-            , a business above your floor, in its renewal window, with the
-            person who signs, or the count gets met with whoever picked up.
+            , or the count gets met with whoever picked up.
+          </p>
+        </>
+      ),
+    },
+    {
+      id: "paid-and-got-nothing",
+      heading:
+        "I already paid a lead company and got nothing, what do I ask for next time?",
+      body: (
+        <>
+          <p>
+            You most likely paid for names or activity, and nobody checked who
+            was on the other end. It goes wrong the same three ways, and each
+            one can be fixed in the contract.
+          </p>
+          <Quote
+            text="I paid for, I think it was like a six month program and we got zero."
+            who="Owner, commercial agency, on a call with us"
+          />
+          <ol className="list-decimal pl-5 flex flex-col gap-2">
+            <li>Shared leads, so you were number two or three on the phone.</li>
+            <li>
+              No qualification check, so an office manager who wanted off the
+              line counted.
+            </li>
+            <li>Paid per lead, so all the risk sat with you.</li>
+          </ol>
+          <p>
+            Get these in writing before you pay: who counts as qualified
+            (decider, premium floor, renewal window), held live with a no-show
+            replaced, never resold to another agency, and credit back when they
+            miss the count. Then ask for a reference you can call. Putting two
+            vendors against that list is what{" "}
+            <a href="/abstrakt-alternative" className={A}>
+              Maxionlabs and Abstrakt compared
+            </a>{" "}
+            does.
           </p>
         </>
       ),
@@ -332,10 +357,10 @@ export const CONTENT: AnswerPageProps = {
             producer&apos;s calendar with a brief.
           </p>
           <p>
-            Month to month, cancel any month, no share of your commission,
-            held live, a no-show replaced. Plans are sized to your agency: the standard is 15 qualified appointments a month, with smaller starting plans and plans built around fewer, larger accounts.
-            Credit for every meeting we miss, your
-            counties locked, full terms on the{" "}
+            Month to month, no share of your commission, held live, a no-show
+            replaced, credit for every meeting we miss, your counties locked.
+            Plans are sized to your agency, the standard is 15 qualified
+            appointments a month. Full terms on the{" "}
             <a href="/pricing" className={A}>
               pricing page
             </a>
@@ -362,23 +387,23 @@ export const CONTENT: AnswerPageProps = {
   faq: [
     {
       q: "Are commercial insurance leads worth it?",
-      a: "For a producer who can call them within minutes, some are, judged on cost per bound account. For an owner whose producers aren't prospecting, mostly not, a lead is a name that still needs the call.",
+      a: "For a producer who can call within minutes, some are, judged on cost per bound account. For an owner whose producers aren't prospecting, mostly not.",
     },
     {
       q: "How much do commercial insurance leads cost?",
-      a: "Phonexa’s 2026 list puts a shared workers comp web lead at $12 to $30 and a commercial live transfer at $30 to $120. ActiveProspect lists shared at $10 to $45, exclusive at $45 to $120 and aged at $0.50 to $15. Nobody publishes cost per bound commercial account.",
+      a: "Phonexa’s 2026 list puts a shared workers comp web lead at $12 to $30 and a commercial live transfer at $30 to $120. ActiveProspect lists shared at $10 to $45, exclusive at $45 to $120 and aged at $0.50 to $15.",
     },
     {
       q: "What is the difference between shared and exclusive insurance leads?",
-      a: "A shared lead goes to up to 3 agents at once in EverQuote’s case, so you’re racing to the phone. An exclusive lead is sold to you alone by that vendor, at 2 to 4 times the price, and the buyer can still fill in 3 forms.",
+      a: "A shared lead goes to up to 3 agents at once in EverQuote’s case, so you’re racing to the phone. An exclusive lead is sold to you alone by that vendor, at 2 to 4 times the price.",
     },
     {
       q: "How do I get commercial insurance leads for my agency?",
-      a: "Shared web leads, exclusive leads, aged or X-date lists, live transfers, referrals, and qualified sales meetings. Pick by who’s going to make the call.",
+      a: "Shared or exclusive web leads, aged lists, live transfers, referrals or qualified sales meetings. Pick by who makes the call.",
     },
     {
       q: "What does a commercial insurance lead generation agency actually do?",
-      a: "One of three things. Sells you a list, sells you a lead or a live transfer, or holds a sales meeting for you. That’s the whole difference in what you pay for, a name, one conversation, or an owner who already said yes.",
+      a: "One of three things. Sells you a list, sells you a lead or a live transfer, or holds a sales meeting for you: a name, one conversation, or an owner who already said yes.",
     },
   ],
   sources: [

@@ -23,7 +23,7 @@ import { WhatEachPutsInWriting } from '@/components/drawings'
  */
 
 export const PUBLISHED = '2026-11-21'
-export const UPDATED = '2026-11-21'
+export const UPDATED = '2026-11-30'
 const READ = '2026-11-21'
 
 export const PAGE: SitePage = {
@@ -235,6 +235,29 @@ export const CONTENT: AnswerPageProps = {
             </a>
             .
           </p>
+        </>
+      ),
+    },
+    {
+      id: 'insurance-proof',
+      heading: 'Do you have commercial insurance proof I can call?',
+      body: (
+        <>
+          <p>
+            Not yet, not as a published commercial insurance case study, and I won&apos;t dress it up. What we can show
+            is the same work in another line: for an EU tender software company, 19 qualified meetings held in one month.
+            That is a different market and a different product, so treat it as proof we can do the work, not proof we
+            can do it in insurance.
+          </p>
+          <p>Ask us, and ask every vendor on this page, for three things before you pay:</p>
+          <ul className="list-disc pl-5 flex flex-col gap-2">
+            <li>A reference call with a client in a line close to yours, not a quote on a website.</li>
+            <li>Held-meeting counts for one client in one month, not sends, replies or leads, and how a meeting got marked held.</li>
+            <li>
+              The written definition of a qualified meeting and what happens on a no-show, ours is{' '}
+              <a href="/pricing#qualified" className="text-accent hover:underline underline-offset-4">on the pricing page</a>.
+            </li>
+          </ul>
         </>
       ),
     },

@@ -272,4 +272,21 @@ describe("answer page: are commercial insurance leads worth it, judged on who wo
     }
     expect(long).toEqual([]);
   });
+
+  // Call-mined objection, 2026-11-30: owners say "I already paid a lead company and got nothing".
+  it("answers the paid-and-got-nothing objection in the owner's words, with the three failures and what to put in writing, and links Abstrakt", () => {
+    const { container } = renderPage();
+    const sec = container.querySelector("section#paid-and-got-nothing");
+    expect(sec).not.toBeNull();
+    expect(sec!.querySelector("h2")?.textContent ?? "").toMatch(/I already paid a lead (company|or appointment company) and got nothing/i);
+    const t = sec!.textContent ?? "";
+    expect(t).toMatch(/shared/i);
+    expect(t).toMatch(/qualif/i);
+    expect(t).toMatch(/per lead/i);
+    expect(t).toMatch(/in writing/i);
+    expect(t).toMatch(/reference/i);
+    expect(sec!.querySelector('a[href="/abstrakt-alternative"]')).not.toBeNull();
+    expect(CONTENT.sections.some((s) => s.id === "paid-and-got-nothing")).toBe(true);
+    expect(PAGE.updated).toBe("2026-11-30");
+  });
 });

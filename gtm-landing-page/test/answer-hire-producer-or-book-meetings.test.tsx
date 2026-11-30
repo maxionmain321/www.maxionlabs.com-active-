@@ -220,4 +220,16 @@ describe('answer page: should I hire another insurance producer, or get my produ
     }
     expect(long).toEqual([])
   })
+
+  // Call-mined objection, 2026-11-30: "We already have referrals and our own cold calling".
+  it('answers "we already have referrals and our own cold calling" with when outbound adds and when it does not', () => {
+    const { container } = renderPage()
+    const sec = container.querySelector('section#referrals-and-own-calling')
+    expect(sec).not.toBeNull()
+    expect(sec!.querySelector('h2')?.textContent ?? '').toMatch(/we already have referrals and our own cold calling/i)
+    const t = sec!.textContent ?? ''
+    expect(t).toMatch(/adds when/i)
+    expect(t).toMatch(/doesn.t add/i)
+    expect(PAGE.updated).toBe('2026-11-30')
+  })
 })
