@@ -108,6 +108,7 @@ describe('alternate link', () => {
       '/cfe-marketing-alternative': () => import('@/app/cfe-marketing-alternative/page'),
       '/leadsurex-alternative': () => import('@/app/leadsurex-alternative/page'),
       '/getinsureleads-alternative': () => import('@/app/getinsureleads-alternative/page'),
+      '/commercial-insurance-appointment-glossary': () => import('@/app/commercial-insurance-appointment-glossary/page'),
     }
     for (const [p, load] of Object.entries(mods)) {
       const m = await load()

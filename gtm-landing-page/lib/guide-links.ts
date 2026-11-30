@@ -16,4 +16,5 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/cfe-marketing-alternative', label: 'Maxionlabs and CFE Marketing Services compared' },
   { path: '/leadsurex-alternative', label: 'Maxionlabs and LeadSureX compared' },
   { path: '/getinsureleads-alternative', label: 'Maxionlabs and InsureLeads compared' },
+  { path: '/commercial-insurance-appointment-glossary', label: 'Commercial insurance appointment glossary' },
 ]

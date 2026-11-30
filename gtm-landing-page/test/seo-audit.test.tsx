@@ -23,6 +23,8 @@ import CfeAlternativePage from '@/app/cfe-marketing-alternative/page'
 import LeadsurexAlternativePage from '@/app/leadsurex-alternative/page'
 import { CONTENT as leadsurexContent } from '@/content/answers/leadsurex-alternative'
 import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page'
+import AppointmentGlossaryPage from '@/app/commercial-insurance-appointment-glossary/page'
+import { CONTENT as appointmentGlossaryContent } from '@/content/answers/commercial-insurance-appointment-glossary'
 import { CONTENT as outsourcedSdrContent } from '@/content/answers/outsourced-sdr-insurance-agency'
 import { CONTENT as cfeContent } from '@/content/answers/cfe-marketing-alternative'
 import { CONTENT as getInsureLeadsContent } from '@/content/answers/getinsureleads-alternative'
@@ -80,6 +82,7 @@ const GUIDES: Guide[] = [
   { path: '/cfe-marketing-alternative', make: () => <CfeAlternativePage />, content: cfeContent, firstCommitted: '2026-11-30' },
   { path: '/leadsurex-alternative', make: () => <LeadsurexAlternativePage />, content: leadsurexContent, firstCommitted: '2026-11-30' },
   { path: '/getinsureleads-alternative', make: () => <GetInsureLeadsAlternativePage />, content: getInsureLeadsContent, firstCommitted: '2026-11-30' },
+  { path: '/commercial-insurance-appointment-glossary', make: () => <AppointmentGlossaryPage />, content: appointmentGlossaryContent, firstCommitted: '2026-11-30' },
 ]
 
 const GUIDE_PATHS = GUIDES.map((g) => g.path)
