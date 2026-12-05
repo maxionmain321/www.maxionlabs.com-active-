@@ -499,6 +499,25 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     page: '/quality-contact-solutions-alternative',
   },
   {
+    query: 'aptix technology alternative',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check 2026-12-05: Aptix Technology cited on 5 of 7 ChatGPT-search answers to "appointment setting services for insurance agencies" and 2 of 7 to "outsourced SDR for an independent insurance agency"). Google autocomplete 2026-12-05: "aptix technology" returns only itself, "aptix technology alternative" and "aptix appointment setting" return nothing. Serpstat volume not measured.',
+    },
+    checked: '2026-12-05',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. Aptix Technology is a software studio whose insurance appointment setting page is written for life, health and final expense agents first, then independent agents and agency owners, and does not say commercial lines (aptixtechnology.com, read 2026-12-05). The reader can be an owner or a producer, so the page says in the first 200 words who it is not for.',
+      checked: '2026-12-05',
+    },
+    page: '/aptix-technology-alternative',
+  },
+  {
     query: 'workers comp appointment setting',
     side: 'owner',
     evidence: {
@@ -716,6 +735,8 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   '/getinsureleads-alternative',
   '/lead-orchard-alternative',
   '/quality-contact-solutions-alternative',
+  // AI-check cited rival 2026-12-05: Aptix cited on 5 of 7 and 2 of 7 ChatGPT-search answers. Autocomplete empty, no volume measured.
+  '/aptix-technology-alternative',
   // AI-check zero-citation question 2026-11-30: ChatGPT-search answers cited 9 and 8 different domains for these owner questions
   // (3 answers each) and never us. No Google autocomplete or volume measured for either wording.
   '/workers-comp-appointment-setting',
