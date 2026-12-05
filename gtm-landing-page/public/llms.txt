@@ -42,6 +42,7 @@
 - Employee benefits prospecting for groups of 10 to 100 employees ready to switch brokers, public signals and what the Form 5500 does not show: https://www.maxionlabs.com/employee-benefits-prospecting-switch-brokers
 - Prospecting when the incumbent agent finds out, what to say, what not to say and when to reach out before renewal: https://www.maxionlabs.com/prospecting-when-incumbent-agent-finds-out
 - Owner is the top producer, which sales tasks to hand off, which to keep, and a worksheet for the hours freed: https://www.maxionlabs.com/owner-top-producer-add-outbound
+- How cold email works for a commercial insurance agency, step by step: the list, separate domains, warmup, volume per inbox, the email, the reply, and CAN-SPAM: https://www.maxionlabs.com/cold-email-commercial-insurance-agency
 
 ## Links
 - About Max and Maxionlabs: https://www.maxionlabs.com/about
@@ -86,3 +87,4 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/employee-benefits-prospecting-switch-brokers.md
 - https://www.maxionlabs.com/prospecting-when-incumbent-agent-finds-out.md
 - https://www.maxionlabs.com/owner-top-producer-add-outbound.md
+- https://www.maxionlabs.com/cold-email-commercial-insurance-agency.md

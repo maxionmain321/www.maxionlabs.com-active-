@@ -556,6 +556,25 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     page: '/owner-top-producer-add-outbound',
   },
   {
+    query: 'cold email commercial insurance agency',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check zero-citation question 2026-12-05: "how does cold email work for commercial insurance agencies"; 0 of 7 answers cited us, weak field: verdeoutreach.com, static.aviva.io, ftc.gov, rdmarketing.co.uk, 3 or fewer of 7 each). Google autocomplete 2026-12-05 empty for "cold email commercial insurance", "cold email for insurance agency" and "cold email insurance agency". Serpstat volume not measured.',
+    },
+    checked: '2026-12-05',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. Owners of commercial agencies ask it, but so do solo and personal lines agents, so the page says in the first 200 words who it is not for.',
+      checked: '2026-12-05',
+    },
+    page: '/cold-email-commercial-insurance-agency',
+  },
+  {
     query: 'new commercial producer validation',
     side: 'owner',
     evidence: {
@@ -736,6 +755,8 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   // No Google autocomplete or volume measured for either wording.
   '/prospecting-when-incumbent-agent-finds-out',
   '/owner-top-producer-add-outbound',
+  // AI-check zero-citation question 2026-12-05: 0 of 7 answers cited us. Google autocomplete empty for three wordings.
+  '/cold-email-commercial-insurance-agency',
 ]
 
 /**
