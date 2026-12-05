@@ -56,7 +56,7 @@ export const CONTENT: AnswerPageProps = {
   eyebrow: 'For owners of commercial P&C and benefits agencies with 2 or more producers. Not for solo agents or personal lines shops.',
   h1: 'How do I win commercial accounts before renewal?',
   lede:
-    "To win commercial accounts before renewal, start working each account 120 days before its X-date and use the first month to get the owner's dec pages and loss runs in hand. One broker, Trucordia, now does much of its renewal work 120 to 150 days before expiry (Insurance Business, September 2026), and owners on our sales calls say the account they first reach off cycle, when nobody else is calling, is the one they close. Solo agent or personal lines shop, this page isn't for you.",
+    "To win commercial accounts before renewal, start working each account 120 days before its X-date and use the first month to get the owner's dec pages and loss runs in hand. One broker, Trucordia, now does much of its renewal work 120 to 150 days before expiry (Insurance Business, September 2026), and one owner on our sales calls told us the accounts he first reaches off cycle, when nobody else is calling, close almost every time. Solo agent or personal lines shop, this page isn't for you.",
   published: PUBLISHED,
   updated: UPDATED,
   sections: [
