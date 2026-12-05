@@ -31,4 +31,5 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/owner-top-producer-add-outbound', label: 'Owner is the top producer: add outbound' },
   { path: '/commercial-insurance-producer-pay-structure', label: 'How to pay your first commercial producer' },
   { path: '/win-commercial-accounts-before-renewal', label: 'Win commercial accounts before renewal' },
+  { path: '/cold-email-commercial-insurance-agency', label: 'Email outreach for a commercial insurance agency, step by step' },
 ]

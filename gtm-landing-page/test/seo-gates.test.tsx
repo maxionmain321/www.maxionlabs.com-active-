@@ -44,6 +44,7 @@ import ProspectingIncumbentPage from '@/app/prospecting-when-incumbent-agent-fin
 import OwnerTopProducerPage from '@/app/owner-top-producer-add-outbound/page'
 import ProducerPayPage from '@/app/commercial-insurance-producer-pay-structure/page'
 import WinBeforeRenewalPage from '@/app/win-commercial-accounts-before-renewal/page'
+import ColdEmailAgencyPage from '@/app/cold-email-commercial-insurance-agency/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
 import BestCompaniesPage from '@/app/best-appointment-setting-companies-commercial-insurance/page'
 
@@ -99,6 +100,7 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/owner-top-producer-add-outbound': () => <OwnerTopProducerPage />,
   '/commercial-insurance-producer-pay-structure': () => <ProducerPayPage />,
   '/win-commercial-accounts-before-renewal': () => <WinBeforeRenewalPage />,
+  '/cold-email-commercial-insurance-agency': () => <ColdEmailAgencyPage />,
 }
 
 /** The first N words a reader meets on an answer page: eyebrow, h1 and lede, down to the table of contents. */
@@ -260,6 +262,7 @@ describe('owner-language guard', () => {
     ['/owner-top-producer-add-outbound', () => <OwnerTopProducerPage />],
     ['/commercial-insurance-producer-pay-structure', () => <ProducerPayPage />],
     ['/win-commercial-accounts-before-renewal', () => <WinBeforeRenewalPage />],
+    ['/cold-email-commercial-insurance-agency', () => <ColdEmailAgencyPage />],
   ]
 
   it('covers every answer page', () => {

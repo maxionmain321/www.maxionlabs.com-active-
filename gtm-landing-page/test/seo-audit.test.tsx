@@ -46,6 +46,8 @@ import ProducerPayPage from '@/app/commercial-insurance-producer-pay-structure/p
 import { CONTENT as producerPayContent } from '@/content/answers/commercial-insurance-producer-pay-structure'
 import WinBeforeRenewalPage from '@/app/win-commercial-accounts-before-renewal/page'
 import { CONTENT as winBeforeRenewalContent } from '@/content/answers/win-commercial-accounts-before-renewal'
+import ColdEmailAgencyPage from '@/app/cold-email-commercial-insurance-agency/page'
+import { CONTENT as coldEmailAgencyContent } from '@/content/answers/cold-email-commercial-insurance-agency'
 import { CONTENT as outsourcedSdrContent } from '@/content/answers/outsourced-sdr-insurance-agency'
 import { CONTENT as cfeContent } from '@/content/answers/cfe-marketing-alternative'
 import { CONTENT as getInsureLeadsContent } from '@/content/answers/getinsureleads-alternative'
@@ -125,6 +127,7 @@ const GUIDES: Guide[] = [
   { path: '/owner-top-producer-add-outbound', make: () => <OwnerTopProducerPage />, content: ownerTopProducerContent, firstCommitted: '2026-11-30' },
   { path: '/commercial-insurance-producer-pay-structure', make: () => <ProducerPayPage />, content: producerPayContent, firstCommitted: '2026-12-05' },
   { path: '/win-commercial-accounts-before-renewal', make: () => <WinBeforeRenewalPage />, content: winBeforeRenewalContent, firstCommitted: '2026-12-05' },
+  { path: '/cold-email-commercial-insurance-agency', make: () => <ColdEmailAgencyPage />, content: coldEmailAgencyContent, firstCommitted: '2026-12-05' },
 ]
 
 const GUIDE_PATHS = GUIDES.map((g) => g.path)
