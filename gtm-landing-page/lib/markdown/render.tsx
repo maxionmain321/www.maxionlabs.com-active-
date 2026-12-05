@@ -33,6 +33,7 @@ import BenefitsProspectingPage from '@/app/employee-benefits-prospecting-switch-
 import ProspectingIncumbentPage from '@/app/prospecting-when-incumbent-agent-finds-out/page'
 import OwnerTopProducerPage from '@/app/owner-top-producer-add-outbound/page'
 import ProducerPayPage from '@/app/commercial-insurance-producer-pay-structure/page'
+import WinBeforeRenewalPage from '@/app/win-commercial-accounts-before-renewal/page'
 
 /**
  * Path to the element the live page renders: the same components and content objects, so the Markdown copy cannot
@@ -69,6 +70,7 @@ const ELEMENTS: Record<string, () => ReactElement> = {
   '/prospecting-when-incumbent-agent-finds-out': () => <ProspectingIncumbentPage />,
   '/owner-top-producer-add-outbound': () => <OwnerTopProducerPage />,
   '/commercial-insurance-producer-pay-structure': () => <ProducerPayPage />,
+  '/win-commercial-accounts-before-renewal': () => <WinBeforeRenewalPage />,
   ...Object.fromEntries(CASE_STUDIES.map((c) => [`${RESULTS_PATH}/${c.slug}`, () => <CaseStudyPage study={c} />])),
 }
 

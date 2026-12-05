@@ -44,6 +44,7 @@
 - Prospecting when the incumbent agent finds out, what to say, what not to say and when to reach out before renewal: https://www.maxionlabs.com/prospecting-when-incumbent-agent-finds-out
 - Owner is the top producer, which sales tasks to hand off, which to keep, and a worksheet for the hours freed: https://www.maxionlabs.com/owner-top-producer-add-outbound
 - Commercial insurance producer pay structure, salary or draw, new and renewal splits, a month-by-month first-year cost and how to protect the book: https://www.maxionlabs.com/commercial-insurance-producer-pay-structure
+- How to win commercial accounts before renewal, a 120-day renewal countdown, loss runs, dec pages and broker of record letters: https://www.maxionlabs.com/win-commercial-accounts-before-renewal
 
 ## Links
 - About Max and Maxionlabs: https://www.maxionlabs.com/about
@@ -90,3 +91,4 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/prospecting-when-incumbent-agent-finds-out.md
 - https://www.maxionlabs.com/owner-top-producer-add-outbound.md
 - https://www.maxionlabs.com/commercial-insurance-producer-pay-structure.md
+- https://www.maxionlabs.com/win-commercial-accounts-before-renewal.md

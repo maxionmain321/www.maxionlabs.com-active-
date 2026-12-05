@@ -30,4 +30,5 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/prospecting-when-incumbent-agent-finds-out', label: 'Prospecting when the incumbent agent finds out' },
   { path: '/owner-top-producer-add-outbound', label: 'Owner is the top producer: add outbound' },
   { path: '/commercial-insurance-producer-pay-structure', label: 'How to pay your first commercial producer' },
+  { path: '/win-commercial-accounts-before-renewal', label: 'Win commercial accounts before renewal' },
 ]
