@@ -26,6 +26,7 @@ import GetInsureLeadsAlternativePage from '@/app/getinsureleads-alternative/page
 import LeadOrchardAlternativePage from '@/app/lead-orchard-alternative/page'
 import QualityContactSolutionsAlternativePage from '@/app/quality-contact-solutions-alternative/page'
 import AptixTechnologyAlternativePage from '@/app/aptix-technology-alternative/page'
+import SetsAndShowsAlternativePage from '@/app/sets-and-shows-alternative/page'
 import WorkersCompPage from '@/app/workers-comp-appointment-setting/page'
 import ProducerValidationPage from '@/app/new-commercial-producer-validation/page'
 import TargetListPage from '@/app/target-list-nobody-to-call/page'
@@ -54,6 +55,7 @@ import { CONTENT as getInsureLeadsContent } from '@/content/answers/getinsurelea
 import { CONTENT as leadOrchardContent } from '@/content/answers/lead-orchard-alternative'
 import { CONTENT as qcsContent } from '@/content/answers/quality-contact-solutions-alternative'
 import { CONTENT as aptixContent } from '@/content/answers/aptix-technology-alternative'
+import { CONTENT as setsAndShowsContent } from '@/content/answers/sets-and-shows-alternative'
 import { CONTENT as workersCompContent } from '@/content/answers/workers-comp-appointment-setting'
 import { CONTENT as producerValidationContent } from '@/content/answers/new-commercial-producer-validation'
 import CostPerMeetingPage from '@/app/cost-per-qualified-meeting-calculator/page'
@@ -115,6 +117,7 @@ const GUIDES: Guide[] = [
   { path: '/lead-orchard-alternative', make: () => <LeadOrchardAlternativePage />, content: leadOrchardContent, firstCommitted: '2026-11-30' },
   { path: '/quality-contact-solutions-alternative', make: () => <QualityContactSolutionsAlternativePage />, content: qcsContent, firstCommitted: '2026-11-30' },
   { path: '/aptix-technology-alternative', make: () => <AptixTechnologyAlternativePage />, content: aptixContent, firstCommitted: '2026-12-05' },
+  { path: '/sets-and-shows-alternative', make: () => <SetsAndShowsAlternativePage />, content: setsAndShowsContent, firstCommitted: '2026-12-05' },
   { path: '/workers-comp-appointment-setting', make: () => <WorkersCompPage />, content: workersCompContent, firstCommitted: '2026-11-30' },
   { path: '/new-commercial-producer-validation', make: () => <ProducerValidationPage />, content: producerValidationContent, firstCommitted: '2026-11-30' },
   { path: '/cost-per-qualified-meeting-calculator', make: () => <CostPerMeetingPage />, content: costPerMeetingContent, firstCommitted: '2026-11-30' },

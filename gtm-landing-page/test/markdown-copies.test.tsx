@@ -111,6 +111,7 @@ describe('alternate link', () => {
       '/lead-orchard-alternative': () => import('@/app/lead-orchard-alternative/page'),
       '/quality-contact-solutions-alternative': () => import('@/app/quality-contact-solutions-alternative/page'),
       '/aptix-technology-alternative': () => import('@/app/aptix-technology-alternative/page'),
+      '/sets-and-shows-alternative': () => import('@/app/sets-and-shows-alternative/page'),
       '/workers-comp-appointment-setting': () => import('@/app/workers-comp-appointment-setting/page'),
       '/new-commercial-producer-validation': () => import('@/app/new-commercial-producer-validation/page'),
       '/cost-per-qualified-meeting-calculator': () => import('@/app/cost-per-qualified-meeting-calculator/page'),
