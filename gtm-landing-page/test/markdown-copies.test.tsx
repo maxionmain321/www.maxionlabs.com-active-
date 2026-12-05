@@ -121,6 +121,7 @@ describe('alternate link', () => {
       '/employee-benefits-prospecting-switch-brokers': () => import('@/app/employee-benefits-prospecting-switch-brokers/page'),
       '/prospecting-when-incumbent-agent-finds-out': () => import('@/app/prospecting-when-incumbent-agent-finds-out/page'),
       '/owner-top-producer-add-outbound': () => import('@/app/owner-top-producer-add-outbound/page'),
+      '/commercial-insurance-producer-pay-structure': () => import('@/app/commercial-insurance-producer-pay-structure/page'),
     }
     for (const [p, load] of Object.entries(mods)) {
       const m = await load()

@@ -42,6 +42,8 @@ import ProspectingIncumbentPage from '@/app/prospecting-when-incumbent-agent-fin
 import { CONTENT as prospectingIncumbentContent } from '@/content/answers/prospecting-when-incumbent-agent-finds-out'
 import OwnerTopProducerPage from '@/app/owner-top-producer-add-outbound/page'
 import { CONTENT as ownerTopProducerContent } from '@/content/answers/owner-top-producer-add-outbound'
+import ProducerPayPage from '@/app/commercial-insurance-producer-pay-structure/page'
+import { CONTENT as producerPayContent } from '@/content/answers/commercial-insurance-producer-pay-structure'
 import { CONTENT as outsourcedSdrContent } from '@/content/answers/outsourced-sdr-insurance-agency'
 import { CONTENT as cfeContent } from '@/content/answers/cfe-marketing-alternative'
 import { CONTENT as getInsureLeadsContent } from '@/content/answers/getinsureleads-alternative'
@@ -119,6 +121,7 @@ const GUIDES: Guide[] = [
   { path: '/employee-benefits-prospecting-switch-brokers', make: () => <BenefitsProspectingPage />, content: ebContent, firstCommitted: '2026-11-30' },
   { path: '/prospecting-when-incumbent-agent-finds-out', make: () => <ProspectingIncumbentPage />, content: prospectingIncumbentContent, firstCommitted: '2026-11-30' },
   { path: '/owner-top-producer-add-outbound', make: () => <OwnerTopProducerPage />, content: ownerTopProducerContent, firstCommitted: '2026-11-30' },
+  { path: '/commercial-insurance-producer-pay-structure', make: () => <ProducerPayPage />, content: producerPayContent, firstCommitted: '2026-12-05' },
 ]
 
 const GUIDE_PATHS = GUIDES.map((g) => g.path)
