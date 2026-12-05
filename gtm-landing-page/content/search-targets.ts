@@ -575,6 +575,25 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     page: '/new-commercial-producer-validation',
   },
   {
+    query: 'commercial insurance producer pay structure',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target (AI-check question "how should I structure pay for a first commercial insurance producer": 0 of 7 ChatGPT-search answers cite us; insurancejournal.com, independentagent.com and ilbigi.org cited in 3 of 7, thehartford.com in 2). Google autocomplete 2026-12-05 for this query returned only neighbours ("commercial insurance agent commission structure", "commercial insurance producer salary", "how much do commercial producers make"); "insurance producer pay structure" returned "insurance producer pay structures renewal commissions and bonuses". Serpstat volume not measured (treg balance too low, 2026-12-05).',
+    },
+    checked: '2026-12-05',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read (treg balance too low, 2026-12-05). The AI answers cite agency-management sources (independentagent.com, insurancejournal.com, ilbigi.org) written for agency owners, but "producer pay" also pulls job seekers; the page says in the first 200 words who it is not for.',
+      checked: '2026-12-05',
+    },
+    page: '/commercial-insurance-producer-pay-structure',
+  },
+  {
     query: 'target list nobody to make the phone calls',
     side: 'owner',
     evidence: {
@@ -736,6 +755,9 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   // No Google autocomplete or volume measured for either wording.
   '/prospecting-when-incumbent-agent-finds-out',
   '/owner-top-producer-add-outbound',
+  // AI-check question "how should I structure pay for a first commercial insurance producer": 0 of 7 answers cite us (2026-12-05 brief).
+  // Autocomplete returned no string equal to or extending the query; Serpstat volume not measured (treg balance too low, 2026-12-05).
+  '/commercial-insurance-producer-pay-structure',
 ]
 
 /**
