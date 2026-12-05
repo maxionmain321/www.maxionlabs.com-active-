@@ -155,7 +155,7 @@ export const CONTENT: AnswerPageProps = {
       heading: 'Aptix does not guarantee appointments, and its contract length is not published',
       body: (
         <>
-          <Idea>With setter hours you pay for the hours, and Aptix says plainly that it does not promise what they produce.</Idea>
+          <Idea>With setter hours you pay for the hours, and Aptix says it does not promise what they produce.</Idea>
           <p>
             Each Aptix package lists &ldquo;Guaranteed appointment volume or show rates&rdquo; under not included, and the page
             says &ldquo;Appointment volume and show rates are not guaranteed.&rdquo; (<R href={APTIX.insurance}>insurance page</R>).

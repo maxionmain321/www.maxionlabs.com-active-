@@ -131,7 +131,7 @@ export const CONTENT: AnswerPageProps = {
       heading: 'What the first year costs the agency before they pay for themselves',
       body: (
         <>
-          <Idea>The real number is the hole, and how much new commission it takes to fill it.</Idea>
+          <Idea>Count the cash you are out, and the new commission it takes to cover it.</Idea>
           <p>
             Here is year one worked out month by month. Two cited figures go in: the BLS median wage of $62,280 a year, paid as
             a flat salary or draw of $5,190 a month, and the 40% new business split for commercial from the Big I page. The
@@ -194,7 +194,7 @@ export const CONTENT: AnswerPageProps = {
       heading: 'Where meetings fit into the pay plan',
       body: (
         <>
-          <Idea>You are paying $5,190 a month for their time. The calendar is what decides if it pays back.</Idea>
+          <Idea>You are paying $5,190 a month for their time. It pays back only if their calendar fills with owners.</Idea>
           <p>
             Every month in the table above where they aren&apos;t in front of owners is a month of pay with nothing written
             against it. That part you can buy. Ours are qualified sales meetings, held live, 12 in month one and 15 a month
