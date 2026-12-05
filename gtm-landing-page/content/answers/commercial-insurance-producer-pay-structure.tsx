@@ -70,7 +70,7 @@ export const CONTENT: AnswerPageProps = {
   eyebrow: 'For owners of commercial P&C and benefits agencies hiring their first producer. Not for solo agents or personal lines shops.',
   h1: 'Commercial insurance producer pay structure: how to pay your first producer',
   lede:
-    "Pay a first commercial producer a salary or a draw for year one, then move them onto commission, with a higher split on new business than renewals, like 40% new and 30% renewal on commercial. For the salary, the BLS median for insurance sales agents is $62,280 a year (May 2025). That means you carry about $62,280 in year one before payroll tax, and he needs $155,700 of new commission written at 40% to have covered it. Solo agent or personal lines shop, this page isn't for you.",
+    "Pay a first commercial producer a salary or a draw for year one, then move them onto commission, with a higher split on new business than renewals, like 40% new and 30% renewal on commercial. For the salary, the BLS median for insurance sales agents is $62,280 a year (May 2025). That means you carry about $62,280 in year one before payroll tax, and they need $155,700 of new commission written at 40% to have covered it. Solo agent or personal lines shop, this page isn't for you.",
   published: PUBLISHED,
   updated: UPDATED,
   sections: [
@@ -86,9 +86,9 @@ export const CONTENT: AnswerPageProps = {
             spend the year in front of owners instead of worrying about rent.
           </p>
           <p>
-            A draw against commission is the second shape. The draw is a repayable advance, so when the draw runs ahead of his
-            commission, he owes the agency the difference (same article). IA Magazine&apos;s 2019 piece on new commercial
-            producers describes a 100% draw for a period, stepping down in year two or three as his own commission takes over.
+            A draw against commission is the second shape. The draw is a repayable advance, so when the draw runs ahead of their
+            commission, they owe the agency the difference (same article). IA Magazine&apos;s 2019 piece on new commercial
+            producers describes a 100% draw for a period, stepping down in year two or three as their own commission takes over.
           </p>
           <p>
             Salary plus commission and straight commission are the other two. The BLS lists salary only, salary plus
@@ -97,7 +97,7 @@ export const CONTENT: AnswerPageProps = {
           </p>
           <p>
             One more thing to know. Insurance Journal (Bill Schoeffler and Catherine Oak, June 15, 2020) says salaries and draws
-            should be a convenience for the producer, trued up against what he actually writes. Like a $5,000 a month draw on a
+            should be a convenience for the producer, trued up against what they actually write. Like a $5,000 a month draw on a
             $300,000 book. The draw is cash flow. The split is the real pay.
           </p>
         </>
@@ -120,7 +120,7 @@ export const CONTENT: AnswerPageProps = {
             to 50%, the 50% usually where renewal is 25%. So the range moved a little in eight years, the shape didn&apos;t.
           </p>
           <p>
-            Pick a split you can still pay when the producer is validated and his renewals are most of the check. A rich new
+            Pick a split you can still pay when the producer is validated and their renewals are most of the check. A rich new
             business rate feels cheap in year one because there is little to pay it on. It is the renewal rate you live with.
           </p>
         </>
@@ -128,27 +128,27 @@ export const CONTENT: AnswerPageProps = {
     },
     {
       id: 'first-year-cost',
-      heading: 'What the first year costs the agency before he pays for himself',
+      heading: 'What the first year costs the agency before they pay for themselves',
       body: (
         <>
           <Idea>The real number is the hole, and how much new commission it takes to fill it.</Idea>
           <p>
             Here is year one worked out month by month. Two cited figures go in: the BLS median wage of $62,280 a year, paid as
             a flat salary or draw of $5,190 a month, and the 40% new business split for commercial from the Big I page. The
-            right column is the new commission he has to have written by that month for his 40% to cover everything you paid
-            him so far.
+            right column is the new commission they have to have written by that month for their 40% to cover everything you paid
+            them so far.
           </p>
           <ComparisonTable
-            caption="An example built from two cited figures, not a benchmark: the BLS median wage ($62,280 a year, May 2025) and the 40% commercial new business split (Big I Virtual University). Payroll tax, benefits and his expenses are not in it. Swap in your own salary and split."
+            caption="An example built from two cited figures, not a benchmark: the BLS median wage ($62,280 a year, May 2025) and the 40% commercial new business split (Big I Virtual University). Payroll tax, benefits and their expenses are not in it. Swap in your own salary and split."
             columns={['Paid this month', 'Paid so far (your cash out)', 'New commission written to cover it at 40%']}
             rows={MONTH_ROWS}
           />
           <p>
-            So by month 12 you are $62,280 out, and he needs $155,700 of new commission on the books to have earned it at 40%.
-            Under a draw, that same $62,280 is what he owes back if he hasn&apos;t written it.
+            So by month 12 you are $62,280 out, and they need $155,700 of new commission on the books to have earned it at 40%.
+            Under a draw, that same $62,280 is what they owe back if they haven&apos;t written it.
           </p>
           <p>
-            Validated is the next line. To carry $62,280 a year on renewals alone at a 30% renewal split, he needs a renewing
+            Validated is the next line. To carry $62,280 a year on renewals alone at a 30% renewal split, they need a renewing
             book of $207,600. IA Magazine quotes three years for even an experienced hire to validate, and up to five from
             onboarding. Pay held flat for three years is $186,840 in pay alone, before any commission comes back. Most plans
             step the salary down to cut that, and the{' '}
@@ -159,7 +159,7 @@ export const CONTENT: AnswerPageProps = {
           </p>
           <p className={MUTED}>
             IA Magazine (2019) also quotes an owner saying an experienced hire may need $50,000 to $70,000 a year just to keep
-            his bills paid, so the BLS median sits inside what owners report.
+            their bills paid, so the BLS median sits inside what owners report.
           </p>
         </>
       ),
@@ -169,18 +169,18 @@ export const CONTENT: AnswerPageProps = {
       heading: 'How to protect the agency with book ownership and a non-solicit',
       body: (
         <>
-          <Idea>Write down who owns the book before he writes the first policy.</Idea>
+          <Idea>Write down who owns the book before they write the first policy.</Idea>
           <p>
             Chris Burand in Insurance Journal (March 9, 2026) puts it plainly: do not give ownership in a book and then expect
-            your noncompete to be upheld. If you want vesting, he warns deferred pay runs into federal tax rules (Section 409A),
+            your noncompete to be upheld. If you want vesting, Burand warns deferred pay runs into federal tax rules (Section 409A),
             so it needs a proper document. The Big I page above says book ownership is for the people who will carry on the
             agency, not a form of pay.
           </p>
           <p>
             The non-solicit is the one that matters most. Insurance Journal (Jeff Lagos and Tony Tatum, April 3, 2017) calls
-            it the most popular covenant in insurance, because it stops him soliciting your clients and prospects. A noncompete
+            it the most popular covenant in insurance, because it stops them soliciting your clients and prospects. A noncompete
             usually runs six months to two years, and that piece says California bars both. Every state is different, so have a lawyer in
-            your state write it before his first day.
+            your state write it before the producer&apos;s first day.
           </p>
           <p>
             For a draw, put the repayment terms in the same agreement. A draw nobody can collect is a salary you didn&apos;t
@@ -194,9 +194,9 @@ export const CONTENT: AnswerPageProps = {
       heading: 'Where meetings fit into the pay plan',
       body: (
         <>
-          <Idea>You are paying $5,190 a month for his time. The calendar is what decides if it pays back.</Idea>
+          <Idea>You are paying $5,190 a month for their time. The calendar is what decides if it pays back.</Idea>
           <p>
-            Every month in the table above where he isn&apos;t in front of owners is a month of pay with nothing written
+            Every month in the table above where they aren&apos;t in front of owners is a month of pay with nothing written
             against it. That part you can buy. Ours are qualified sales meetings, held live, 12 in month one and 15 a month
             after, so the draw goes on meetings instead of on building a list.
           </p>
@@ -221,7 +221,7 @@ export const CONTENT: AnswerPageProps = {
         <>
           <p>
             A 20-minute call with me, no sales rep. Bring the salary or draw you are thinking of and your splits, and we&apos;ll
-            work out how many meetings his first 90 days need to cover it. The{' '}
+            work out how many meetings the producer&apos;s first 90 days need to cover it. The{' '}
             <a href="/pricing" className={LINK}>
               pricing page
             </a>{' '}
@@ -238,19 +238,19 @@ export const CONTENT: AnswerPageProps = {
   faq: [
     {
       q: 'Should a first commercial producer get a salary or a draw?',
-      a: 'Either works. A salary for the first year or two is the common start, then a shift to commission. A draw is an advance he owes back if commission falls short, so it puts more risk on him and needs the repayment terms in writing.',
+      a: 'Either works. A salary for the first year or two is the common start, then a shift to commission. A draw is an advance the producer owes back if commission falls short, so it puts more risk on them and needs the repayment terms in writing.',
     },
     {
       q: 'What commission split should I pay on new business and renewals?',
-      a: 'Commercial is commonly 40% new and 30% renewal per the Big I Virtual University, and Insurance Journal in 2020 put renewal at 25% to 35% and new at 40% up to 50%. Pick a renewal rate you can still afford once renewals are most of his pay.',
+      a: 'Commercial is commonly 40% new and 30% renewal per the Big I Virtual University, and Insurance Journal in 2020 put renewal at 25% to 35% and new at 40% up to 50%. Pick a renewal rate you can still afford once renewals are most of the producer’s pay.',
     },
     {
       q: 'How much does a new producer cost the agency in year one?',
-      a: 'At the BLS median of $62,280 a year, you are $62,280 out by month 12 before payroll tax and benefits, and he needs $155,700 of new commission written at 40% to have covered it. That is our example from cited figures, not a benchmark.',
+      a: 'At the BLS median of $62,280 a year, you are $62,280 out by month 12 before payroll tax and benefits, and the producer needs $155,700 of new commission written at 40% to have covered it. That is our example from cited figures, not a benchmark.',
     },
     {
       q: 'Who owns the book if the producer leaves?',
-      a: 'Whatever the agreement says, so write it down before he starts. Burand warns that giving a producer ownership weakens your noncompete. A non-solicit is the most common protection, and enforceability changes by state, so a lawyer in your state should write it.',
+      a: 'Whatever the agreement says, so write it down before the producer starts. Burand warns that giving a producer ownership weakens your noncompete. A non-solicit is the most common protection, and enforceability changes by state, so a lawyer in your state should write it.',
     },
   ],
   sources: [
