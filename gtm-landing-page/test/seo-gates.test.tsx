@@ -41,6 +41,7 @@ import VirtualAssistantPage from '@/app/virtual-assistant-cold-calling-insurance
 import BenefitsProspectingPage from '@/app/employee-benefits-prospecting-switch-brokers/page'
 import ProspectingIncumbentPage from '@/app/prospecting-when-incumbent-agent-finds-out/page'
 import OwnerTopProducerPage from '@/app/owner-top-producer-add-outbound/page'
+import WinBeforeRenewalPage from '@/app/win-commercial-accounts-before-renewal/page'
 import AbstraktPage from '@/app/abstrakt-alternative/page'
 import BestCompaniesPage from '@/app/best-appointment-setting-companies-commercial-insurance/page'
 
@@ -93,6 +94,7 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/employee-benefits-prospecting-switch-brokers': () => <BenefitsProspectingPage />,
   '/prospecting-when-incumbent-agent-finds-out': () => <ProspectingIncumbentPage />,
   '/owner-top-producer-add-outbound': () => <OwnerTopProducerPage />,
+  '/win-commercial-accounts-before-renewal': () => <WinBeforeRenewalPage />,
 }
 
 /** The first N words a reader meets on an answer page: eyebrow, h1 and lede, down to the table of contents. */
@@ -251,6 +253,7 @@ describe('owner-language guard', () => {
     ['/employee-benefits-prospecting-switch-brokers', () => <BenefitsProspectingPage />],
     ['/prospecting-when-incumbent-agent-finds-out', () => <ProspectingIncumbentPage />],
     ['/owner-top-producer-add-outbound', () => <OwnerTopProducerPage />],
+    ['/win-commercial-accounts-before-renewal', () => <WinBeforeRenewalPage />],
   ]
 
   it('covers every answer page', () => {

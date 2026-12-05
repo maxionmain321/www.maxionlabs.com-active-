@@ -594,6 +594,25 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     page: '/target-list-nobody-to-call',
   },
   {
+    query: 'win commercial accounts before renewal',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI-check zero-citation question 2026-12-05, owner-worded question: "how do I win commercial accounts before renewal"; 0 of 7 answers cited us, top cited domains gov.uk, pmi.org, gartner.com, all off topic). Google autocomplete and Serpstat volume not measured.',
+    },
+    checked: '2026-12-05',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'owner',
+      basis:
+        'Not a live Google SERP read. Renewal timing and X-date questions come from agency owners on sales calls (seo-call-mined-questions-2026-11-30: "this is the busiest time of the year", 6/19 calls on renewal timing); the page says in the first 200 words who it is not for.',
+      checked: '2026-12-05',
+    },
+    page: '/win-commercial-accounts-before-renewal',
+  },
+  {
     query: 'appointment setting pilot insurance agency',
     side: 'owner',
     evidence: {
@@ -736,6 +755,8 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   // No Google autocomplete or volume measured for either wording.
   '/prospecting-when-incumbent-agent-finds-out',
   '/owner-top-producer-add-outbound',
+  // AI-check zero-citation question 2026-12-05: 0 of 7 answers cited us; no strong source cited. No autocomplete or volume measured.
+  '/win-commercial-accounts-before-renewal',
 ]
 
 /**
