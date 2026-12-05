@@ -56,7 +56,7 @@ export const CONTENT: AnswerPageProps = {
   eyebrow: 'For owners of commercial P&C and benefits agencies with 2 or more producers. Not for solo agents or personal lines shops.',
   h1: 'How do I win commercial accounts before renewal?',
   lede:
-    "To win commercial accounts before renewal, start working each account 120 days before its X-date and use the first month to get the owner's dec pages and loss runs in hand. One broker, Trucordia, now does much of its renewal work 120 to 150 days before expiry (Insurance Business, September 2026), and one owner on our sales calls told us the accounts he first reaches off cycle, when nobody else is calling, close almost every time. Solo agent or personal lines shop, this page isn't for you.",
+    "To win commercial accounts before renewal, start working each account 120 days before its X-date and use the first month to get the owner's dec pages and loss runs in hand. One broker, Trucordia, now does much of its renewal work 120 to 150 days before expiry (Insurance Business, September 2026), and one owner on our sales calls told us the accounts they first reach off cycle, when nobody else is calling, close almost every time. Solo agent or personal lines shop, this page isn't for you.",
   published: PUBLISHED,
   updated: UPDATED,
   sections: [
@@ -76,7 +76,7 @@ export const CONTENT: AnswerPageProps = {
               X-date
             </a>
             , the day the policy expires. Nobody is quoting yet. You learn how the business runs, the owner tells you the date
-            himself, and at renewal you&apos;re the one he already trusts.
+            themselves, and at renewal you&apos;re the one they already trust.
           </p>
           <p className={MUTED}>
             How to word that first touch when the owner already has an agent is on the{' '}
@@ -101,7 +101,7 @@ export const CONTENT: AnswerPageProps = {
               {
                 label: 'Off cycle, 6 to 12 months out',
                 cells: [
-                  'Talk to the owner about the business. Get the X-date from him and put it on the calendar. No quote.',
+                  'Talk to the owner about the business. Get the X-date from them and put it on the calendar. No quote.',
                   'Producer',
                   'Nobody else is calling. You are first in line when it counts.',
                 ],
@@ -125,7 +125,7 @@ export const CONTENT: AnswerPageProps = {
               {
                 label: '60 days',
                 cells: [
-                  'Submissions out to markets. Quotes come back. Ask the owner what the incumbent has sent him.',
+                  'Submissions out to markets. Quotes come back. Ask the owner what the incumbent has sent them.',
                   'Producer and account manager',
                   'In New York a nonrenewal or a renewal on worse terms has to reach the owner 60 to 120 days before expiration on most policies.',
                 ],
@@ -133,7 +133,7 @@ export const CONTENT: AnswerPageProps = {
               {
                 label: '30 days',
                 cells: [
-                  'Sit down with the owner and lay the options side by side. If he moves and your best market is his current carrier, he signs a broker of record letter.',
+                  'Sit down with the owner and lay the options side by side. If they move and your best market is their current carrier, they sign a broker of record letter.',
                   'Producer, owner signs',
                   'Carriers can hold a broker of record letter for a waiting period. Leave room before the date.',
                 ],
@@ -158,8 +158,8 @@ export const CONTENT: AnswerPageProps = {
         <>
           <Idea>Three things, in this order.</Idea>
           <p>
-            The X-date comes first, from the owner. A date off a bought list is a guess until he says it. Then the dec pages, so
-            you know what he carries and with whom. Then the loss runs, the claims history each carrier keeps on the account.
+            The X-date comes first, from the owner. A date off a bought list is a guess until the owner says it. Then the dec pages, so
+            you know what they carry and with whom. Then the loss runs, the claims history each carrier keeps on the account.
           </p>
           <p>
             Loss runs are the one that slows everything down, so ask at 120 days. In Florida the insured requests them in
@@ -168,7 +168,7 @@ export const CONTENT: AnswerPageProps = {
             Other states differ, so check yours.
           </p>
           <p>
-            That notice to the agent of record means the incumbent may hear about it. Tell the owner up front so he isn&apos;t
+            That notice to the agent of record means the incumbent may hear about it. Tell the owner up front so they aren&apos;t
             surprised.
           </p>
         </>
@@ -182,14 +182,13 @@ export const CONTENT: AnswerPageProps = {
           <Idea>A broker of record letter is for an owner who already decided.</Idea>
           <p>
             A broker of record letter, or BOR, tells a carrier that the owner has appointed a new agent on a policy. You need it
-            when your best quote comes from the carrier he already has, because that carrier will usually deal with one agent
-            per account. Chubb&apos;s guidelines say to use it only when the insured has decided to appoint another agent, never
+            when your best quote comes from the carrier the owner already has. Chubb&apos;s guidelines say to use it only when the insured has decided to appoint another agent, never
             just to get a renewal quotation. For a quote, get a plain letter from the owner authorizing you to approach the
             carrier.
           </p>
           <p>
             The letter goes on the owner&apos;s letterhead, names the carrier and the policy numbers, and carries the
-            signer&apos;s name, title and date. It is never backdated. Many carriers hold it for a waiting period. Hylant says most letters let the owner change his mind within 5 to 10 days.
+            signer&apos;s name, title and date. It is never backdated. Many carriers hold it for a waiting period. Hylant says most letters let the owner change their mind within 5 to 10 days.
             Chubb also says the old broker keeps the full annual commission on the current term, and the new broker takes on
             the E&O exposure from the day of appointment.
           </p>
@@ -208,7 +207,7 @@ export const CONTENT: AnswerPageProps = {
       body: (
         <>
           <p>
-            The producer owns the owner and every conversation with him. The account manager owns the paper: chasing loss runs, building the submission, tracking what each
+            The producer owns the owner and every conversation with them. The account manager owns the paper: chasing loss runs, building the submission, tracking what each
             market sent back. You, the agency owner, look at the calendar once a week and ask one question about every account
             inside 120 days, what&apos;s the next step and who has it.
           </p>
