@@ -8,8 +8,9 @@ import { RivalLink } from '@/components/answer/RivalLink'
  * for insurance agencies" (AI check 2026-12-05). Same shape as /quality-contact-solutions-alternative.
  *
  * Every Sets and Shows fact was read live on 2026-12-05 (curl with a browser user agent, this session). The site is
- * server-rendered except the agent plan prices, which load from its store in the browser and were NOT read, so the page
- * quotes none. The pricing page's Call Authorization card, calling expectations and Terms of Agreement text ship in the
+ * server-rendered except the agent plan prices, which load from its store in the browser; the lead read them in Orca's
+ * browser on 2026-12-05 (Starter $200 11-14, Norm $300 15-20, Extra $400 21-25, Sauce $500 26-30, Grande $700 36-40,
+ * Weekend Warrior $200; Call Auth rates $50 to $550). The pricing page's Call Authorization card, calling expectations and Terms of Agreement text ship in the
  * page's own script bundle (/assets/pricing-*.js and /assets/index-*.js) and were read there. No sitemap (404).
  * sets-and-shows.com did not resolve (DNS) on 2026-12-05.
  *
@@ -114,8 +115,8 @@ export const CONTENT: AnswerPageProps = {
           </p>
           <p>
             The clues point one way. All three testimonials are from MGA or RGA leaders, and one is listed as an American Income Life
-            Executive Leadership Council Member (<R href={SAS.testimonials}>testimonials page</R>). American Income Life is a life
-            insurer. The Call Authorization form asks for your agency name, with the example &ldquo;AIL / SGA name&rdquo; (
+            Executive Leadership Council Member (<R href={SAS.testimonials}>testimonials page</R>). American Income Life sells
+            life and supplemental health insurance (<R href="https://www.ailife.com/">ailife.com</R>). The Call Authorization form asks for your agency name, with the example &ldquo;AIL / SGA name&rdquo; (
             <R href={SAS.pricing}>pricing page</R>).
           </p>
           <p>
@@ -133,8 +134,9 @@ export const CONTENT: AnswerPageProps = {
           <p>
             The Sets and Shows plans page sells weekly plans in bands from 11 to 14 appointments up to 36 to 40, plus a Weekend
             Warrior plan of 10 hours on Saturday and Sunday. It says every plan is &ldquo;One transparent weekly rate&rdquo; with no
-            setup fees, no per-appointment add-ons and no long-term contracts (<R href={SAS.pricing}>pricing page</R>). The plan prices
-            load from their store after the page opens, our read did not get them, so we quote none.
+            setup fees, no per-appointment add-ons and no long-term contracts (<R href={SAS.pricing}>pricing page</R>). In a browser the plans run
+            from $200 a week for 11 to 14 appointments to $700 a week for 36 to 40, or $50 to $550 a week after the one-time Call
+            Authorization (read 2026-12-05).
           </p>
           <p>
             Some plans carry a Call Auth Rate. A one-time, non-refundable Call Authorization payment to Sets and Shows unlocks those
@@ -279,7 +281,7 @@ export const CONTENT: AnswerPageProps = {
     },
     {
       q: 'How much does Sets and Shows cost?',
-      a: 'Its site sells weekly plans of 11 to 40 appointments with no setup fees. The agent plan prices load in the browser and we did not read them. Its agency dial packages, from $1,999.99, are marked not available now (read 2026-12-05).',
+      a: 'Its site sells weekly plans of 11 to 40 appointments with no setup fees. Plans run $200 to $700 a week, or $50 to $550 after the Call Authorization. Its agency dial packages, from $1,999.99, are marked not available now (read 2026-12-05).',
     },
     {
       q: 'Does Sets and Shows offer refunds or a guarantee?',
@@ -300,6 +302,7 @@ export const CONTENT: AnswerPageProps = {
     { label: 'Sets and Shows, agent plans and Terms of Agreement: weekly bands, show ratio, refunds, Call Authorization (read 2026-12-05)', url: SAS.pricing, nofollow: true },
     { label: 'Sets and Shows, agency plans: dial packages, not available now (read 2026-12-05)', url: SAS.agency, nofollow: true },
     { label: 'Sets and Shows, testimonials page (read 2026-12-05)', url: SAS.testimonials, nofollow: true },
+    { label: 'American Income Life, home page: life and supplemental health insurance (read 2026-12-05)', url: 'https://www.ailife.com/', nofollow: true },
     { label: 'Sets and Shows, contact page: service area (read 2026-12-05)', url: SAS.contact, nofollow: true },
     { label: 'Maxionlabs, pricing page: the plans, the credit per miss and the terms', url: 'https://www.maxionlabs.com/pricing' },
   ],
