@@ -499,6 +499,25 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     page: '/quality-contact-solutions-alternative',
   },
   {
+    query: 'sets and shows alternative',
+    side: 'owner',
+    evidence: {
+      autocomplete: [],
+      other:
+        'AI-answer target, not Google demand (AI check 2026-12-05: setsandshows.com cited on 4 of 7 ChatGPT answers to "appointment setting services for insurance agencies"). Google autocomplete for "sets and shows" returns the brand name only (brand navigation), nothing for "sets and shows alternative" (2026-12-05). Serpstat volume not measured.',
+    },
+    checked: '2026-12-05',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        'Not a live Google SERP read. Sets and Shows sells weekly setter plans to insurance agents and agencies, names no line of insurance, and its testimonials and Call Authorization form point to life agency hierarchies (setsandshows.com, read 2026-12-05). The reader can be an owner or a producer, so the page says in the first 200 words who it is not for.',
+      checked: '2026-12-05',
+    },
+    page: '/sets-and-shows-alternative',
+  },
+  {
     query: 'workers comp appointment setting',
     side: 'owner',
     evidence: {
@@ -716,6 +735,8 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   '/getinsureleads-alternative',
   '/lead-orchard-alternative',
   '/quality-contact-solutions-alternative',
+  // AI check 2026-12-05: cited on 4 of 7 ChatGPT answers to "appointment setting services for insurance agencies". No volume measured.
+  '/sets-and-shows-alternative',
   // AI-check zero-citation question 2026-11-30: ChatGPT-search answers cited 9 and 8 different domains for these owner questions
   // (3 answers each) and never us. No Google autocomplete or volume measured for either wording.
   '/workers-comp-appointment-setting',
