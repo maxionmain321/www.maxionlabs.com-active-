@@ -1,0 +1,315 @@
+{
+ "state": "TN",
+ "state_name": "Tennessee",
+ "pulled_at": "2026-12-13T16:19:26Z",
+ "plan_year": 2024,
+ "prior_plan_year": 2023,
+ "data_through": "2026-11-24",
+ "rank_by_welfare_plans": 18,
+ "states_ranked": 51,
+ "metrics": {
+  "welfare_plans": {
+   "value": 1704,
+   "health_plans": 1424,
+   "share_of_us_pct": 2.1,
+   "us_total": 81335,
+   "yoy": {
+    "current": 1704,
+    "prior": 1723,
+    "change": -19,
+    "change_pct": -1.1
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "F_5500_2024_Latest rows with TYPE_WELFARE_BNFT_CODE not empty, TYPE_PENSION_BNFT_CODE empty, FORM_PLAN_YEAR_BEGIN_DATE in 2024, sponsor state TN (mail address, else location)",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "size_bands": {
+   "total": 1704,
+   "bands": [
+    {
+     "band": "under 100",
+     "count": 57,
+     "pct": 3.3
+    },
+    {
+     "band": "100-199",
+     "count": 613,
+     "pct": 36.0
+    },
+    {
+     "band": "200-499",
+     "count": 475,
+     "pct": 27.9
+    },
+    {
+     "band": "500-999",
+     "count": 240,
+     "pct": 14.1
+    },
+    {
+     "band": "1,000-4,999",
+     "count": 212,
+     "pct": 12.4
+    },
+    {
+     "band": "5,000+",
+     "count": 107,
+     "pct": 6.3
+    },
+    {
+     "band": "not reported",
+     "count": 0,
+     "pct": 0.0
+    }
+   ],
+   "median_participants": 270,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "TOT_PARTCP_BOY_CNT bands over the TN welfare plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "renewal_months": {
+   "months": [
+    {
+     "month": 1,
+     "count": 1148,
+     "pct": 67.4
+    },
+    {
+     "month": 2,
+     "count": 27,
+     "pct": 1.6
+    },
+    {
+     "month": 3,
+     "count": 38,
+     "pct": 2.2
+    },
+    {
+     "month": 4,
+     "count": 57,
+     "pct": 3.3
+    },
+    {
+     "month": 5,
+     "count": 49,
+     "pct": 2.9
+    },
+    {
+     "month": 6,
+     "count": 53,
+     "pct": 3.1
+    },
+    {
+     "month": 7,
+     "count": 94,
+     "pct": 5.5
+    },
+    {
+     "month": 8,
+     "count": 54,
+     "pct": 3.2
+    },
+    {
+     "month": 9,
+     "count": 60,
+     "pct": 3.5
+    },
+    {
+     "month": 10,
+     "count": 76,
+     "pct": 4.5
+    },
+    {
+     "month": 11,
+     "count": 30,
+     "pct": 1.8
+    },
+    {
+     "month": 12,
+     "count": 18,
+     "pct": 1.1
+    }
+   ],
+   "total": 1704,
+   "peak_month": 1,
+   "peak_pct": 67.4,
+   "peak_count": 1148,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "month of FORM_PLAN_YEAR_BEGIN_DATE over the TN welfare plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "carriers": {
+   "plans_with_schedule_a": 1537,
+   "distinct_carriers": 430,
+   "persons_rows_excluded": 17,
+   "by_plans": [
+    {
+     "carrier": "BLUECROSS BLUESHIELD OF TENNESSEE, INC.",
+     "plans": 457,
+     "persons": 287400
+    },
+    {
+     "carrier": "Cigna (including Connecticut General)",
+     "plans": 265,
+     "persons": 254832
+    },
+    {
+     "carrier": "DELTA DENTAL OF TENNESSEE",
+     "plans": 193,
+     "persons": 412594
+    },
+    {
+     "carrier": "UNITED OF OMAHA LIFE INSURANCE COMPANY",
+     "plans": 179,
+     "persons": 103872
+    },
+    {
+     "carrier": "MetLife (including Metropolitan Life)",
+     "plans": 176,
+     "persons": 1421673
+    },
+    {
+     "carrier": "Unum (including First Unum)",
+     "plans": 152,
+     "persons": 373262
+    },
+    {
+     "carrier": "THE GUARDIAN LIFE INSURANCE COMPANY OF AMERICA",
+     "plans": 145,
+     "persons": 42502
+    },
+    {
+     "carrier": "THE LINCOLN NATIONAL LIFE INSURANCE COMPANY",
+     "plans": 126,
+     "persons": 156691
+    },
+    {
+     "carrier": "UnitedHealthcare (all UnitedHealth-named entities)",
+     "plans": 123,
+     "persons": 156868
+    },
+    {
+     "carrier": "VISION SERVICE PLAN",
+     "plans": 118,
+     "persons": 216084
+    }
+   ],
+   "by_persons": [
+    {
+     "carrier": "MetLife (including Metropolitan Life)",
+     "plans": 176,
+     "persons": 1421673
+    },
+    {
+     "carrier": "HARTFORD FIRE INSURANCE COMPANY",
+     "plans": 5,
+     "persons": 564540
+    },
+    {
+     "carrier": "HARTFORD LIFE AND ACCIDENT",
+     "plans": 82,
+     "persons": 492641
+    },
+    {
+     "carrier": "DELTA DENTAL OF TENNESSEE",
+     "plans": 193,
+     "persons": 412594
+    },
+    {
+     "carrier": "CURLALINC HEALTHCARE",
+     "plans": 1,
+     "persons": 383999
+    },
+    {
+     "carrier": "Unum (including First Unum)",
+     "plans": 152,
+     "persons": 373262
+    },
+    {
+     "carrier": "EYEMED VISION CARE",
+     "plans": 13,
+     "persons": 325133
+    },
+    {
+     "carrier": "UNITED BEHAVIORAL HEALTH DBA OPTUM",
+     "plans": 4,
+     "persons": 311417
+    },
+    {
+     "carrier": "LIFE INSURANCE COMPANY OF NORTH AMERICA",
+     "plans": 94,
+     "persons": 287755
+    },
+    {
+     "carrier": "BLUECROSS BLUESHIELD OF TENNESSEE, INC.",
+     "plans": 457,
+     "persons": 287400
+    }
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "Schedule A rows joined on ACK_ID to the TN welfare plans, exact duplicates dropped; plans = distinct ACK_ID per carrier, persons = sum of INS_PRSN_COVERED_EOY_CNT",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "broker_compensation": {
+   "plans_with_schedule_a": 1537,
+   "plans_reporting": 1459,
+   "share_reporting_pct": 94.9,
+   "excluded_implausible_plans": 0,
+   "total_commissions": 172480305,
+   "total_fees": 50859722,
+   "total": 223340027,
+   "median_per_reporting_plan": 72157,
+   "denominator": "plans with a Schedule A",
+   "prior": {
+    "plans_with_schedule_a": 1551,
+    "total": 203917355,
+    "share_reporting_pct": 93.5
+   },
+   "yoy_total": {
+    "current": 223340027,
+    "prior": 203917355,
+    "change": 19422672,
+    "change_pct": 9.5
+   },
+   "yoy_plans_with_schedule_a": {
+    "current": 1537,
+    "prior": 1551,
+    "change": -14,
+    "change_pct": -0.9
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "INS_BROKER_COMM_TOT_AMT + INS_BROKER_FEES_TOT_AMT summed per plan over its Schedule A rows; reporting = sum above zero; median over reporting plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  }
+ }
+}
