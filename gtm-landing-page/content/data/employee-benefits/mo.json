@@ -1,0 +1,315 @@
+{
+ "state": "MO",
+ "state_name": "Missouri",
+ "pulled_at": "2026-12-13T16:19:26Z",
+ "plan_year": 2024,
+ "prior_plan_year": 2023,
+ "data_through": "2026-11-24",
+ "rank_by_welfare_plans": 19,
+ "states_ranked": 51,
+ "metrics": {
+  "welfare_plans": {
+   "value": 1564,
+   "health_plans": 1206,
+   "share_of_us_pct": 1.9,
+   "us_total": 81335,
+   "yoy": {
+    "current": 1564,
+    "prior": 1590,
+    "change": -26,
+    "change_pct": -1.6
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "F_5500_2024_Latest rows with TYPE_WELFARE_BNFT_CODE not empty, TYPE_PENSION_BNFT_CODE empty, FORM_PLAN_YEAR_BEGIN_DATE in 2024, sponsor state MO (mail address, else location)",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "size_bands": {
+   "total": 1564,
+   "bands": [
+    {
+     "band": "under 100",
+     "count": 76,
+     "pct": 4.9
+    },
+    {
+     "band": "100-199",
+     "count": 580,
+     "pct": 37.1
+    },
+    {
+     "band": "200-499",
+     "count": 437,
+     "pct": 27.9
+    },
+    {
+     "band": "500-999",
+     "count": 188,
+     "pct": 12.0
+    },
+    {
+     "band": "1,000-4,999",
+     "count": 200,
+     "pct": 12.8
+    },
+    {
+     "band": "5,000+",
+     "count": 83,
+     "pct": 5.3
+    },
+    {
+     "band": "not reported",
+     "count": 0,
+     "pct": 0.0
+    }
+   ],
+   "median_participants": 248,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "TOT_PARTCP_BOY_CNT bands over the MO welfare plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "renewal_months": {
+   "months": [
+    {
+     "month": 1,
+     "count": 1170,
+     "pct": 74.8
+    },
+    {
+     "month": 2,
+     "count": 19,
+     "pct": 1.2
+    },
+    {
+     "month": 3,
+     "count": 25,
+     "pct": 1.6
+    },
+    {
+     "month": 4,
+     "count": 35,
+     "pct": 2.2
+    },
+    {
+     "month": 5,
+     "count": 36,
+     "pct": 2.3
+    },
+    {
+     "month": 6,
+     "count": 36,
+     "pct": 2.3
+    },
+    {
+     "month": 7,
+     "count": 94,
+     "pct": 6.0
+    },
+    {
+     "month": 8,
+     "count": 40,
+     "pct": 2.6
+    },
+    {
+     "month": 9,
+     "count": 36,
+     "pct": 2.3
+    },
+    {
+     "month": 10,
+     "count": 36,
+     "pct": 2.3
+    },
+    {
+     "month": 11,
+     "count": 24,
+     "pct": 1.5
+    },
+    {
+     "month": 12,
+     "count": 13,
+     "pct": 0.8
+    }
+   ],
+   "total": 1564,
+   "peak_month": 1,
+   "peak_pct": 74.8,
+   "peak_count": 1170,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "month of FORM_PLAN_YEAR_BEGIN_DATE over the MO welfare plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "carriers": {
+   "plans_with_schedule_a": 1407,
+   "distinct_carriers": 449,
+   "persons_rows_excluded": 12,
+   "by_plans": [
+    {
+     "carrier": "UnitedHealthcare (all UnitedHealth-named entities)",
+     "plans": 207,
+     "persons": 184592
+    },
+    {
+     "carrier": "MetLife (including Metropolitan Life)",
+     "plans": 200,
+     "persons": 708820
+    },
+    {
+     "carrier": "DELTA DENTAL OF MISSOURI",
+     "plans": 179,
+     "persons": 192033
+    },
+    {
+     "carrier": "Cigna (including Connecticut General)",
+     "plans": 144,
+     "persons": 101587
+    },
+    {
+     "carrier": "VISION SERVICE PLAN",
+     "plans": 137,
+     "persons": 233723
+    },
+    {
+     "carrier": "THE GUARDIAN LIFE INSURANCE COMPANY OF AMERICA",
+     "plans": 132,
+     "persons": 40052
+    },
+    {
+     "carrier": "UNITED OF OMAHA LIFE INSURANCE COMPANY",
+     "plans": 127,
+     "persons": 80383
+    },
+    {
+     "carrier": "HEALTHY ALLIANCE LIFE INSURANCE COMPANY",
+     "plans": 120,
+     "persons": 133298
+    },
+    {
+     "carrier": "Unum (including First Unum)",
+     "plans": 108,
+     "persons": 210861
+    },
+    {
+     "carrier": "LIFE INSURANCE COMPANY OF NORTH AMERICA",
+     "plans": 107,
+     "persons": 398475
+    }
+   ],
+   "by_persons": [
+    {
+     "carrier": "FIDELITY SECURITY LIFE INSURANCE COMPANY",
+     "plans": 22,
+     "persons": 1942101
+    },
+    {
+     "carrier": "MetLife (including Metropolitan Life)",
+     "plans": 200,
+     "persons": 708820
+    },
+    {
+     "carrier": "HARTFORD LIFE AND ACCIDENT",
+     "plans": 98,
+     "persons": 407805
+    },
+    {
+     "carrier": "LIFE INSURANCE COMPANY OF NORTH AMERICA",
+     "plans": 107,
+     "persons": 398475
+    },
+    {
+     "carrier": "VISION SERVICE PLAN",
+     "plans": 137,
+     "persons": 233723
+    },
+    {
+     "carrier": "LINCOLN NATIONAL LIFE INSURANCE COMPANY",
+     "plans": 35,
+     "persons": 229002
+    },
+    {
+     "carrier": "Unum (including First Unum)",
+     "plans": 108,
+     "persons": 210861
+    },
+    {
+     "carrier": "RELIASTAR LIFE INSURANCE COMPANY",
+     "plans": 53,
+     "persons": 207027
+    },
+    {
+     "carrier": "DELTA DENTAL OF MISSOURI",
+     "plans": 179,
+     "persons": 192033
+    },
+    {
+     "carrier": "UnitedHealthcare (all UnitedHealth-named entities)",
+     "plans": 207,
+     "persons": 184592
+    }
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "Schedule A rows joined on ACK_ID to the MO welfare plans, exact duplicates dropped; plans = distinct ACK_ID per carrier, persons = sum of INS_PRSN_COVERED_EOY_CNT",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "broker_compensation": {
+   "plans_with_schedule_a": 1407,
+   "plans_reporting": 1298,
+   "share_reporting_pct": 92.3,
+   "excluded_implausible_plans": 1,
+   "total_commissions": 95804221,
+   "total_fees": 41024167,
+   "total": 136828388,
+   "median_per_reporting_plan": 47243,
+   "denominator": "plans with a Schedule A",
+   "prior": {
+    "plans_with_schedule_a": 1433,
+    "total": 126106525,
+    "share_reporting_pct": 92.1
+   },
+   "yoy_total": {
+    "current": 136828388,
+    "prior": 126106525,
+    "change": 10721863,
+    "change_pct": 8.5
+   },
+   "yoy_plans_with_schedule_a": {
+    "current": 1407,
+    "prior": 1433,
+    "change": -26,
+    "change_pct": -1.8
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "INS_BROKER_COMM_TOT_AMT + INS_BROKER_FEES_TOT_AMT summed per plan over its Schedule A rows; reporting = sum above zero; median over reporting plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  }
+ }
+}
