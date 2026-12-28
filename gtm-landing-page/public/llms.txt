@@ -166,6 +166,7 @@ Each page carries numbers built from the Department of Labor Form 5500 and Sched
 ## Employee benefits data by industry
 Each page carries numbers built from the Department of Labor Form 5500 bulk files for one two digit NAICS sector (plans filing, plan size, plan year start month, Schedule A carriers, states, broker commissions and fees), with a CSV of every number on the page.
 - Manufacturing employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/industry/manufacturing (CSV: https://www.maxionlabs.com/data/employee-benefits/industry/manufacturing.csv)
+- Health Care and Social Assistance employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/industry/health-care-social-assistance (CSV: https://www.maxionlabs.com/data/employee-benefits/industry/health-care-social-assistance.csv)
 - All sectors in one table (CSV): https://www.maxionlabs.com/data/employee-benefits/industry/sectors.csv
 
 ## Contractor license data by state
@@ -320,6 +321,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/benefits-carriers/vision-service-plan.md
 - https://www.maxionlabs.com/data/employee-benefits/industry.md
 - https://www.maxionlabs.com/data/employee-benefits/industry/manufacturing.md
+- https://www.maxionlabs.com/data/employee-benefits/industry/health-care-social-assistance.md
 - https://www.maxionlabs.com/data/contractor-licenses.md
 - https://www.maxionlabs.com/data/contractor-licenses/wa.md
 <!-- /generated:data-md -->
