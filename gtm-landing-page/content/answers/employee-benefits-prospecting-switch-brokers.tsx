@@ -193,7 +193,7 @@ export const CONTENT: AnswerPageProps = {
       body: (
         <>
           <p>
-            A 20-minute call with me, no sales rep. Bring your counties, your size band and your floor, and I&apos;ll show you
+            A 30-minute call with me, no sales rep. Bring your counties, your size band and your floor, and I&apos;ll show you
             how many groups in your state fit and how we ask for the renewal date. Ours are qualified sales meetings held live,
             8 a month. The{' '}
             <a href="/pricing" className={LINK}>

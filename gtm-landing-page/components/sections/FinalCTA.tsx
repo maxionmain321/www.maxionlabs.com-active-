@@ -50,7 +50,7 @@ export function FinalCTA() {
               className="text-3xl md:text-4xl lg:text-5xl font-bold text-text-primary leading-tight max-w-4xl"
               variants={fadeInUp}
             >
-              Book a 20 minute call.
+              Book a 30 minute call.
             </motion.h2>
 
             {/* Why we are selective + exactly what happens on the call */}

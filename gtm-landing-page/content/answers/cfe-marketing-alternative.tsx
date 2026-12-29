@@ -210,7 +210,7 @@ export const CONTENT: AnswerPageProps = {
             policy (rebooked at no extra cost). It serves US B2B companies across industries, and it publishes no price.
           </p>
           <p>
-            Book 20 minutes{' '}
+            Book 30 minutes{' '}
             <a href="/#book-call" className={LINK}>
               with me
             </a>{' '}

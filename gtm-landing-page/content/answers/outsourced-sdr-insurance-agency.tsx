@@ -206,7 +206,7 @@ export const CONTENT: AnswerPageProps = {
       body: (
         <>
           <p>
-            A 20-minute call with me, no sales rep. Bring your lines, counties and floor, and I&apos;ll show you how many
+            A 30-minute call with me, no sales rep. Bring your lines, counties and floor, and I&apos;ll show you how many
             owners in your state have a reason to talk today.{' '}
             <a href="/#book-call" className={LINK}>
               Book a call

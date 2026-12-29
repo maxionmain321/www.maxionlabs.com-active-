@@ -239,7 +239,7 @@ export const CONTENT: AnswerPageProps = {
             qualified appointments&rdquo; (<R href={SAS.pricing}>pricing page</R>).
           </p>
           <p>
-            Book 20 minutes{' '}
+            Book 30 minutes{' '}
             <a href="/#book-call" className={LINK}>
               with me
             </a>{' '}

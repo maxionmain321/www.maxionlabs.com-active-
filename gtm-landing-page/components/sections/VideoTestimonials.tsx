@@ -287,7 +287,7 @@ function InlineCTA() {
           document.getElementById('book-call')?.scrollIntoView({ behavior: 'smooth' })
         }}
       >
-        Book a 20 minute call &rarr;
+        Book a 30 minute call &rarr;
       </Button>
     </div>
   )

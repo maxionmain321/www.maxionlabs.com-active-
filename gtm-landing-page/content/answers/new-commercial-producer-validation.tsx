@@ -175,7 +175,7 @@ export const CONTENT: AnswerPageProps = {
       body: (
         <>
           <p>
-            A 20-minute call with me, no sales rep. Bring the producer&apos;s start date and your draw terms, and we&apos;ll
+            A 30-minute call with me, no sales rep. Bring the producer&apos;s start date and your draw terms, and we&apos;ll
             work out what his first 90 days of meetings look like. The{' '}
             <a href="/pricing" className={LINK}>
               pricing page

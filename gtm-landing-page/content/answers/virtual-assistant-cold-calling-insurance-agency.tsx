@@ -181,7 +181,7 @@ export const CONTENT: AnswerPageProps = {
       body: (
         <>
           <p>
-            A 20-minute call with me, no sales rep. Bring your last VA&apos;s numbers, your counties and your floor, and I&apos;ll
+            A 30-minute call with me, no sales rep. Bring your last VA&apos;s numbers, your counties and your floor, and I&apos;ll
             tell you straight whether it was the setup or the person. The{' '}
             <a href="/pricing" className={LINK}>
               pricing page

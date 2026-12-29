@@ -297,7 +297,7 @@ function Hero() {
           <p className={`mt-4 text-lg md:text-xl ${MUTED} leading-relaxed max-w-2xl`}>{HERO_SUB}</p>
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
             <a href="#book-call" className={CTA}>
-              Book a 20 minute call with Max
+              Book a 30 minute call with Max
             </a>
             <a href="#results" className={CTA_LINK}>
               See the results <span aria-hidden="true">&rarr;</span>
@@ -987,7 +987,7 @@ function Price() {
             </div>
             <div className="flex flex-col items-start sm:items-end gap-2">
               <a href="#book-call" className={CTA}>
-                Book a 20 minute call with Max
+                Book a 30 minute call with Max
               </a>
             </div>
           </div>
@@ -1041,7 +1041,7 @@ function FinalCall() {
         <div className="flex flex-col items-center gap-10 lg:gap-14 text-center">
           <div>
             <Mono className="!text-accent">Next step</Mono>
-            <H2 className="mt-4 max-w-4xl">Book a 20 minute call.</H2>
+            <H2 className="mt-4 max-w-4xl">Book a 30 minute call.</H2>
           </div>
 
           <div className="flex flex-col gap-6 w-full max-w-2xl text-left">

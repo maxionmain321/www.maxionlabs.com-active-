@@ -219,7 +219,7 @@ export const CONTENT: AnswerPageProps = {
       body: (
         <>
           <p>
-            A 20-minute call with me, no sales rep. Bring the salary or draw you are thinking of and your splits, and we&apos;ll
+            A 30-minute call with me, no sales rep. Bring the salary or draw you are thinking of and your splits, and we&apos;ll
             work out how many meetings the producer&apos;s first 90 days need to cover it. The{' '}
             <a href="/pricing" className={LINK}>
               pricing page

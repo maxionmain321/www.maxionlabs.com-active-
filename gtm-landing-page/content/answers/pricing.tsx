@@ -293,7 +293,7 @@ export const PRICING_PAGE: AnswerPageProps = {
             <li>If you&apos;re shopping on price, the $3,200 doesn&apos;t move.</li>
           </ul>
           <p>
-            Everyone else, 20 minutes with me,{' '}
+            Everyone else, 30 minutes with me,{' '}
             <a href="#book-call" className="underline underline-offset-2">
               book it here
             </a>{' '}

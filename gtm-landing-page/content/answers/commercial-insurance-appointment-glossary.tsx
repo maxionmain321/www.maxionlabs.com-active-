@@ -248,7 +248,7 @@ export const CONTENT: AnswerPageProps = {
       heading: 'Next step',
       body: (
         <p>
-          A 20-minute call with me, no sales rep. Bring the proposal you are looking at and I will tell you which of these
+          A 30-minute call with me, no sales rep. Bring the proposal you are looking at and I will tell you which of these
           words it leaves out.{' '}
           <a href="/#book-call" className={LINK}>
             Book a call

@@ -218,7 +218,7 @@ export const CONTENT: AnswerPageProps = {
             definition (decision-maker or direct influencer confirmed, renewal window verified, <R href={LSX.agents}>for agents page</R>) and a show rate guarantee. It publishes no price list.
           </p>
           <p>
-            Book 20 minutes{' '}
+            Book 30 minutes{' '}
             <a href="/#book-call" className={LINK}>
               with me
             </a>{' '}

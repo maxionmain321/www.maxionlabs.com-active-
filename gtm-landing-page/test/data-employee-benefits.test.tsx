@@ -60,7 +60,7 @@ export function unexplainedNumbers(page: string, doc: unknown, claims: Claim[]):
     .replace(/F_5500|F_SCH_A/g, ' ')
     .replace(/Form 5500|Schedule A/g, ' ')
     .replace(/\b20\d\d\b/g, ' ')
-    .replace(/Book a 20 minute call/g, ' ')
+    .replace(/Book a 30 minute call/g, ' ')
   // table ranks, top 3, 12 months, the form number, size band edges and the stated rule thresholds (100 to 499 participants, 1,000 or more, 25,000,000 dollar plausibility cap)
   const allowed = new Set<string>(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '12', '5500', '100', '199', '200', '499', '500', '999', '1,000', '4,999', '5,000', '25,000,000'])
   const walk = (v: unknown) => {

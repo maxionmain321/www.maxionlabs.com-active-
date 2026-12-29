@@ -336,7 +336,7 @@ export const CONTENT: AnswerPageProps = {
             ]}
           />
           <p>
-            Fourth row, a 20-minute call with me, no sales rep. Bring your lines, counties and floor, I&apos;ll show you
+            Fourth row, a 30-minute call with me, no sales rep. Bring your lines, counties and floor, I&apos;ll show you
             how many owners in your state show a trigger today.
           </p>
           <p>

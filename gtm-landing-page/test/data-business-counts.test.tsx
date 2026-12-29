@@ -48,7 +48,7 @@ export function unexplainedNumbers(page: string, doc: unknown, claims: Claim[]):
     .replace(/Updated \d{4}-\d{2}-\d{2}/g, ' ')
     .replace(/\b\d{4}-\d{2}(-\d{2})?\b/g, ' ')
     .replace(/\b20\d\d\b/g, ' ')
-    .replace(/Book a 20 minute call/g, ' ')
+    .replace(/Book a 30 minute call/g, ' ')
   // table ranks, top 3, 10 states, the under 20 / 20 to 99 / 100 band edges, March 12, the 2% noise line
   const allowed = new Set<string>(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '12', '20', '99', '100', '1,000'])
   const walk = (v: unknown) => {
@@ -116,7 +116,7 @@ describe.each(fixtures.map((d) => [d.slug, d] as const))('%s', (_slug, doc) => {
   it('has a title of 60 characters or fewer, a self canonical path, the booking CTA and says the year is the latest Census has published', () => {
     expect(page.PAGE.title.length).toBeLessThanOrEqual(60)
     expect(page.PAGE.path).toBe(`/data/business-counts/${doc.slug}`)
-    expect(out).toContain('Book a 20 minute call')
+    expect(out).toContain('Book a 30 minute call')
     expect(out).toContain(`${doc.data_year}, the latest year Census has published`)
     expect(out).toContain('cbp23st.zip')
   })

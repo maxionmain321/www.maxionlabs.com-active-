@@ -237,7 +237,7 @@ export const CONTENT: AnswerPageProps = {
             <a href="/pricing" className={LINK}>
               pricing page
             </a>{' '}
-            has the plans. Or a 20-minute call with me, no sales rep, and bring your next 20 X-dates.{' '}
+            has the plans. Or a 30-minute call with me, no sales rep, and bring your next 20 X-dates.{' '}
             <a href="/#book-call" className={LINK}>
               Book a call
             </a>

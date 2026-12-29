@@ -353,7 +353,7 @@ describe('Homepage v3, proof', () => {
     const { container } = renderHome()
     const book = container.querySelector('#book-call')
     expect(book).not.toBeNull()
-    expect(book?.querySelector('h2')?.textContent ?? '').toMatch(/book a 20 minute call/i)
+    expect(book?.querySelector('h2')?.textContent ?? '').toMatch(/book a 30 minute call/i)
     expect(book?.textContent ?? '').toMatch(/exactly what happens on the call/i)
     expect(book?.querySelectorAll('[data-testid="call-step"]')).toHaveLength(5)
     expect(book?.textContent ?? '').toMatch(/you'll book a call with me, max/i)

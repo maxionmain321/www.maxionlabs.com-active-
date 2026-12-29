@@ -344,7 +344,7 @@ export const CONTENT: AnswerPageProps = {
             <a href="/commercial-insurance-appointment-setting" className="underline underline-offset-2">
               How our commercial insurance appointment setting works
             </a>
-            . Book 20 minutes{' '}
+            . Book 30 minutes{' '}
             <a href="/#book-call" className="underline underline-offset-2">
               with me
             </a>{' '}

@@ -196,7 +196,7 @@ export const CONTENT: AnswerPageProps = {
             held live.
           </p>
           <p>
-            Book 20 minutes{' '}
+            Book 30 minutes{' '}
             <a href="/#book-call" className={LINK}>
               with me
             </a>{' '}

@@ -25,7 +25,7 @@ describe.each([
   })
 
   it('keeps a working booking link in the .md copy', () => {
-    expect(markdownFor(_path)).toContain('[Book a 20 minute call with Max](https://www.maxionlabs.com/#book-call)')
+    expect(markdownFor(_path)).toContain('[Book a 30 minute call with Max](https://www.maxionlabs.com/#book-call)')
   })
 
   it('no booking link leaves for the homepage, and the clicks are told apart in PostHog', () => {

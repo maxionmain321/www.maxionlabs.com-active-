@@ -57,7 +57,7 @@ export function unexplainedNumbers(page: string, doc: unknown, claims: Claim[]):
     .replace(/\b\d{4}-\d{2}(-\d{2})?\b/g, ' ')
     .replace(/\b[a-z0-9]{4}-[a-z0-9]{4}\b/g, ' ')
         .replace(/\b20\d\d\b/g, ' ')
-    .replace(/Book a 20 minute call/g, ' ')
+    .replace(/Book a 30 minute call/g, ' ')
   // table ranks, top 3, 12 months, the form number, size band edges and the stated rule thresholds (100 to 499 participants, 1,000 or more, 25,000,000 dollar plausibility cap)
   const allowed = new Set<string>(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '12', '30', '31', '60', '61', '90'])
   const walk = (v: unknown) => {

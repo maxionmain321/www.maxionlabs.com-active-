@@ -187,7 +187,7 @@ export function AnswerPage({
 
             {inlineBooking && (
               <a data-cta="hero_inline" href={bookHref} className={`${CTA} mt-6`}>
-                Book a 20 minute call with Max
+                Book a 30 minute call with Max
               </a>
             )}
 
@@ -215,7 +215,7 @@ export function AnswerPage({
 
             {inlineBooking && (
               <div id="book-call" data-testid="inline-booking" className="mt-14 scroll-mt-20">
-                <p className={`${SERIF} text-2xl ${INK} leading-snug`}>Book a 20 minute call.</p>
+                <p className={`${SERIF} text-2xl ${INK} leading-snug`}>Book a 30 minute call.</p>
                 <div className={`mt-6 rounded-card border ${LINE} bg-white p-2`}>
                   <BookCall />
                 </div>
@@ -284,7 +284,7 @@ export function AnswerPage({
             <div className={`mt-14 rounded-card border-2 border-accent bg-white p-6 lg:p-8`}>
               <p className={`${SERIF} text-2xl ${INK} leading-snug`}>See what this looks like for your agency.</p>
               <a data-cta="page_end" href={bookHref} className={`${CTA} mt-5`}>
-                Book a 20 minute call with Max
+                Book a 30 minute call with Max
               </a>
             </div>
             {seeAlso && seeAlso.length > 0 && (

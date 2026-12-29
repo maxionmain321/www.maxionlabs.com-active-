@@ -223,7 +223,7 @@ export const CONTENT: AnswerPageProps = {
             and no no-show policy on the pages I read.
           </p>
           <p>
-            Book 20 minutes{' '}
+            Book 30 minutes{' '}
             <a href="/#book-call" className={LINK}>
               with me
             </a>{' '}

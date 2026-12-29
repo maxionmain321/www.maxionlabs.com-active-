@@ -56,7 +56,7 @@ export function unexplainedNumbers(page: string, doc: unknown, claims: Claim[]):
     .replace(/\b[a-z0-9]{4}-[a-z0-9]{4}\b/g, ' ')
     .replace(/BMC-91X?/g, ' ')
     .replace(/\b20\d\d\b/g, ' ')
-    .replace(/Book a 20 minute call/g, ' ')
+    .replace(/Book a 30 minute call/g, ' ')
   const allowed = new Set<string>(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '12', '21', '91', '20']) // table ranks, top 3, band edges, 12 months, BMC-91
   const walk = (v: unknown) => {
     if (typeof v === 'number') {

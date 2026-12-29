@@ -59,7 +59,7 @@ export function unexplainedNumbers(page: string, doc: unknown, claims: Claim[]):
     .replace(/\b[a-z0-9]{4}-[a-z0-9]{4}\b/g, ' ')
     .replace(/BMC-91X?/g, ' ')
     .replace(/\b20\d\d\b/g, ' ')
-    .replace(/Book a 20 minute call/g, ' ')
+    .replace(/Book a 30 minute call/g, ' ')
   const allowed = new Set<string>(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '21', '91']) // table ranks, top 3, top 5 and 10 states, band edges, BMC-91
   const walk = (v: unknown) => {
     if (typeof v === 'number') allowed.add(fi(v)).add(String(v)).add(v.toFixed(1))
@@ -130,7 +130,7 @@ describe.each(fixtures.map((d) => [d.slug, d] as const))('%s', (_slug, doc) => {
   it('has a title of 60 characters or fewer, a self canonical path and the booking CTA', () => {
     expect(page.PAGE.title.length).toBeLessThanOrEqual(60)
     expect(page.PAGE.path).toBe(`/data/trucking-insurers/${doc.slug}`)
-    expect(out).toContain('Book a 20 minute call')
+    expect(out).toContain('Book a 30 minute call')
   })
 
   it('answers in the first 100 words with the headline numbers and says when the data was pulled', () => {
@@ -257,7 +257,7 @@ describe.each(groupFixtures.map((g) => [g.slug, g] as const))('insurance group p
     expect(out.replace(/<script[\s\S]*?<\/script>/g, '')).not.toContain('$')
     expect(page.PAGE.title.length).toBeLessThanOrEqual(60)
     expect(page.PAGE.path).toBe(`/data/trucking-insurers/${doc.slug}`)
-    expect(out).toContain('Book a 20 minute call')
+    expect(out).toContain('Book a 30 minute call')
     const ld = JSON.parse(out.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)![1])['@graph'] as { '@type': string }[]
     for (const t of ['Article', 'Dataset', 'FAQPage', 'BreadcrumbList']) expect(ld.map((n) => n['@type'])).toContain(t)
     expect(page.CONTENT.faq.length).toBeGreaterThanOrEqual(5)

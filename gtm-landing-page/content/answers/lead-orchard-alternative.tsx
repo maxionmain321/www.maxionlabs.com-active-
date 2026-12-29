@@ -219,7 +219,7 @@ export const CONTENT: AnswerPageProps = {
             guarantee, but as of {READ} it shows no price: both plans end in Request Quote (<R href={LO.home}>homepage</R>).
           </p>
           <p>
-            Book 20 minutes{' '}
+            Book 30 minutes{' '}
             <a href="/#book-call" className={LINK}>
               with me
             </a>{' '}

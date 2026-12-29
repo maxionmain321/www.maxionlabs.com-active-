@@ -153,7 +153,7 @@ export const SECTIONS: AboutSection[] = [
         <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline underline-offset-4">
           LinkedIn
         </a>
-        . The fastest route is a 20 minute call, book it on the homepage. Where we are is in the
+        . The fastest route is a 30 minute call, book it on the homepage. Where we are is in the
         footer of every page, and payments go through Stripe. Maxionlabs has no connection to Maxion Research or
         any other company with a similar name.
       </>,

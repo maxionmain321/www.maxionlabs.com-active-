@@ -187,7 +187,7 @@ export const CONTENT: AnswerPageProps = {
       body: (
         <>
           <p>
-            A 20-minute call with me, no sales rep. Bring your counties, your floor and the classes you want, and I&apos;ll
+            A 30-minute call with me, no sales rep. Bring your counties, your floor and the classes you want, and I&apos;ll
             show you how many owners in your state renew in the next 90 days. The{' '}
             <a href="/pricing" className={LINK}>
               pricing page

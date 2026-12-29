@@ -32,7 +32,7 @@ export default function AboutPage() {
 
             <p data-testid="about-first-links" className={`mt-5 text-base ${INK} leading-relaxed`}>
               <a data-cta="about_top" href="/#book-call" className="text-accent font-semibold hover:underline underline-offset-4">
-                Book a 20 minute call with Max
+                Book a 30 minute call with Max
               </a>
               , read the{' '}
               <a href="/case-studies" className="text-accent hover:underline underline-offset-4">
@@ -95,7 +95,7 @@ export default function AboutPage() {
             <div className={`mt-14 rounded-card border-2 border-accent bg-white p-6 lg:p-8`}>
               <p className={`${SERIF} text-2xl ${INK} leading-snug`}>See what this looks like for your agency.</p>
               <a data-cta="page_end" href="/#book-call" className={`${CTA} mt-5`}>
-                Book a 20 minute call with Max
+                Book a 30 minute call with Max
               </a>
             </div>
           </div>

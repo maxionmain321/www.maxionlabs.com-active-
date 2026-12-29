@@ -278,7 +278,7 @@ export const CONTENT: AnswerPageProps = {
             reminders sent 15 or 30 minutes before (<R href={APTIX.hub}>appointment setting page</R>).
           </p>
           <p>
-            Book 20 minutes{' '}
+            Book 30 minutes{' '}
             <a href="/#book-call" className={LINK}>
               with me
             </a>{' '}
