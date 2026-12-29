@@ -26,14 +26,13 @@ const WAVE1 = [
 // '/target-list-nobody-to-call' moved to WAVE1 (Max 2026-12-16): 'A target list and nobody to make the phone calls | Maxionlabs' is 61 chars.
 const WAVE1_SKIPPED_TOO_LONG = ['/']
 const WAVE2 = [
+  '/statistics',
   '/research/what-agency-owners-tried-before',
   '/research/why-agency-owners-distrust-appointment-setters',
   '/research/insurance-agency-ai-shelf',
   '/commercial-insurance-appointment-glossary',
   '/cost-per-qualified-meeting-calculator',
 ]
-// The page lock ends later for /statistics, 2026-12-31.
-const WAVE2_HELD = ['/statistics']
 const HOLDOUT = [
   '/best/appointment-setting-companies-for-employee-benefits-brokers',
   '/best/appointment-setting-companies-for-workers-comp-agencies',
@@ -66,9 +65,6 @@ describe('brand-in-title pilot', () => {
     const t = await titleOf(route)
     expect(t.endsWith(SUFFIX)).toBe(true)
     expect(t.length).toBeLessThanOrEqual(65)
-  })
-  it.each(WAVE2_HELD)('wave 2 %s stays unbranded until its lock ends', async (route) => {
-    expect((await titleOf(route)).endsWith(SUFFIX)).toBe(false)
   })
   it.each(HOLDOUT)('holdout %s stays unbranded', async (route) => {
     expect((await titleOf(route)).endsWith(SUFFIX)).toBe(false)

@@ -351,7 +351,7 @@ export const STATS_UPDATED = statFamilies()
 
 export const STATS_HUB: SitePage = {
   path: STATS_PATH,
-  title: 'Commercial insurance agency prospecting statistics',
+  title: 'Commercial insurance agency prospecting statistics | Maxionlabs',
   description: 'Every number Maxionlabs publishes on prospecting for commercial insurance agencies, each with its date and a link to its source page.',
   kind: 'hub',
   changeFrequency: 'weekly',
