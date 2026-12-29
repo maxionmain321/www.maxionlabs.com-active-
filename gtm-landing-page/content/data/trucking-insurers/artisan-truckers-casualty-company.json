@@ -1,0 +1,257 @@
+{
+ "slug": "artisan-truckers-casualty-company",
+ "insurer": "Artisan & Truckers Casualty Company",
+ "legal_names": [
+  "ARTISAN & TRUCKERS CASUALTY COMPANY"
+ ],
+ "pulled_at": "2026-12-14T00:21:43Z",
+ "last_full_month": "2026-11",
+ "rank_by_carriers": 5,
+ "insurers_ranked": 643,
+ "metrics": {
+  "carriers_insured": {
+   "value": 6400,
+   "us_filings": 165097,
+   "share_of_us_pct": 3.9,
+   "distinct_insurers": 643,
+   "datasets": [
+    "c5y8-a4uz",
+    "az4n-8mr2"
+   ],
+   "query": "active filings ins_type_code='1' AND ins_form_code in (BMC-91,BMC-91X), excess class E dropped, one row per carrier and legal-entity insurer name, carriers with a US census state",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "states": {
+   "total_states": 33,
+   "top": [
+    {
+     "state": "IL",
+     "state_name": "Illinois",
+     "carriers": 4047,
+     "state_filings": 11003,
+     "pct": 36.8
+    },
+    {
+     "state": "CO",
+     "state_name": "Colorado",
+     "carriers": 908,
+     "state_filings": 2156,
+     "pct": 42.1
+    },
+    {
+     "state": "WI",
+     "state_name": "Wisconsin",
+     "carriers": 690,
+     "state_filings": 2328,
+     "pct": 29.6
+    },
+    {
+     "state": "OR",
+     "state_name": "Oregon",
+     "carriers": 518,
+     "state_filings": 1550,
+     "pct": 33.4
+    },
+    {
+     "state": "WY",
+     "state_name": "Wyoming",
+     "carriers": 161,
+     "state_filings": 489,
+     "pct": 32.9
+    },
+    {
+     "state": "IN",
+     "state_name": "Indiana",
+     "carriers": 11,
+     "state_filings": 4626,
+     "pct": 0.2
+    },
+    {
+     "state": "FL",
+     "state_name": "Florida",
+     "carriers": 7,
+     "state_filings": 9400,
+     "pct": 0.1
+    },
+    {
+     "state": "TX",
+     "state_name": "Texas",
+     "carriers": 7,
+     "state_filings": 17945,
+     "pct": 0.0
+    },
+    {
+     "state": "OH",
+     "state_name": "Ohio",
+     "carriers": 5,
+     "state_filings": 8079,
+     "pct": 0.1
+    },
+    {
+     "state": "CA",
+     "state_name": "California",
+     "carriers": 4,
+     "state_filings": 25380,
+     "pct": 0.0
+    }
+   ],
+   "top3_carriers": 5645,
+   "top3_pct": 88.2,
+   "datasets": [
+    "c5y8-a4uz",
+    "az4n-8mr2"
+   ],
+   "query": "same filings, grouped by census phy_state on USDOT; share = insurer carriers in the state over all active liability filings in the state",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "fleet_mix": {
+   "total": 3889,
+   "bands": [
+    {
+     "band": "1",
+     "count": 2080,
+     "pct": 53.5
+    },
+    {
+     "band": "2-5",
+     "count": 1314,
+     "pct": 33.8
+    },
+    {
+     "band": "6-20",
+     "count": 390,
+     "pct": 10.0
+    },
+    {
+     "band": "21-100",
+     "count": 52,
+     "pct": 1.3
+    },
+    {
+     "band": "101+",
+     "count": 7,
+     "pct": 0.2
+    },
+    {
+     "band": "not reported",
+     "count": 46,
+     "pct": 1.2
+    }
+   ],
+   "datasets": [
+    "az4n-8mr2",
+    "6eyk-hxee",
+    "c5y8-a4uz"
+   ],
+   "query": "power_units bands over this insurer's carriers that are in the active carrier set (census active MC plus authority common or contract active)",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "ended_filings": {
+   "month": "2026-11",
+   "ended": 546,
+   "cancelled": 145,
+   "replaced": 401,
+   "name_change": 0,
+   "replaced_same_insurer": 271,
+   "replaced_other_insurer": 130,
+   "replaced_no_active_filing": 3,
+   "cancelled_insured_elsewhere": 41,
+   "cancelled_no_active_filing": 104,
+   "destinations": [
+    {
+     "insurer": "GEICO Marine Insurance Company",
+     "count": 16
+    },
+    {
+     "insurer": "Universal Casualty Risk Retention Group, Inc",
+     "count": 14
+    },
+    {
+     "insurer": "Northland Insurance Company",
+     "count": 11
+    },
+    {
+     "insurer": "Acuity, A Mutual Insurance Company",
+     "count": 10
+    },
+    {
+     "insurer": "Great West Casualty Co",
+     "count": 9
+    }
+   ],
+   "destinations_multiple": 0,
+   "won": {
+    "total": 142,
+    "sources": [
+     {
+      "insurer": "GEICO Marine Insurance Company",
+      "count": 47
+     },
+     {
+      "insurer": "Great West Casualty Co",
+      "count": 19
+     },
+     {
+      "insurer": "Northland Insurance Company",
+      "count": 14
+     },
+     {
+      "insurer": "GEICO General Insurance Company",
+      "count": 7
+     },
+     {
+      "insurer": "United Financial Casualty Company",
+      "count": 7
+     }
+    ]
+   },
+   "datasets": [
+    "3uet-3z4i",
+    "c5y8-a4uz"
+   ],
+   "query": "history liability filings with cancl_effective_date in 2026-11; stayed or moved compares with the carrier's current active filings in c5y8-a4uz",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "trend": {
+   "months": [
+    {
+     "month": "2026-07",
+     "ended": 330,
+     "cancelled": 285,
+     "replaced": 45
+    },
+    {
+     "month": "2026-08",
+     "ended": 431,
+     "cancelled": 159,
+     "replaced": 272
+    },
+    {
+     "month": "2026-09",
+     "ended": 471,
+     "cancelled": 96,
+     "replaced": 375
+    },
+    {
+     "month": "2026-10",
+     "ended": 548,
+     "cancelled": 146,
+     "replaced": 402
+    },
+    {
+     "month": "2026-11",
+     "ended": 546,
+     "cancelled": 145,
+     "replaced": 401
+    }
+   ],
+   "total": 2326,
+   "dense_from": "2026-07",
+   "datasets": [
+    "3uet-3z4i"
+   ],
+   "query": "history liability filings by cancl_effective_date month, 2026-07 to 2026-11, CANCEL plus TERM/REPL, excess dropped; the file is dense only from about May 2026",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  }
+ }
+}
