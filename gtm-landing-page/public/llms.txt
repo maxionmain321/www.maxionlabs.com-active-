@@ -148,6 +148,7 @@ Each page carries numbers built from the Department of Labor Form 5500 bulk file
 - Colorado employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/co (CSV: https://www.maxionlabs.com/data/employee-benefits/co.csv)
 - Arizona employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/az (CSV: https://www.maxionlabs.com/data/employee-benefits/az.csv)
 - Connecticut employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/ct (CSV: https://www.maxionlabs.com/data/employee-benefits/ct.csv)
+- Iowa employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/ia (CSV: https://www.maxionlabs.com/data/employee-benefits/ia.csv)
 - Wyoming employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/wy (CSV: https://www.maxionlabs.com/data/employee-benefits/wy.csv)
 - All states in one table (CSV): https://www.maxionlabs.com/data/employee-benefits/states.csv
 
@@ -316,6 +317,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/employee-benefits/co.md
 - https://www.maxionlabs.com/data/employee-benefits/az.md
 - https://www.maxionlabs.com/data/employee-benefits/ct.md
+- https://www.maxionlabs.com/data/employee-benefits/ia.md
 - https://www.maxionlabs.com/data/employee-benefits/wy.md
 - https://www.maxionlabs.com/data/trucking-insurers.md
 - https://www.maxionlabs.com/data/trucking-insurers/progressive.md
