@@ -94,7 +94,7 @@ describe('/commercial-insurance-appointment-setting (plain-book format, v2)', ()
     expect(first200.toLowerCase()).toContain('solo')
     expect(first200.toLowerCase()).toContain('personal lines')
     expect(container.querySelector('a[href="/pricing"]')).not.toBeNull()
-    expect(container.querySelector('a[href="/#book-call"]')).not.toBeNull()
+    expect(container.querySelector('a[href="#book-call"]')).not.toBeNull()
   })
 
   it('carries a server-rendered comparison table, 4-7 FAQ items, 3+ https sources and 2+ owner quotes', () => {

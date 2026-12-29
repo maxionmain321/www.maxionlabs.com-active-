@@ -58,7 +58,7 @@ import { AppointmentSettingRecordToCalendar } from '@/components/drawings/Appoin
 
 /** First commit of this file (git log --diff-filter=A) and the last content change. Article datePublished / dateModified, sitemap lastmod. */
 export const PUBLISHED = '2026-11-15'
-export const UPDATED = '2026-12-13'
+export const UPDATED = '2026-12-30'
 
 export const PAGE: SitePage = {
   path: '/commercial-insurance-appointment-setting',
@@ -126,6 +126,7 @@ export const CONTENT: AnswerPageProps = {
   published: PUBLISHED,
   updated: UPDATED,
   authorRole: 'founder',
+  inlineBooking: true,
   sections: [
     {
       id: 'four-jobs',
@@ -264,7 +265,7 @@ export const CONTENT: AnswerPageProps = {
           <p>
             A painting contractor in Knoxville replied &ldquo;Yes. I am concerned I am overpaying on workers
             comp.&rdquo; Every yes gets a call from us, line, premium, county and who signs checked against what you
-            wrote. That&apos;s job 3, and why we promise 15, not 40.
+            wrote. That&apos;s job 3, and why we promise 8, not 40.
           </p>
           <AppointmentSettingRecordToCalendar />
           <p>
@@ -339,7 +340,7 @@ export const CONTENT: AnswerPageProps = {
             how many owners in your state show a trigger today.
           </p>
           <p>
-            <a href="/#book-call" className="underline underline-offset-2">
+            <a href="#book-call" className="underline underline-offset-2">
               Book a call
             </a>{' '}
             and ask me who does job 3. Ask every vendor the same.

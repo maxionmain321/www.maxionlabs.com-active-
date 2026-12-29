@@ -82,12 +82,12 @@ describe('call data boxes on the answer pages', () => {
     expect(counts.sort()).toEqual(findings.map((id) => `${CALL_FINDINGS[id].calls} of ${of}`).sort())
   })
 
-  it.each(PAGES)('$path types no count of its own and is dated 2026-12-13', ({ file, mod }) => {
+  it.each(PAGES)('$path types no count of its own and is dated 2026-12-13 or later', ({ file, mod }) => {
     const src = readFileSync(join(process.cwd(), `content/answers/${file}.tsx`), 'utf8')
     expect(src).not.toMatch(/\b\d+ of (25|9)\b/)
     expect(src).not.toMatch(/data-calls="\d+"/)
-    expect(mod.UPDATED).toBe('2026-12-13')
-    expect(mod.CONTENT.updated).toBe('2026-12-13')
+    expect(mod.UPDATED >= '2026-12-13').toBe(true)
+    expect(mod.CONTENT.updated).toBe(mod.UPDATED)
   })
 
   it('every example maps to one qualifying packet, benefits examples to a benefits call, and the map has no strays', () => {

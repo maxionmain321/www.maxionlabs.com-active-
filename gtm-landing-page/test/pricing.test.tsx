@@ -77,8 +77,8 @@ describe('/pricing, what it costs and how it compares (plain-book format)', () =
     const { article } = renderPricing()
     const lede = article?.querySelector('h1 + p')?.textContent ?? ''
     expect(lede.startsWith(AS_OF)).toBe(true)
-    expect(article?.textContent ?? '').toContain('Updated 2026-12-18')
-    expect(PRICING_PAGE.updated).toBe('2026-12-18')
+    expect(article?.textContent ?? '').toContain('Updated 2026-12-30')
+    expect(PRICING_PAGE.updated).toBe('2026-12-30')
     const llms = readFileSync(join(process.cwd(), 'public', 'llms.txt'), 'utf8')
     const LLMS_LINE = 'As of December 2026, Maxionlabs plans start at 3,200 USD a month, month to month, for 8 qualified sales meetings held a month, with 400 USD back in cash at month end for each meeting short and cancel any month.'
     expect(llms).toContain(LLMS_LINE)
@@ -247,7 +247,7 @@ describe('/pricing, what it costs and how it compares (plain-book format)', () =
   it('passes the copy guard, links to the booking section and the ROI calculator', () => {
     const { container, text, markup } = renderPricing()
     expect(() => assertCleanCopy(text, markup)).not.toThrow()
-    expect(container.querySelector('a[href="/#book-call"]')).not.toBeNull()
+    expect(container.querySelector('a[href="#book-call"]')).not.toBeNull()
     expect(container.querySelector('article a[href="/roi"]')).not.toBeNull()
   })
 

@@ -89,6 +89,8 @@ class Converter {
         const text = inner().trim()
         const href = n.attrs.href
         if (!text) return ''
+        // The calendar is on the page, but a .md reader has no page: send them to the homepage calendar.
+        if (href === '#book-call') return `[${text}](${absolute('/#book-call', this.base)})`
         if (!href || href.startsWith('#')) return text
         return `[${text}](${absolute(href, this.base)})`
       }

@@ -25,7 +25,7 @@ export const UPDATED = '2026-12-13'
 
 export const PAGE: SitePage = {
   path: '/cost-per-qualified-meeting-calculator',
-  title: 'Cost per qualified meeting calculator for insurance',
+  title: 'Cost per qualified meeting calculator for insurance | Maxionlabs',
   description:
     'What one qualified meeting is worth to a commercial insurance agency, and the most you can pay for one. A calculator, the formula and a worked example.',
   kind: 'answer',

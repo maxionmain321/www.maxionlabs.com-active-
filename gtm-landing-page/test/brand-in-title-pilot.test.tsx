@@ -30,9 +30,10 @@ const WAVE2 = [
   '/research/why-agency-owners-distrust-appointment-setters',
   '/research/insurance-agency-ai-shelf',
   '/commercial-insurance-appointment-glossary',
+  '/cost-per-qualified-meeting-calculator',
 ]
-// Page locks end later for these two: calculator 2026-12-30, statistics 2026-12-31.
-const WAVE2_HELD = ['/cost-per-qualified-meeting-calculator', '/statistics']
+// The page lock ends later for /statistics, 2026-12-31.
+const WAVE2_HELD = ['/statistics']
 const HOLDOUT = [
   '/best/appointment-setting-companies-for-employee-benefits-brokers',
   '/best/appointment-setting-companies-for-workers-comp-agencies',

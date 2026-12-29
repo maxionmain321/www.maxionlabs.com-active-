@@ -181,7 +181,7 @@ const NAV = [
 ]
 
 /** `prefix` is "/" on any page other than the homepage, so the in-page anchors point back at it. */
-export function HomeHeader({ prefix = '' }: { prefix?: string }) {
+export function HomeHeader({ prefix = '', bookHref = `${prefix}#book-call` }: { prefix?: string; bookHref?: string }) {
   return (
     <header className={`sticky top-0 z-40 ${PAPER}/90 backdrop-blur border-b ${LINE}`}>
       <nav className={`${CONTAINER} py-4 flex items-center justify-between gap-6`}>
@@ -196,7 +196,7 @@ export function HomeHeader({ prefix = '' }: { prefix?: string }) {
             </a>
           ))}
         </div>
-        <a href={`${prefix}#book-call`} className={`${CTA} px-4 py-2 text-sm`}>
+        <a href={bookHref} className={`${CTA} px-4 py-2 text-sm`}>
           Book a call
         </a>
       </nav>

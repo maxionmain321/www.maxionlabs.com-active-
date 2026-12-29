@@ -62,12 +62,13 @@ function Idea({ children }: { children: React.ReactNode }) {
 export const PRICING_PAGE: AnswerPageProps = {
   eyebrow: 'Pricing, for owners of commercial P&C and benefits agencies with 2 or more producers. Not for solo agents or personal lines shops.',
   path: '/pricing',
+  inlineBooking: true,
   seeAlso: [{ path: '/case-studies', label: 'Case studies' }],
   h1: 'What does Maxionlabs cost, and what do you get for the $3,200 a month?',
   lede:
     `${PRICE_STANDARD_LINE} ${PRICE_FLEX_LINE} You get 8 qualified live sales meetings a month between your producers and decision makers of commercial accounts above your floor. A no-show doesn't count toward the 8. ${PAY_SENTENCE}`,
   published: '2026-11-15',
-  updated: '2026-12-18',
+  updated: '2026-12-30',
   sections: [
     {
       id: 'cost',
@@ -293,7 +294,7 @@ export const PRICING_PAGE: AnswerPageProps = {
           </ul>
           <p>
             Everyone else, 20 minutes with me,{' '}
-            <a href="/#book-call" className="underline underline-offset-2">
+            <a href="#book-call" className="underline underline-offset-2">
               book it here
             </a>{' '}
             and bring last month&apos;s calendar.

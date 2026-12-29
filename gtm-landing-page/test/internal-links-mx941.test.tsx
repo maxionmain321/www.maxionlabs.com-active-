@@ -21,6 +21,8 @@ const loaders: Record<string, () => Promise<{ default: () => React.ReactElement 
   'commercial-insurance-producer-pay-structure': () => import('../app/commercial-insurance-producer-pay-structure/page'),
   'sets-and-shows-alternative': () => import('../app/sets-and-shows-alternative/page'),
   'cold-email-commercial-insurance-agency': () => import('../app/cold-email-commercial-insurance-agency/page'),
+  'why-insurance-agency-stopped-growing': () => import('../app/why-insurance-agency-stopped-growing/page'),
+  'owner-top-producer-add-outbound': () => import('../app/owner-top-producer-add-outbound/page'),
 }
 
 const APPT = '/commercial-insurance-appointment-setting'
@@ -28,6 +30,8 @@ const GLOSS = '/commercial-insurance-appointment-glossary'
 const CFE = '/cfe-marketing-alternative'
 const HIRE = '/hire-producer-or-book-meetings'
 const SDR = '/outsourced-sdr-insurance-agency'
+const BEST = '/best-appointment-setting-companies-commercial-insurance'
+const VALID = '/new-commercial-producer-validation'
 
 // [page, target, anchor text]. Link 2 (FAQ answer, plain string prop) is intentionally absent (the FAQ answer cannot hold JSX). The glossary link on abstrakt-alternative is a body link; the template's glossary link is in the related-pages nav.
 const LINKS: [string, string, string][] = [
@@ -48,6 +52,10 @@ const LINKS: [string, string, string][] = [
   ['commercial-insurance-producer-pay-structure', APPT, 'qualified sales meetings'],
   ['sets-and-shows-alternative', APPT, 'a written meeting definition'],
   ['cold-email-commercial-insurance-agency', SDR, 'hire someone to send'],
+  // Held links, live 2026-12-30
+  ['why-insurance-agency-stopped-growing', APPT, 'qualified meetings'],
+  ['why-insurance-agency-stopped-growing', BEST, 'an outside firm'],
+  ['owner-top-producer-add-outbound', VALID, 'Hiring another producer'],
 ]
 
 const htmlCache = new Map<string, string>()

@@ -1,5 +1,6 @@
 import { HomeHeader, CONTAINER, SERIF, INK, MUTED, LINE, PAPER, CTA, Mono, H2 } from '@/components/home/InsuranceHome'
 import { HomeFooter } from '@/components/home/HomeFooter'
+import { BookCall } from '@/components/home/BookCall'
 import { LINKEDIN_URL, SITE_URL } from '@/content/about'
 import { X_URL } from '@/content/profiles'
 import { hasRelated, relatedFor, type Link as RelatedLink } from '@/content/answers/compare-links'
@@ -43,6 +44,11 @@ export type AnswerPageProps = {
   seeAlso?: RelatedLink[]
   /** Render the On this page contents box. The guides keep it, the case pages drop it (lean version). */
   toc?: boolean
+  /**
+   * Put the calendar on this page: a booking button under the byline, the Cal embed before the FAQ, and every booking
+   * link pointing at it instead of the homepage (MAX-738, 2026-12-30: 11 of 11 CTA clicks in 14 days were on the homepage).
+   */
+  inlineBooking?: boolean
 }
 
 export type ComparisonTableProps = {
@@ -117,7 +123,9 @@ export function AnswerPage({
   keepReading,
   toc = true,
   seeAlso,
+  inlineBooking = false,
 }: AnswerPageProps) {
+  const bookHref = inlineBooking ? '#book-call' : '/#book-call'
   const related = hasRelated(path) ? relatedFor(path!, keepReading) : null
   const graph: Record<string, unknown>[] = [
     {
@@ -157,7 +165,7 @@ export function AnswerPage({
   const jsonLd = { '@context': 'https://schema.org', '@graph': graph }
   return (
     <>
-      <HomeHeader prefix="/" />
+      <HomeHeader prefix="/" bookHref={bookHref} />
       <main className={`min-h-screen overflow-x-clip ${PAPER} ${INK}`}>
         <article className={`${CONTAINER} py-14 lg:py-20`}>
           <div className="max-w-3xl">
@@ -176,6 +184,12 @@ export function AnswerPage({
               {authorRole ? `, ${authorRole}` : ''}. Updated {updated}
               {sourcesReviewed ? `. Sources reviewed ${sourcesReviewed}` : ''}
             </p>
+
+            {inlineBooking && (
+              <a data-cta="hero_inline" href={bookHref} className={`${CTA} mt-6`}>
+                Book a 20 minute call with Max
+              </a>
+            )}
 
             {toc && (
               <nav aria-label="Contents" className={`mt-8 rounded-card border ${LINE} bg-white px-5 py-4`}>
@@ -198,6 +212,15 @@ export function AnswerPage({
                 <div className={`mt-4 flex flex-col gap-4 text-base ${INK} leading-relaxed`}>{s.body}</div>
               </section>
             ))}
+
+            {inlineBooking && (
+              <div id="book-call" data-testid="inline-booking" className="mt-14 scroll-mt-20">
+                <p className={`${SERIF} text-2xl ${INK} leading-snug`}>Book a 20 minute call.</p>
+                <div className={`mt-6 rounded-card border ${LINE} bg-white p-2`}>
+                  <BookCall />
+                </div>
+              </div>
+            )}
 
             <section id="faq" className="mt-14 scroll-mt-20">
               <H2 className="!text-[28px] md:!text-[34px] lg:!text-[34px]">{faqHeading}</H2>
@@ -260,7 +283,7 @@ export function AnswerPage({
 
             <div className={`mt-14 rounded-card border-2 border-accent bg-white p-6 lg:p-8`}>
               <p className={`${SERIF} text-2xl ${INK} leading-snug`}>See what this looks like for your agency.</p>
-              <a data-cta="page_end" href="/#book-call" className={`${CTA} mt-5`}>
+              <a data-cta="page_end" href={bookHref} className={`${CTA} mt-5`}>
                 Book a 20 minute call with Max
               </a>
             </div>
