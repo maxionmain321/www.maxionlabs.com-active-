@@ -25,7 +25,7 @@ export const UPDATED = '2026-12-13'
 
 export const PAGE: SitePage = {
   path: '/commercial-insurance-appointment-glossary',
-  title: 'Commercial insurance appointment glossary',
+  title: 'Commercial insurance appointment glossary | Maxionlabs',
   description:
     'Fourteen terms an agency owner meets when buying meetings, defined the way we use them, from qualified appointment to producer validation.',
   kind: 'answer',

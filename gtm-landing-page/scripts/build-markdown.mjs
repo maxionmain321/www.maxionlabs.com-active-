@@ -64,10 +64,14 @@ for (const d of benefitsList) writeFileSync(join(benefitsDir, `${d.state.toLower
 writeFileSync(join(benefitsDir, 'states.csv'), benefitsHubCsv(benefitsList))
 console.log(`employee benefits data: wrote ${benefitsList.length} state CSVs and states.csv to public/data/employee-benefits/`)
 // /data/benefits-carriers/<slug>.csv and /data/employee-benefits/industry/<slug>.csv: same pattern. Generated, gitignored.
+const dropCsvs = (dir) => {
+  for (const f of existsSync(dir) ? readdirSync(dir) : []) if (f.endsWith('.csv')) rmSync(join(dir, f), { force: true })
+}
 const carriersDir = join(root, 'public', 'data', 'benefits-carriers')
 const carriersList = benefitsCarriers()
 // With no JSON file nothing is written, so the hub CSVs are a 404 like the hubs.
-rmSync(carriersDir, { recursive: true, force: true })
+// Only stale CSVs are removed: the .md copies were written into this folder just above (their pages answered 404 for .md until 2026-12-29).
+dropCsvs(carriersDir)
 if (carriersList.length > 0) {
   mkdirSync(carriersDir, { recursive: true })
   for (const d of carriersList) writeFileSync(join(carriersDir, `${d.carrier_slug}.csv`), carrierCsvFor(d))
@@ -75,7 +79,7 @@ if (carriersList.length > 0) {
 }
 const industryDir = join(root, 'public', 'data', 'employee-benefits', 'industry')
 const industryList = benefitsIndustries()
-rmSync(industryDir, { recursive: true, force: true })
+dropCsvs(industryDir)
 if (industryList.length > 0) {
   mkdirSync(industryDir, { recursive: true })
   for (const d of industryList) writeFileSync(join(industryDir, `${d.sector_slug}.csv`), industryCsvFor(d))

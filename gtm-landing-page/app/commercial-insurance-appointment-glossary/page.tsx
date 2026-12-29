@@ -3,7 +3,7 @@ import { mdAlternate } from '@/lib/markdown/paths'
 import { AnswerPage } from '@/components/answer/AnswerPage'
 import { CONTENT, PAGE } from '@/content/answers/commercial-insurance-appointment-glossary'
 
-const TITLE = 'Commercial insurance appointment glossary'
+const TITLE = 'Commercial insurance appointment glossary | Maxionlabs'
 const DESCRIPTION =
   'Fourteen terms an agency owner meets when buying meetings, defined the way we use them, from qualified appointment to producer validation.'
 

@@ -46,7 +46,7 @@ export { CALLS, METHODOLOGY }
 
 export const PAGE: SitePage = {
   path: PATH,
-  title: 'Why agency owners distrust appointment setters: 25 calls',
+  title: 'Why agency owners distrust appointment setters | Maxionlabs',
   description:
     'What made insurance agency owners and senior producers wary of appointment setters on 25 recorded sales calls, counted call by call, and what they asked for.',
   kind: 'research',

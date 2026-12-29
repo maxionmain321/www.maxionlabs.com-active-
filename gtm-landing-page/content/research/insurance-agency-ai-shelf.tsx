@@ -23,7 +23,7 @@ export const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/'
 
 export const PAGE: SitePage = {
   path: PATH,
-  title: 'The insurance agency AI shelf: which companies AI tools name',
+  title: 'Insurance agency AI shelf: companies AI tools name | Maxionlabs',
   description:
     'We asked an AI answer tool 26 buying questions an insurance agency owner asks, 3 times each, and counted which companies it named and which sources it cited. Data: CC BY 4.0.',
   kind: 'research',

@@ -40,7 +40,7 @@ export const CALLS = 25
 
 export const PAGE: SitePage = {
   path: PATH,
-  title: 'What insurance agency owners tried before: 25 sales calls',
+  title: 'What insurance agency owners tried before: 25 calls | Maxionlabs',
   description:
     'We counted what 25 insurance agency owners and senior producers said on recorded sales calls about leads, appointment setters and agencies they paid before.',
   kind: 'research',
