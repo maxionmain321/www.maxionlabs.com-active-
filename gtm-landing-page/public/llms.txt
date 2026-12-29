@@ -163,6 +163,7 @@ Each page carries numbers built from FMCSA open data for one liability insurer (
 - Northland Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/northland-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/northland-insurance-company.csv)
 - Artisan & Truckers Casualty Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/artisan-truckers-casualty-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/artisan-truckers-casualty-company.csv)
 - Universal Casualty Risk Retention Group, Inc trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/universal-casualty-risk-retention-group-inc (CSV: https://www.maxionlabs.com/data/trucking-insurers/universal-casualty-risk-retention-group-inc.csv)
+- Canal Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/canal-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/canal-insurance-company.csv)
 - All insurers in one table (CSV): https://www.maxionlabs.com/data/trucking-insurers/insurers.csv
 
 ## Benefits carriers by plans insured
@@ -334,6 +335,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/trucking-insurers/northland-insurance-company.md
 - https://www.maxionlabs.com/data/trucking-insurers/artisan-truckers-casualty-company.md
 - https://www.maxionlabs.com/data/trucking-insurers/universal-casualty-risk-retention-group-inc.md
+- https://www.maxionlabs.com/data/trucking-insurers/canal-insurance-company.md
 - https://www.maxionlabs.com/data/benefits-carriers.md
 - https://www.maxionlabs.com/data/benefits-carriers/metlife.md
 - https://www.maxionlabs.com/data/benefits-carriers/vision-service-plan.md
