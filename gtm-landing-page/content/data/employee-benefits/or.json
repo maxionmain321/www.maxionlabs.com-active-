@@ -1,0 +1,315 @@
+{
+ "state": "OR",
+ "state_name": "Oregon",
+ "pulled_at": "2026-12-13T16:19:26Z",
+ "plan_year": 2024,
+ "prior_plan_year": 2023,
+ "data_through": "2026-11-24",
+ "rank_by_welfare_plans": 25,
+ "states_ranked": 51,
+ "metrics": {
+  "welfare_plans": {
+   "value": 1006,
+   "health_plans": 878,
+   "share_of_us_pct": 1.2,
+   "us_total": 81335,
+   "yoy": {
+    "current": 1006,
+    "prior": 1034,
+    "change": -28,
+    "change_pct": -2.7
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "F_5500_2024_Latest rows with TYPE_WELFARE_BNFT_CODE not empty, TYPE_PENSION_BNFT_CODE empty, FORM_PLAN_YEAR_BEGIN_DATE in 2024, sponsor state OR (mail address, else location)",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "size_bands": {
+   "total": 1006,
+   "bands": [
+    {
+     "band": "under 100",
+     "count": 38,
+     "pct": 3.8
+    },
+    {
+     "band": "100-199",
+     "count": 447,
+     "pct": 44.4
+    },
+    {
+     "band": "200-499",
+     "count": 292,
+     "pct": 29.0
+    },
+    {
+     "band": "500-999",
+     "count": 106,
+     "pct": 10.5
+    },
+    {
+     "band": "1,000-4,999",
+     "count": 101,
+     "pct": 10.0
+    },
+    {
+     "band": "5,000+",
+     "count": 22,
+     "pct": 2.2
+    },
+    {
+     "band": "not reported",
+     "count": 0,
+     "pct": 0.0
+    }
+   ],
+   "median_participants": 205,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "TOT_PARTCP_BOY_CNT bands over the OR welfare plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "renewal_months": {
+   "months": [
+    {
+     "month": 1,
+     "count": 665,
+     "pct": 66.1
+    },
+    {
+     "month": 2,
+     "count": 15,
+     "pct": 1.5
+    },
+    {
+     "month": 3,
+     "count": 17,
+     "pct": 1.7
+    },
+    {
+     "month": 4,
+     "count": 34,
+     "pct": 3.4
+    },
+    {
+     "month": 5,
+     "count": 35,
+     "pct": 3.5
+    },
+    {
+     "month": 6,
+     "count": 32,
+     "pct": 3.2
+    },
+    {
+     "month": 7,
+     "count": 82,
+     "pct": 8.2
+    },
+    {
+     "month": 8,
+     "count": 18,
+     "pct": 1.8
+    },
+    {
+     "month": 9,
+     "count": 29,
+     "pct": 2.9
+    },
+    {
+     "month": 10,
+     "count": 40,
+     "pct": 4.0
+    },
+    {
+     "month": 11,
+     "count": 21,
+     "pct": 2.1
+    },
+    {
+     "month": 12,
+     "count": 18,
+     "pct": 1.8
+    }
+   ],
+   "total": 1006,
+   "peak_month": 1,
+   "peak_pct": 66.1,
+   "peak_count": 665,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "month of FORM_PLAN_YEAR_BEGIN_DATE over the OR welfare plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "carriers": {
+   "plans_with_schedule_a": 946,
+   "distinct_carriers": 302,
+   "persons_rows_excluded": 4,
+   "by_plans": [
+    {
+     "carrier": "VISION SERVICE PLAN",
+     "plans": 182,
+     "persons": 122255
+    },
+    {
+     "carrier": "KAISER FOUNDATION HEALTH PLAN OF THE NORTHWEST",
+     "plans": 180,
+     "persons": 67848
+    },
+    {
+     "carrier": "WILLAMETTE DENTAL INSURANCE, INC.",
+     "plans": 174,
+     "persons": 33872
+    },
+    {
+     "carrier": "Unum (including First Unum)",
+     "plans": 123,
+     "persons": 92040
+    },
+    {
+     "carrier": "MetLife (including Metropolitan Life)",
+     "plans": 119,
+     "persons": 246743
+    },
+    {
+     "carrier": "OREGON DENTAL SERVICE DBA DELTA DENTAL PLAN OF OREGON",
+     "plans": 116,
+     "persons": 64532
+    },
+    {
+     "carrier": "STANDARD INSURANCE COMPANY",
+     "plans": 110,
+     "persons": 117097
+    },
+    {
+     "carrier": "PROVIDENCE HEALTH PLAN",
+     "plans": 106,
+     "persons": 52722
+    },
+    {
+     "carrier": "PRINCIPAL LIFE INSURANCE COMPANY",
+     "plans": 104,
+     "persons": 29641
+    },
+    {
+     "carrier": "REGENCE BLUECROSS BLUESHIELD OF OREGON",
+     "plans": 97,
+     "persons": 32218
+    }
+   ],
+   "by_persons": [
+    {
+     "carrier": "MetLife (including Metropolitan Life)",
+     "plans": 119,
+     "persons": 246743
+    },
+    {
+     "carrier": "VISION SERVICE PLAN",
+     "plans": 182,
+     "persons": 122255
+    },
+    {
+     "carrier": "STANDARD INSURANCE COMPANY",
+     "plans": 110,
+     "persons": 117097
+    },
+    {
+     "carrier": "LIFE INSURANCE COMPANY OF NORTH AMERICA",
+     "plans": 46,
+     "persons": 106230
+    },
+    {
+     "carrier": "RELIANCE STANDARD LIFE INSURANCE COMPANY",
+     "plans": 21,
+     "persons": 93022
+    },
+    {
+     "carrier": "Unum (including First Unum)",
+     "plans": 123,
+     "persons": 92040
+    },
+    {
+     "carrier": "KAISER FOUNDATION HEALTH PLAN OF THE NORTHWEST",
+     "plans": 180,
+     "persons": 67848
+    },
+    {
+     "carrier": "OREGON DENTAL SERVICE DBA DELTA DENTAL PLAN OF OREGON",
+     "plans": 116,
+     "persons": 64532
+    },
+    {
+     "carrier": "SECURIAN LIFE INSURANCE COMPANY",
+     "plans": 1,
+     "persons": 57627
+    },
+    {
+     "carrier": "LIFEMAP ASSURANCE COMPANY",
+     "plans": 11,
+     "persons": 55289
+    }
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "Schedule A rows joined on ACK_ID to the OR welfare plans, exact duplicates dropped; plans = distinct ACK_ID per carrier, persons = sum of INS_PRSN_COVERED_EOY_CNT",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "broker_compensation": {
+   "plans_with_schedule_a": 946,
+   "plans_reporting": 897,
+   "share_reporting_pct": 94.8,
+   "excluded_implausible_plans": 0,
+   "total_commissions": 55538194,
+   "total_fees": 10585885,
+   "total": 66124079,
+   "median_per_reporting_plan": 39386,
+   "denominator": "plans with a Schedule A",
+   "prior": {
+    "plans_with_schedule_a": 971,
+    "total": 60133074,
+    "share_reporting_pct": 93.3
+   },
+   "yoy_total": {
+    "current": 66124079,
+    "prior": 60133074,
+    "change": 5991005,
+    "change_pct": 10.0
+   },
+   "yoy_plans_with_schedule_a": {
+    "current": 946,
+    "prior": 971,
+    "change": -25,
+    "change_pct": -2.6
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "INS_BROKER_COMM_TOT_AMT + INS_BROKER_FEES_TOT_AMT summed per plan over its Schedule A rows; reporting = sum above zero; median over reporting plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  }
+ }
+}
