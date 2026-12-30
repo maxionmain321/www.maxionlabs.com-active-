@@ -31,6 +31,8 @@ export function markdownLinkHeaders() {
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Next 16.5 type-checks test files too and fails the build on them; a test typo must not stop a publish (MAX-1054).
+  typescript: { tsconfigPath: 'tsconfig.build.json' },
   // /roi serves the static meeting-economics calculator from public/roi.html.
   // Static file, no React, so it is deliberately outside the app router.
   async headers() {

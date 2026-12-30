@@ -8,7 +8,6 @@ Where to find things when you need to update copy, testimonials, or activate the
 |---|---|
 | Header + nav CTA | `components/sections/Header.tsx` |
 | Hero (eyebrow pill, H1, subhead, CTA, scarcity, VSL) | `components/sections/Hero.tsx` |
-| Live stats strip | `components/sections/LiveStatsStrip.tsx` + `app/api/live-stats/route.ts` |
 | Video testimonials | `components/sections/VideoTestimonials.tsx` |
 | Final CTA + Cal embed | `components/sections/FinalCTA.tsx` |
 | Footer | `components/sections/Footer.tsx` |

@@ -131,7 +131,7 @@ describe(STATS_PATH, () => {
   it('lists the five insurer fields per trucking insurer, each equal to the JSON and naming its population (fixtures)', () => {
     const dir = join(process.cwd(), 'test/fixtures/trucking-insurers')
     const docs = readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')) as TruckingInsurer)
-    const fam = dataFamily(INSURER_FAMILY, docs, [insurerHubPage(docs), ...docs.map(insurerPage)])!
+    const fam = dataFamily(INSURER_FAMILY, docs, [insurerHubPage(docs), ...docs.map((d) => insurerPage(d))])!
     const get = (d: unknown, path: string) => path.split('.').reduce<any>((o, k) => o?.[k], d)
     expect(Object.keys(INSURER_STAT_LABELS)).toHaveLength(5)
     for (const d of docs) {

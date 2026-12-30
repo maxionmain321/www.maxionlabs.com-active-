@@ -43,7 +43,7 @@ describe('/ops proxy', () => {
   })
   it('redirects to /ops/login with next when the session cookie is missing or bad, never calling upstream', async () => {
     const f = vi.fn(); vi.stubGlobal('fetch', f)
-    for (const headers of [{}, { cookie: 'ops_session=garbage' }]) {
+    for (const headers of [{}, { cookie: 'ops_session=garbage' }] as Record<string, string>[]) {
       const r = await proxyToConsole(new Request('https://www.maxionlabs.com/ops/seo?a=1', { headers }), 'https://up.test')
       expect(r.status).toBe(307)
       expect(r.headers.get('location')).toBe('https://www.maxionlabs.com/ops/login?next=%2Fops%2Fseo%3Fa%3D1')

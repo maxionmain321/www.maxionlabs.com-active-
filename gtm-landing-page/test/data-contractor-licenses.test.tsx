@@ -38,7 +38,7 @@ export function claimViolation(doc: unknown, c: Claim): string | null {
     return v === c.value && `${v.toFixed(1)}%` === c.text ? null : `${c.path}: share ${v} vs claim ${c.value} "${c.text}"`
   }
   const v = get(doc, c.path)
-  if (c.op === 'abs') return Math.abs(v) === c.value && `${Math.abs(v).toFixed(1)}%` === c.text ? null : `${c.path}: abs ${v} vs claim ${c.value} "${c.text}"`
+  if ((c.op as string) === 'abs') return Math.abs(v) === c.value && `${Math.abs(v).toFixed(1)}%` === c.text ? null : `${c.path}: abs ${v} vs claim ${c.value} "${c.text}"`
   if (c.op === 'usd') return v === c.value && `${fi(v)} dollars` === c.text ? null : `${c.path}: usd ${v} vs claim ${c.value} "${c.text}"`
   const text = c.text.endsWith('%') ? `${(v as number).toFixed(1)}%` : fi(v)
   return v === c.value && text === c.text ? null : `${c.path}: JSON ${v} vs claim ${c.value} "${c.text}"`
