@@ -1,0 +1,352 @@
+{
+ "state": "OR",
+ "state_name": "Oregon",
+ "pulled_at": "2026-12-14T00:19:35Z",
+ "as_of": "2026-12-14",
+ "last_full_month": "2026-11",
+ "board": {
+  "name": "Oregon Construction Contractors Board",
+  "url": "https://data.oregon.gov/d/g77e-6bhs",
+  "noun": "contractor licences",
+  "unit": "licences",
+  "sources": [
+   {
+    "label": "Oregon CCB Active Licenses, data.oregon.gov dataset g77e-6bhs",
+    "url": "https://data.oregon.gov/d/g77e-6bhs"
+   },
+   {
+    "label": "Oregon CCB open data instructional guide",
+    "url": "https://www.oregon.gov/ccb/Documents/Open%20Data%20Instructional%20Guide.pdf"
+   },
+   {
+    "label": "Oregon open data portal",
+    "url": "https://data.oregon.gov/"
+   }
+  ]
+ },
+ "metrics": {
+  "active": {
+   "value": 56754,
+   "unit": "licences",
+   "classes": [
+    {
+     "label": "Residential General Contractor",
+     "count": 30706,
+     "pct": 54.1
+    },
+    {
+     "label": "Residential Specialty Contractor",
+     "count": 7579,
+     "pct": 13.4
+    },
+    {
+     "label": "Commercial General Contractor Level 2",
+     "count": 5521,
+     "pct": 9.7
+    },
+    {
+     "label": "Lead Based Paint Renovation Contractor",
+     "count": 4504,
+     "pct": 7.9
+    },
+    {
+     "label": "Commercial Specialty Contractor Level 2",
+     "count": 2498,
+     "pct": 4.4
+    },
+    {
+     "label": "Commercial General Contractor Level 1",
+     "count": 2297,
+     "pct": 4.0
+    },
+    {
+     "label": "Commercial Specialty Contractor Level 1",
+     "count": 989,
+     "pct": 1.7
+    },
+    {
+     "label": "Residential Limited Contractor",
+     "count": 907,
+     "pct": 1.6
+    }
+   ],
+   "class_count": 18,
+   "datasets": [
+    "data.oregon.gov g77e-6bhs"
+   ],
+   "query": "all rows of the CCB Active Licenses file (every row is an active licence); issue = orig_regis_date; class = endorsement_text; bond_amount, ins_amount, ins_company, ins_exp_date as published",
+   "pulled_at": "2026-12-14T00:19:35Z"
+  },
+  "new": {
+   "months": [
+    {
+     "month": "2025-12",
+     "count": 324
+    },
+    {
+     "month": "2026-01",
+     "count": 357
+    },
+    {
+     "month": "2026-02",
+     "count": 429
+    },
+    {
+     "month": "2026-03",
+     "count": 613
+    },
+    {
+     "month": "2026-04",
+     "count": 516
+    },
+    {
+     "month": "2026-05",
+     "count": 539
+    },
+    {
+     "month": "2026-06",
+     "count": 519
+    },
+    {
+     "month": "2026-07",
+     "count": 416
+    },
+    {
+     "month": "2026-08",
+     "count": 474
+    },
+    {
+     "month": "2026-09",
+     "count": 519
+    },
+    {
+     "month": "2026-10",
+     "count": 526
+    },
+    {
+     "month": "2026-11",
+     "count": 405
+    }
+   ],
+   "last_full_month": {
+    "month": "2026-11",
+    "count": 405
+   },
+   "total": 5637,
+   "prior_total": 4415,
+   "top_classes": [
+    {
+     "label": "Residential General Contractor",
+     "count": 3393
+    },
+    {
+     "label": "Residential Specialty Contractor",
+     "count": 616
+    },
+    {
+     "label": "Lead Based Paint Renovation Contractor",
+     "count": 615
+    },
+    {
+     "label": "Commercial General Contractor Level 2",
+     "count": 287
+    },
+    {
+     "label": "Commercial General Contractor Level 1",
+     "count": 193
+    }
+   ],
+   "datasets": [
+    "data.oregon.gov g77e-6bhs"
+   ],
+   "query": "records grouped by issue date month (last 12 full months and the 12 before); survivors only: all rows of the CCB Active Licenses file (every row is an active licence); issue = orig_regis_date; class = endorsement_text; bond_amount, ins_amount, ins_company, ins_exp_date as published",
+   "pulled_at": "2026-12-14T00:19:35Z"
+  },
+  "expiring": {
+   "window_days": 90,
+   "total": 6303,
+   "pct_of_active": 11.1,
+   "buckets": [
+    {
+     "label": "0 to 30 days",
+     "count": 1301
+    },
+    {
+     "label": "31 to 60 days",
+     "count": 2286
+    },
+    {
+     "label": "61 to 90 days",
+     "count": 2716
+    }
+   ],
+   "top_classes": [
+    {
+     "label": "Residential General Contractor",
+     "count": 3134
+    },
+    {
+     "label": "Lead Based Paint Renovation Contractor",
+     "count": 876
+    },
+    {
+     "label": "Residential Specialty Contractor",
+     "count": 790
+    },
+    {
+     "label": "Commercial General Contractor Level 2",
+     "count": 618
+    },
+    {
+     "label": "Commercial General Contractor Level 1",
+     "count": 267
+    }
+   ],
+   "datasets": [
+    "data.oregon.gov g77e-6bhs"
+   ],
+   "query": "active records with an expiration date 0 to 90 days after the pull date",
+   "pulled_at": "2026-12-14T00:19:35Z"
+  },
+  "places": {
+   "kind": "county",
+   "distinct": 38,
+   "reporting": 56268,
+   "top": [
+    {
+     "place": "Out of State",
+     "count": 8115,
+     "pct": 14.4
+    },
+    {
+     "place": "Multnomah",
+     "count": 6606,
+     "pct": 11.7
+    },
+    {
+     "place": "Clackamas",
+     "count": 5985,
+     "pct": 10.6
+    },
+    {
+     "place": "Washington",
+     "count": 5483,
+     "pct": 9.7
+    },
+    {
+     "place": "Marion",
+     "count": 4708,
+     "pct": 8.4
+    }
+   ],
+   "datasets": [
+    "data.oregon.gov g77e-6bhs"
+   ],
+   "query": "county on the record",
+   "pulled_at": "2026-12-14T00:19:35Z"
+  },
+  "bond": {
+   "reporting": 51056,
+   "median": 25000,
+   "top": [
+    {
+     "amount": 25000,
+     "count": 39452,
+     "pct": 77.3
+    },
+    {
+     "amount": 20000,
+     "count": 6920,
+     "pct": 13.6
+    },
+    {
+     "amount": 80000,
+     "count": 2367,
+     "pct": 4.6
+    },
+    {
+     "amount": 15000,
+     "count": 1142,
+     "pct": 2.2
+    },
+    {
+     "amount": 55000,
+     "count": 982,
+     "pct": 1.9
+    }
+   ],
+   "datasets": [
+    "data.oregon.gov g77e-6bhs"
+   ],
+   "query": "bond amount published on the licence, exact amounts",
+   "pulled_at": "2026-12-14T00:19:35Z"
+  },
+  "insurance": {
+   "reporting": 50504,
+   "median": 1000000,
+   "top": [
+    {
+     "amount": 1000000,
+     "count": 46131,
+     "pct": 91.3
+    },
+    {
+     "amount": 2000000,
+     "count": 1965,
+     "pct": 3.9
+    },
+    {
+     "amount": 500000,
+     "count": 1457,
+     "pct": 2.9
+    },
+    {
+     "amount": 5000000,
+     "count": 367,
+     "pct": 0.7
+    },
+    {
+     "amount": 300000,
+     "count": 350,
+     "pct": 0.7
+    }
+   ],
+   "distinct_insurers": 464,
+   "expiring_90d": 11503,
+   "insurers": [
+    {
+     "name": "CBIC",
+     "count": 4666,
+     "pct": 9.2
+    },
+    {
+     "name": "NEXT INSURANCE US COMPANY",
+     "count": 3144,
+     "pct": 6.2
+    },
+    {
+     "name": "OHIO SECURITY INSURANCE COMPANY",
+     "count": 2653,
+     "pct": 5.3
+    },
+    {
+     "name": "CONTINENTAL CASUALTY COMPANY",
+     "count": 1866,
+     "pct": 3.7
+    },
+    {
+     "name": "SCOTTSDALE INSURANCE CO",
+     "count": 1609,
+     "pct": 3.2
+    }
+   ],
+   "datasets": [
+    "data.oregon.gov g77e-6bhs"
+   ],
+   "query": "liability insurance limit, insurer and policy expiration published on the licence (policy expiring within 90 days)",
+   "pulled_at": "2026-12-14T00:19:35Z"
+  }
+ },
+ "rank_by_active": 2,
+ "states_ranked": 6
+}
