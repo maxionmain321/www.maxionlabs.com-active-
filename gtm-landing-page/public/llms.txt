@@ -168,6 +168,7 @@ Each page carries numbers built from FMCSA open data for one liability insurer (
 - Canal Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/canal-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/canal-insurance-company.csv)
 - Progressive County Mutual trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/progressive-county-mutual (CSV: https://www.maxionlabs.com/data/trucking-insurers/progressive-county-mutual.csv)
 - Progressive Southeastern Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/progressive-southeastern-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/progressive-southeastern-insurance-company.csv)
+- GEICO County Mutual Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/geico-county-mutual-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/geico-county-mutual-insurance-company.csv)
 - All insurers in one table (CSV): https://www.maxionlabs.com/data/trucking-insurers/insurers.csv
 
 ## Benefits carriers by plans insured
@@ -349,6 +350,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/trucking-insurers/canal-insurance-company.md
 - https://www.maxionlabs.com/data/trucking-insurers/progressive-county-mutual.md
 - https://www.maxionlabs.com/data/trucking-insurers/progressive-southeastern-insurance-company.md
+- https://www.maxionlabs.com/data/trucking-insurers/geico-county-mutual-insurance-company.md
 - https://www.maxionlabs.com/data/benefits-carriers.md
 - https://www.maxionlabs.com/data/benefits-carriers/metlife.md
 - https://www.maxionlabs.com/data/benefits-carriers/vision-service-plan.md
