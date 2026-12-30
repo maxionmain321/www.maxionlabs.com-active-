@@ -176,7 +176,7 @@ describe('redirects (MAX-919, MAX-927)', () => {
     expect(rules.length).toBeGreaterThan(1)
     for (const r of rules) {
       for (const p of ['/hvac', '/v1', '/v2', '/v3']) expect(r.disallow, `${r.userAgent} ${p}`).not.toContain(p)
-      expect(r.disallow).toEqual(['/api/', '/built/', '/local-leads', '/_archive-results', '/ops'])
+      expect(r.disallow).toEqual(['/api/', '/local-leads', '/_archive-results', '/ops'])
     }
   })
   it('has no app routes left for the four old pages', async () => {
