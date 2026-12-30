@@ -46,7 +46,8 @@ describe.each([
     const { container } = render(<AnswerPage {...content} />)
     const text = container.querySelector('article')!.textContent ?? ''
     expect(text).toContain(`Updated ${content.updated}`)
-    const reviewed = path === '/best/telemarketing-companies-for-insurance-agencies' ? '2026-12-30' : read
+    // A page whose rivals were all re-read later carries its own date.
+    const reviewed = ['/best/telemarketing-companies-for-insurance-agencies', '/abstrakt-alternative'].includes(path) ? '2026-12-30' : read
     expect(text).toContain(`Sources reviewed ${reviewed}`)
     expect(content.sourcesReviewed).toBe(reviewed)
     const ld = JSON.parse(container.querySelector('script[type="application/ld+json"]')!.textContent ?? '{}')

@@ -58,6 +58,8 @@ describe('/abstrakt-alternative (plain-book format, v2)', () => {
     expect(first200).toContain('$5,000')
     expect(first200).not.toContain('$4,725')
     expect(first200).toContain('plans sized to your agency')
+    for (const w of ['4.6', '3.3', 'SalesRoads', 'Lead Orchard', 'CFE Marketing']) expect(first200).toContain(w)
+    expect(words(CONTENT.lede as string).length).toBeLessThanOrEqual(70)
     expect(first200.toLowerCase()).toContain('commercial p&c')
     expect(first200.toLowerCase()).toContain('solo')
     expect(first200).toMatch(/vendor test/i)
@@ -86,7 +88,7 @@ describe('/abstrakt-alternative (plain-book format, v2)', () => {
     expect(() => assertCleanCopy(container.textContent ?? '', container.innerHTML)).not.toThrow()
   })
 
-  it('every link to abstraktmg.com is nofollow noopener, every Abstrakt claim is dated 2026-12-13, and nothing is ranked', () => {
+  it('every link to abstraktmg.com is nofollow noopener, every Abstrakt claim is dated 2026-12-30, and nothing is ranked', () => {
     const { container } = render(<Page />)
     // Links TO Abstrakt (host abstraktmg.com). The Trustpilot review URL carries the domain in its path and is not one.
     const abstraktLinks = Array.from(container.querySelectorAll('a')).filter((a) => {
@@ -99,7 +101,11 @@ describe('/abstrakt-alternative (plain-book format, v2)', () => {
       expect(a.getAttribute('rel') ?? '').toContain('noopener')
     }
     const text = container.textContent ?? ''
-    expect(text).toContain('2026-12-13')
+    expect(text).toContain('2026-12-30')
+    expect(text).not.toContain('2026-12-13')
+    for (const a of container.querySelectorAll('a[href*="salesroads.com"], a[href*="leadorchard.com"], a[href*="cfemarketingservices.com"]')) {
+      expect(a.getAttribute('rel') ?? '').toContain('nofollow')
+    }
     expect(text).toContain('maksym@maxionlabs.com')
     expect(text).not.toMatch(/#1\b/)
     expect(text.toLowerCase()).not.toMatch(/\btop \d+\b/)
@@ -150,7 +156,9 @@ describe('/abstrakt-alternative (plain-book format, v2)', () => {
     const text = readerCopy(container)
     expect(text).not.toMatch(/game plan alignment guarantee|7-day/)
     expect(text).toMatch(/credit guarantee/)
-    expect(text).toMatch(/cash when you cancel/)
+    expect(text).toMatch(/cash back at month end/)
+    expect(text).not.toMatch(/cash when you cancel/)
+    expect(text).not.toContain('$3,200')
     expect(text).toMatch(/month one and month two/i)
     expect(text).toMatch(/What counts as qualified/)
     expect(text).toMatch(/the owner or a gatekeeper/)
@@ -219,17 +227,35 @@ describe('/abstrakt-alternative (plain-book format, v2)', () => {
     const sec = container.querySelector('section#price')!
     expect(sec.querySelector('h2')!.textContent).toMatch(/how much does abstrakt marketing group cost/i)
     const t = sec.textContent ?? ''
-    for (const n of ['$5,000', '$8,500', '$6,500']) expect(t).toContain(n)
-    for (const n of ['$7,500', '$9,500', '$11,500', '$13,500']) expect(t).not.toContain(n)
+    // The five tiers as the cost post printed them on 2026-12-30. $8,500 is gone from their pages.
+    for (const n of ['$5,000', '$7,500', '$9,500', '$11,500', '$13,500', '$6,500', '$65,000']) expect(t).toContain(n)
+    expect(t).not.toContain('$8,500')
     expect(t).toMatch(/13-month/)
     expect(t).toMatch(/7-month/)
     expect(t).toMatch(/45-day/)
-    expect(t).toContain('2026-12-13')
+    expect(t).toContain('2026-12-30')
     expect(t).toMatch(/not published/i)
     expect(t).not.toContain('$4,725')
     expect(sec.querySelector('a[href="/pricing"]')).not.toBeNull()
     const blog = sec.querySelector('a[href="https://www.abstraktmg.com/b2b-appointment-setting-costs/"]')
     expect(blog).not.toBeNull()
     expect(blog!.getAttribute('rel')).toContain('nofollow')
+  })
+
+  it('answers reviews, alternatives and fit: scores read today, three named alternatives, SalesRoads price, and when Abstrakt is the better pick', () => {
+    const { container } = render(<Page />)
+    const reviews = container.querySelector('section#public-reviews')!.textContent ?? ''
+    for (const w of ['4.6', '45 reviews', '3.3', '58 reviews', 'A+', '12 complaints']) expect(reviews).toContain(w)
+    const alt = container.querySelector('section#alternatives')!
+    expect(alt.querySelector('h2')!.textContent).toMatch(/alternatives and competitors/i)
+    for (const w of ['SalesRoads', 'Lead Orchard', 'CFE Marketing', '$11,950', 'not published']) expect(alt.textContent).toContain(w)
+    expect(container.querySelector('section#choose')!.textContent).toMatch(/Abstrakt is the better pick/)
+  })
+
+  it('ties the vendor question to the 25-call study', () => {
+    const { container } = render(<Page />)
+    const p = container.querySelector('[data-owner-calls]')!
+    expect((p.textContent ?? '').replace(/\s+/g, ' ')).toContain('14 of 25 recorded sales calls')
+    expect(p.querySelector('a[href="/research/what-agency-owners-tried-before"]')).not.toBeNull()
   })
 })

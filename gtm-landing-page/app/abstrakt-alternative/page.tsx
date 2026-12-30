@@ -3,21 +3,23 @@ import { mdAlternate } from '@/lib/markdown/paths'
 import { AnswerPage } from '@/components/answer/AnswerPage'
 import { CONTENT, PAGE } from '@/content/answers/abstrakt-alternative'
 
-const TITLE = 'Abstrakt Marketing Group Pricing, Reviews, Alternatives'
+const TITLE = 'Abstrakt Marketing Group Alternatives, Pricing, Reviews'
 const DESCRIPTION =
-  'What Abstrakt costs for a commercial insurance agency, what the public reviews say, and an insurance-only alternative. Read live 2026-12-13.'
+  'Abstrakt starts at $5,000 a month. Reviews, alternatives and which fits a commercial P&C or benefits agency with 2+ producers. Read 2026-12-30.'
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: `https://www.maxionlabs.com${PAGE.path}`, ...mdAlternate(PAGE.path) },
   keywords: [
+    'abstrakt marketing group competitors',
+    'abstrakt lead generation',
+    'salesroads vs abstrakt marketing group',
     'abstrakt marketing group reviews',
     'abstrakt marketing group cost',
     'abstrakt marketing group pricing',
     'abstrakt alternative',
     'abstrakt alternatives',
-    'abstrakt marketing reviews reddit',
     'abstrakt insurance appointment setting',
   ],
   openGraph: { images: ['/opengraph-image'], title: TITLE, description: DESCRIPTION, type: 'article', siteName: 'Maxionlabs' },
