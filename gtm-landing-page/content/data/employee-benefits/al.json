@@ -1,0 +1,315 @@
+{
+ "state": "AL",
+ "state_name": "Alabama",
+ "pulled_at": "2026-12-13T16:19:26Z",
+ "plan_year": 2024,
+ "prior_plan_year": 2023,
+ "data_through": "2026-11-24",
+ "rank_by_welfare_plans": 27,
+ "states_ranked": 51,
+ "metrics": {
+  "welfare_plans": {
+   "value": 941,
+   "health_plans": 711,
+   "share_of_us_pct": 1.2,
+   "us_total": 81335,
+   "yoy": {
+    "current": 941,
+    "prior": 986,
+    "change": -45,
+    "change_pct": -4.6
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "F_5500_2024_Latest rows with TYPE_WELFARE_BNFT_CODE not empty, TYPE_PENSION_BNFT_CODE empty, FORM_PLAN_YEAR_BEGIN_DATE in 2024, sponsor state AL (mail address, else location)",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "size_bands": {
+   "total": 941,
+   "bands": [
+    {
+     "band": "under 100",
+     "count": 38,
+     "pct": 4.0
+    },
+    {
+     "band": "100-199",
+     "count": 322,
+     "pct": 34.2
+    },
+    {
+     "band": "200-499",
+     "count": 333,
+     "pct": 35.4
+    },
+    {
+     "band": "500-999",
+     "count": 117,
+     "pct": 12.4
+    },
+    {
+     "band": "1,000-4,999",
+     "count": 112,
+     "pct": 11.9
+    },
+    {
+     "band": "5,000+",
+     "count": 19,
+     "pct": 2.0
+    },
+    {
+     "band": "not reported",
+     "count": 0,
+     "pct": 0.0
+    }
+   ],
+   "median_participants": 250,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "TOT_PARTCP_BOY_CNT bands over the AL welfare plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "renewal_months": {
+   "months": [
+    {
+     "month": 1,
+     "count": 600,
+     "pct": 63.8
+    },
+    {
+     "month": 2,
+     "count": 21,
+     "pct": 2.2
+    },
+    {
+     "month": 3,
+     "count": 28,
+     "pct": 3.0
+    },
+    {
+     "month": 4,
+     "count": 24,
+     "pct": 2.6
+    },
+    {
+     "month": 5,
+     "count": 45,
+     "pct": 4.8
+    },
+    {
+     "month": 6,
+     "count": 29,
+     "pct": 3.1
+    },
+    {
+     "month": 7,
+     "count": 62,
+     "pct": 6.6
+    },
+    {
+     "month": 8,
+     "count": 24,
+     "pct": 2.6
+    },
+    {
+     "month": 9,
+     "count": 25,
+     "pct": 2.7
+    },
+    {
+     "month": 10,
+     "count": 55,
+     "pct": 5.8
+    },
+    {
+     "month": 11,
+     "count": 17,
+     "pct": 1.8
+    },
+    {
+     "month": 12,
+     "count": 11,
+     "pct": 1.2
+    }
+   ],
+   "total": 941,
+   "peak_month": 1,
+   "peak_pct": 63.8,
+   "peak_count": 600,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "month of FORM_PLAN_YEAR_BEGIN_DATE over the AL welfare plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "carriers": {
+   "plans_with_schedule_a": 854,
+   "distinct_carriers": 352,
+   "persons_rows_excluded": 11,
+   "by_plans": [
+    {
+     "carrier": "BLUE CROSS AND BLUE SHIELD OF ALABAMA",
+     "plans": 262,
+     "persons": 128341
+    },
+    {
+     "carrier": "VISION SERVICE PLAN",
+     "plans": 154,
+     "persons": 124311
+    },
+    {
+     "carrier": "UNITED OF OMAHA LIFE INSURANCE COMPANY",
+     "plans": 113,
+     "persons": 93175
+    },
+    {
+     "carrier": "MetLife (including Metropolitan Life)",
+     "plans": 105,
+     "persons": 173414
+    },
+    {
+     "carrier": "BLUE CROSS BLUE SHIELD OF ALABAMA",
+     "plans": 90,
+     "persons": 40567
+    },
+    {
+     "carrier": "THE GUARDIAN LIFE INSURANCE COMPANY OF AMERICA",
+     "plans": 86,
+     "persons": 48158
+    },
+    {
+     "carrier": "Unum (including First Unum)",
+     "plans": 72,
+     "persons": 70328
+    },
+    {
+     "carrier": "Prudential (all Prudential-named entities)",
+     "plans": 57,
+     "persons": 55581
+    },
+    {
+     "carrier": "THE LINCOLN NATIONAL LIFE INSURANCE COMPANY",
+     "plans": 47,
+     "persons": 60385
+    },
+    {
+     "carrier": "PRINCIPAL LIFE INSURANCE COMPANY",
+     "plans": 45,
+     "persons": 18495
+    }
+   ],
+   "by_persons": [
+    {
+     "carrier": "MetLife (including Metropolitan Life)",
+     "plans": 105,
+     "persons": 173414
+    },
+    {
+     "carrier": "BLUE CROSS AND BLUE SHIELD OF ALABAMA",
+     "plans": 262,
+     "persons": 128341
+    },
+    {
+     "carrier": "VISION SERVICE PLAN",
+     "plans": 154,
+     "persons": 124311
+    },
+    {
+     "carrier": "LIFE INSURANCE COMPANY OF NORTH AMERICA",
+     "plans": 32,
+     "persons": 106719
+    },
+    {
+     "carrier": "HARTFORD LIFE AND ACCIDENT",
+     "plans": 35,
+     "persons": 99233
+    },
+    {
+     "carrier": "UNITED OF OMAHA LIFE INSURANCE COMPANY",
+     "plans": 113,
+     "persons": 93175
+    },
+    {
+     "carrier": "Unum (including First Unum)",
+     "plans": 72,
+     "persons": 70328
+    },
+    {
+     "carrier": "DELTA DENTAL INSURANCE COMPANY",
+     "plans": 36,
+     "persons": 60687
+    },
+    {
+     "carrier": "THE LINCOLN NATIONAL LIFE INSURANCE COMPANY",
+     "plans": 47,
+     "persons": 60385
+    },
+    {
+     "carrier": "Prudential (all Prudential-named entities)",
+     "plans": 57,
+     "persons": 55581
+    }
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "Schedule A rows joined on ACK_ID to the AL welfare plans, exact duplicates dropped; plans = distinct ACK_ID per carrier, persons = sum of INS_PRSN_COVERED_EOY_CNT",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "broker_compensation": {
+   "plans_with_schedule_a": 854,
+   "plans_reporting": 746,
+   "share_reporting_pct": 87.4,
+   "excluded_implausible_plans": 2,
+   "total_commissions": 74978899,
+   "total_fees": 14716462,
+   "total": 89695361,
+   "median_per_reporting_plan": 47305,
+   "denominator": "plans with a Schedule A",
+   "prior": {
+    "plans_with_schedule_a": 894,
+    "total": 78257328,
+    "share_reporting_pct": 86.7
+   },
+   "yoy_total": {
+    "current": 89695361,
+    "prior": 78257328,
+    "change": 11438033,
+    "change_pct": 14.6
+   },
+   "yoy_plans_with_schedule_a": {
+    "current": 854,
+    "prior": 894,
+    "change": -40,
+    "change_pct": -4.5
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "INS_BROKER_COMM_TOT_AMT + INS_BROKER_FEES_TOT_AMT summed per plan over its Schedule A rows; reporting = sum above zero; median over reporting plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  }
+ }
+}
