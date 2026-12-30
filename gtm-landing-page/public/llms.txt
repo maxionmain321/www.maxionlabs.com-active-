@@ -171,6 +171,7 @@ Each page carries numbers built from the Department of Labor Form 5500 and Sched
 - MetLife employee benefits plans, states, renewal months and broker pay: https://www.maxionlabs.com/data/benefits-carriers/metlife (CSV: https://www.maxionlabs.com/data/benefits-carriers/metlife.csv)
 - Vision Service Plan employee benefits plans, states, renewal months and broker pay: https://www.maxionlabs.com/data/benefits-carriers/vision-service-plan (CSV: https://www.maxionlabs.com/data/benefits-carriers/vision-service-plan.csv)
 - Guardian employee benefits plans, states, renewal months and broker pay: https://www.maxionlabs.com/data/benefits-carriers/guardian (CSV: https://www.maxionlabs.com/data/benefits-carriers/guardian.csv)
+- Cigna employee benefits plans, states, renewal months and broker pay: https://www.maxionlabs.com/data/benefits-carriers/cigna (CSV: https://www.maxionlabs.com/data/benefits-carriers/cigna.csv)
 - All carriers in one table (CSV): https://www.maxionlabs.com/data/benefits-carriers/carriers.csv
 
 ## Employee benefits data by industry
@@ -340,6 +341,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/benefits-carriers/metlife.md
 - https://www.maxionlabs.com/data/benefits-carriers/vision-service-plan.md
 - https://www.maxionlabs.com/data/benefits-carriers/guardian.md
+- https://www.maxionlabs.com/data/benefits-carriers/cigna.md
 - https://www.maxionlabs.com/data/employee-benefits/industry.md
 - https://www.maxionlabs.com/data/employee-benefits/industry/manufacturing.md
 - https://www.maxionlabs.com/data/employee-benefits/industry/health-care-social-assistance.md
