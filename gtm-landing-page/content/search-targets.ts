@@ -917,21 +917,21 @@ export const SEARCH_TARGETS: SearchTarget[] = [
     page: '/best/cold-calling-companies-for-insurance-agencies',
   },
   {
-    query: 'best telemarketing companies for insurance agencies',
+    query: 'insurance telemarketing services',
     side: 'owner',
     evidence: {
-      autocomplete: [],
+      autocomplete: ['insurance telemarketing services', 'insurance telemarketing companies'],
       other:
-        'AI-answer and comparison-list target, not measured Google demand (Max approved 2026-12-13, MAX-738, SEO Desk brief C7). Search intent was read from the SERP on 2026-12-13 as recorded in the brief. Google autocomplete and Serpstat volume not measured.',
+        'Search Console 2026-12-02 to 12-29: "insurance telemarketing services" 31 impressions at position 14.5, "telemarketers to set my insurance appointments" 25 at 7.7, "insurance telemarketing companies" 17 at 12.1, 0 clicks. Serpstat volume not measured.',
     },
-    checked: '2026-12-13',
+    checked: '2026-12-30',
     volumeUS: null,
     volumeSource: VOL,
     icp: {
       audience: 'mixed',
       basis:
-        'Brief C7 row 13 (2026-12-13) records callsavvys "9 Best Insurance Telemarketing Companies" and a cfemarketingservices.com /best/ page. Vendor-written lists.',
-      checked: '2026-12-13',
+        'Web search on 2026-12-30: vendor pages for insurance appointment setting and an Insurance Journal forum thread where agency owners discuss hiring telemarketers, beside telemarketing pages not specific to commercial lines.',
+      checked: '2026-12-30',
     },
     page: '/best/telemarketing-companies-for-insurance-agencies',
   },

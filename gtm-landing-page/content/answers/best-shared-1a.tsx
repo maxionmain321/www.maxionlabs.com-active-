@@ -194,7 +194,15 @@ export const RIVALS: Record<string, Rival> = {
 }
 
 /** `note` is the numbered-list sentence: opens with "<Rival> describes", 25 to 40 words, from facts read on READ. */
-export type PickedRival = { key: keyof typeof RIVALS; focus?: string; what?: string; note: string; source?: string }
+/** `cells` replaces table cells for one page, when that page re-read the rival later than READ. */
+export type PickedRival = {
+  key: keyof typeof RIVALS
+  focus?: string
+  what?: string
+  note: string
+  source?: string
+  cells?: Partial<Pick<Provider, 'price' | 'noShow' | 'guarantee' | 'contract' | 'checks'>>
+}
 
 export type BestSpec = {
   /** Slug under /best/. */
@@ -219,6 +227,13 @@ export type BestSpec = {
   faq: { q: string; a: string }[]
   /** Existing guide this list links to. */
   guide: { path: string; label: string }
+  /** For a page rewritten after batch 1a: its own first paragraph, pick reason and dates. */
+  lede?: string
+  pickReason?: string
+  /** Own heading for the first section; `fit` then renders as blocks instead of one paragraph. */
+  fitHeading?: string
+  read?: string
+  updated?: string
 }
 
 /** Page-specific rival pages: listed as a source only on the page whose note cites them. */
@@ -238,8 +253,11 @@ export function pathFor(slug: string) {
 
 export function buildBest(spec: BestSpec) {
   const path = pathFor(spec.slug)
+  const read = spec.read ?? READ
+  const updated = spec.updated ?? UPDATED
   const rivals = spec.rivals.map((r) => ({
     ...RIVALS[r.key],
+    ...r.cells,
     focus: r.focus ?? RIVALS[r.key].focus,
     what: r.what ?? RIVALS[r.key].what,
     note: r.note,
@@ -253,7 +271,7 @@ export function buildBest(spec: BestSpec) {
     description: spec.description,
     kind: 'answer',
     changeFrequency: 'monthly',
-    updated: UPDATED,
+    updated,
     targetQuery: spec.targetQuery,
   }
 
@@ -274,23 +292,23 @@ export function buildBest(spec: BestSpec) {
 
   const sourceMap = new Map<string, { label: string; url: string; nofollow?: boolean }>()
   sourceMap.set('https://www.maxionlabs.com/pricing', {
-    label: `Maxionlabs pricing: price, the four checks, no-show and credit terms (read ${READ})`,
+    label: `Maxionlabs pricing: price, the four checks, no-show and credit terms (read ${read})`,
     url: 'https://www.maxionlabs.com/pricing',
   })
   for (const r of spec.rivals) {
     for (const s of RIVALS[r.key].sources) {
       if (EXTRA_SOURCES.has(s.url) && s.url !== r.source) continue
-      if (!sourceMap.has(s.url)) sourceMap.set(s.url, { label: `${s.label} (read ${READ})`, url: s.url, nofollow: true })
+      if (!sourceMap.has(s.url)) sourceMap.set(s.url, { label: `${s.label} (read ${read})`, url: s.url, nofollow: true })
     }
   }
 
   const CONTENT: AnswerPageProps = {
     eyebrow: spec.eyebrow,
     h1: spec.h1,
-    lede: `${ANSWER_LINE} ${PRICE_FLEX_LINE}`,
+    lede: spec.lede ?? `${ANSWER_LINE} ${PRICE_FLEX_LINE}`,
     published: PUBLISHED,
-    updated: UPDATED,
-    sourcesReviewed: READ,
+    updated,
+    sourcesReviewed: read,
     keepReading: [{ path: spec.guide.path, label: spec.guide.label[0].toUpperCase() + spec.guide.label.slice(1) }],
     path,
     toc: false,
@@ -306,12 +324,12 @@ export function buildBest(spec: BestSpec) {
     sections: [
       {
         id: 'fit',
-        heading: 'Who #1 fits',
-        body: <p>{spec.fit}</p>,
+        heading: spec.fitHeading ?? 'Who #1 fits',
+        body: spec.fitHeading ? <>{spec.fit}</> : <p>{spec.fit}</p>,
       },
       providerListSection(
         rivals.map((r) => ({ name: r.name, text: r.note, source: r.source })),
-        READ,
+        read,
       ),
       {
         id: 'compare',
@@ -319,7 +337,7 @@ export function buildBest(spec: BestSpec) {
         body: (
           <ComparisonTable
             wide
-            caption={`Each rival cell from that rival's own website, read ${READ}. "Not published" means we could not find it on their public pages, so ask them.`}
+            caption={`Each rival cell from that rival's own website, read ${read}. "Not published" means we could not find it on their public pages, so ask them.`}
             columns={COLUMNS}
             rows={rows}
           />
@@ -334,11 +352,11 @@ export function buildBest(spec: BestSpec) {
           <>
             <p data-testid="disclosure">
               Maxionlabs wrote this page and is one of the providers on it. {spec.scope} Every rival cell comes from that rival&apos;s own
-              site, read {READ}, and is linked in the sources. Ours comes from{' '}
+              site, read {read}, and is linked in the sources. Ours comes from{' '}
               <a href="/pricing" className={LINK}>
                 the Maxionlabs pricing page
               </a>
-              . There are no scores. We put ourselves first as our pick, for the reason at the top, and make no ranking claim about the rest.
+              . There are no scores. {spec.pickReason ?? 'We put ourselves first as our pick, for the reason at the top,'} and make no ranking claim about the rest.
               The wider list for commercial insurance agencies is{' '}
               <a href="/best-appointment-setting-companies-commercial-insurance" className={LINK}>
                 the appointment setting comparison

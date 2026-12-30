@@ -25,6 +25,8 @@ vi.mock('@calcom/embed-react', () => ({
  * /best/ page shares, no client result figure, and an in-body link from an existing page.
  */
 
+const REWRITTEN: Record<string, string> = { '/best/telemarketing-companies-for-insurance-agencies': '2026-12-30' }
+
 const routes = import.meta.glob('../app/best/*/page.tsx') as Record<string, () => Promise<any>>
 const SITE = 'https://www.maxionlabs.com'
 const llms = readFileSync(join(process.cwd(), 'public/llms.txt'), 'utf8')
@@ -74,7 +76,8 @@ describe('/best/ batch 1a', () => {
       it('is registered: sitemap, llms.txt, .md copy, self canonical, dated today', async () => {
         expect(ANSWER_PAGES.map((p) => p.path)).toContain(b.path)
         expect(sitemap().map((s) => s.url)).toContain(`${SITE}${b.path}`)
-        expect(sitemap().find((s) => s.url === `${SITE}${b.path}`)!.lastModified).toBe(UPDATED)
+        // A page rewritten after batch 1a carries its own dates.
+        expect(sitemap().find((s) => s.url === `${SITE}${b.path}`)!.lastModified).toBe(REWRITTEN[b.path] ?? UPDATED)
         expect(llms).toContain(`${SITE}${mdUrlPath(b.path)}`)
         const md = markdownFor(b.path)!
         expect(md.startsWith('# ')).toBe(true)
@@ -84,7 +87,7 @@ describe('/best/ batch 1a', () => {
         expect(String(mod.metadata.title).length).toBeLessThanOrEqual(65)
         expect(String(mod.metadata.description).length).toBeLessThan(160)
         expect(b.CONTENT.published).toBe(PUBLISHED)
-        expect(b.CONTENT.updated).toBe(UPDATED)
+        expect(b.CONTENT.updated).toBe(REWRITTEN[b.path] ?? UPDATED)
         const target = SEARCH_TARGETS.find((t) => t.query === b.PAGE.targetQuery)
         expect(target?.page).toBe(b.path)
       })
@@ -92,7 +95,7 @@ describe('/best/ batch 1a', () => {
       it('opens with the disclosure and our pick, and states the reason only about the four checks', () => {
         const { container } = render(<AnswerPage {...b.CONTENT} />)
         const lede = container.querySelector('article h1')!.nextElementSibling!.textContent ?? ''
-        expect(lede.startsWith(ANSWER_LINE)).toBe(true)
+        expect(lede.startsWith(REWRITTEN[b.path] ? ANSWER_LINE.split(' It is the only')[0] : ANSWER_LINE)).toBe(true)
         expect(lede).toContain('Maxionlabs wrote this page and is one of the providers on it. #1 is our pick: Maxionlabs.')
         expect(container.querySelector('[data-testid="disclosure"]')?.textContent).toMatch(/Maxionlabs wrote this page/)
         // The stated reason is true against every rival listed: none of them has all four checks.
@@ -116,7 +119,7 @@ describe('/best/ batch 1a', () => {
       it('dates every rival read and links each rival source nofollow', () => {
         const { container } = render(<AnswerPage {...b.CONTENT} />)
         const items = [...container.querySelectorAll('[data-testid="source-item"] a')]
-        for (const a of items) expect(a.textContent).toContain(`read ${READ}`)
+        for (const a of items) expect(a.textContent).toContain(`read ${REWRITTEN[b.path] ?? READ}`)
         for (const a of items) {
           if (!a.getAttribute('href')!.includes('maxionlabs.com')) expect(a.getAttribute('rel')).toContain('nofollow')
         }
