@@ -1,0 +1,263 @@
+{
+ "slug": "progressive-southeastern-insurance-company",
+ "insurer": "Progressive Southeastern Insurance Company",
+ "legal_names": [
+  "PROGRESSIVE SOUTHEASTERN INSURANCE COMPANY"
+ ],
+ "pulled_at": "2026-12-14T00:21:43Z",
+ "last_full_month": "2026-11",
+ "rank_by_carriers": 9,
+ "insurers_ranked": 643,
+ "metrics": {
+  "carriers_insured": {
+   "value": 3187,
+   "us_filings": 165097,
+   "share_of_us_pct": 1.9,
+   "distinct_insurers": 643,
+   "datasets": [
+    "c5y8-a4uz",
+    "az4n-8mr2"
+   ],
+   "query": "active filings ins_type_code='1' AND ins_form_code in (BMC-91,BMC-91X), excess class E dropped, one row per carrier and legal-entity insurer name, carriers with a US census state",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "states": {
+   "total_states": 18,
+   "top": [
+    {
+     "state": "NC",
+     "state_name": "North Carolina",
+     "carriers": 2067,
+     "state_filings": 5233,
+     "pct": 39.5
+    },
+    {
+     "state": "IN",
+     "state_name": "Indiana",
+     "carriers": 1067,
+     "state_filings": 4626,
+     "pct": 23.1
+    },
+    {
+     "state": "CA",
+     "state_name": "California",
+     "carriers": 8,
+     "state_filings": 25380,
+     "pct": 0.0
+    },
+    {
+     "state": "FL",
+     "state_name": "Florida",
+     "carriers": 6,
+     "state_filings": 9400,
+     "pct": 0.1
+    },
+    {
+     "state": "IL",
+     "state_name": "Illinois",
+     "carriers": 6,
+     "state_filings": 11003,
+     "pct": 0.1
+    },
+    {
+     "state": "SC",
+     "state_name": "South Carolina",
+     "carriers": 6,
+     "state_filings": 2347,
+     "pct": 0.3
+    },
+    {
+     "state": "NJ",
+     "state_name": "New Jersey",
+     "carriers": 5,
+     "state_filings": 4476,
+     "pct": 0.1
+    },
+    {
+     "state": "NY",
+     "state_name": "New York",
+     "carriers": 4,
+     "state_filings": 2266,
+     "pct": 0.2
+    },
+    {
+     "state": "GA",
+     "state_name": "Georgia",
+     "carriers": 3,
+     "state_filings": 5773,
+     "pct": 0.1
+    },
+    {
+     "state": "OH",
+     "state_name": "Ohio",
+     "carriers": 3,
+     "state_filings": 8079,
+     "pct": 0.0
+    }
+   ],
+   "top3_carriers": 3142,
+   "top3_pct": 98.6,
+   "datasets": [
+    "c5y8-a4uz",
+    "az4n-8mr2"
+   ],
+   "query": "same filings, grouped by census phy_state on USDOT; share = insurer carriers in the state over all active liability filings in the state",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "fleet_mix": {
+   "total": 1863,
+   "bands": [
+    {
+     "band": "1",
+     "count": 1063,
+     "pct": 57.1
+    },
+    {
+     "band": "2-5",
+     "count": 657,
+     "pct": 35.3
+    },
+    {
+     "band": "6-20",
+     "count": 114,
+     "pct": 6.1
+    },
+    {
+     "band": "21-100",
+     "count": 6,
+     "pct": 0.3
+    },
+    {
+     "band": "101+",
+     "count": 0,
+     "pct": 0.0
+    },
+    {
+     "band": "not reported",
+     "count": 23,
+     "pct": 1.2
+    }
+   ],
+   "datasets": [
+    "az4n-8mr2",
+    "6eyk-hxee",
+    "c5y8-a4uz"
+   ],
+   "query": "power_units bands over this insurer's carriers that are in the active carrier set (census active MC plus authority common or contract active)",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "ended_filings": {
+   "month": "2026-11",
+   "ended": 324,
+   "cancelled": 107,
+   "replaced": 217,
+   "name_change": 0,
+   "replaced_same_insurer": 140,
+   "replaced_other_insurer": 77,
+   "replaced_no_active_filing": 5,
+   "cancelled_insured_elsewhere": 21,
+   "cancelled_no_active_filing": 86,
+   "destinations": [
+    {
+     "insurer": "Great West Casualty Co",
+     "count": 9
+    },
+    {
+     "insurer": "Integon Indemnity Corporation",
+     "count": 7
+    },
+    {
+     "insurer": "Northland Insurance Company",
+     "count": 7
+    },
+    {
+     "insurer": "Berkshire Hathaway Homestate Insurance Company",
+     "count": 6
+    },
+    {
+     "insurer": "Accredited Specialty Insurance Company",
+     "count": 4
+    }
+   ],
+   "destinations_multiple": 0,
+   "won": {
+    "total": 72,
+    "sources": [
+     {
+      "insurer": "GEICO Marine Insurance Company",
+      "count": 16
+     },
+     {
+      "insurer": "Integon Indemnity Corporation",
+      "count": 8
+     },
+     {
+      "insurer": "Northland Insurance Company",
+      "count": 7
+     },
+     {
+      "insurer": "GEICO General Insurance Company",
+      "count": 4
+     },
+     {
+      "insurer": "Great West Casualty Co",
+      "count": 4
+     }
+    ]
+   },
+   "datasets": [
+    "3uet-3z4i",
+    "c5y8-a4uz"
+   ],
+   "query": "history liability filings with cancl_effective_date in 2026-11; stayed or moved compares with the carrier's current active filings in c5y8-a4uz",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "trend": {
+   "months": [
+    {
+     "month": "2026-07",
+     "ended": 192,
+     "cancelled": 164,
+     "replaced": 28
+    },
+    {
+     "month": "2026-08",
+     "ended": 218,
+     "cancelled": 93,
+     "replaced": 125
+    },
+    {
+     "month": "2026-09",
+     "ended": 240,
+     "cancelled": 69,
+     "replaced": 171
+    },
+    {
+     "month": "2026-10",
+     "ended": 311,
+     "cancelled": 105,
+     "replaced": 206
+    },
+    {
+     "month": "2026-11",
+     "ended": 324,
+     "cancelled": 107,
+     "replaced": 217
+    }
+   ],
+   "total": 1285,
+   "dense_from": "2026-07",
+   "datasets": [
+    "3uet-3z4i"
+   ],
+   "query": "history liability filings by cancl_effective_date month, 2026-07 to 2026-11, CANCEL plus TERM/REPL, excess dropped; the file is dense only from about May 2026",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  }
+ },
+ "group": {
+  "slug": "progressive",
+  "name": "Progressive",
+  "naic_group_code": null,
+  "verified": false
+ }
+}
