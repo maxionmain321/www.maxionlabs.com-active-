@@ -53,7 +53,7 @@ import {
 
 /** First commit of this file (git log --diff-filter=A) and the last content change. Article datePublished / dateModified, sitemap lastmod. */
 export const PUBLISHED = "2026-11-15";
-export const UPDATED = "2026-12-16";
+export const UPDATED = "2026-12-31";
 
 export const PAGE: SitePage = {
   path: "/commercial-insurance-leads",
@@ -249,7 +249,11 @@ export const CONTENT: AnswerPageProps = {
           </Idea>
           <p>
             Intent you didn&apos;t create, at a price a producer can put on a
-            card. EverQuote&apos;s rule is a maximum of 3 agents per lead.
+            card. EverQuote&apos;s rule is a maximum of 3 agents per lead.{" "}
+            <a href="/trucking-insurance-leads" className={A}>
+              Trucking insurance leads
+            </a>{" "}
+            get their own page.
           </p>
           <Quote
             text="if you call somebody and they say, yeah, I got five people shopping this, you can be number six."

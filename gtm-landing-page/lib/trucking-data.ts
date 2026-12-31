@@ -58,6 +58,21 @@ export function truckingStates(): TruckingState[] {
   return cache
 }
 
+/** All state files added up: the whole country for the pages that need one number (every state and DC has a file). */
+export function truckingTotals() {
+  const states = truckingStates()
+  const sum = (f: (m: TruckingState['metrics']) => number) => states.reduce((a, s) => a + f(s.metrics), 0)
+  const fleet = (band: string) => sum((m) => m.fleet_mix.bands.find((b) => b.band === band)?.count ?? 0)
+  return {
+    pulled: states[0].pulled_at.slice(0, 10),
+    month: states[0].last_full_month,
+    active: sum((m) => m.active_carriers.value),
+    filings: sum((m) => m.insurer_share.total_filings),
+    replacedOtherInsurer: sum((m) => m.ended_filings.replaced_other_insurer),
+    fleet: { '1': fleet('1'), '2-5': fleet('2-5'), '6-20': fleet('6-20'), '21-100': fleet('21-100'), '101+': fleet('101+') },
+  }
+}
+
 export function truckingState(code: string): TruckingState | undefined {
   return truckingStates().find((s) => s.state.toLowerCase() === code.toLowerCase())
 }

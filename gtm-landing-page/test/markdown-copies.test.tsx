@@ -158,6 +158,7 @@ describe('alternate link', () => {
       '/prospecting-when-incumbent-agent-finds-out': () => import('@/app/prospecting-when-incumbent-agent-finds-out/page'),
       '/owner-top-producer-add-outbound': () => import('@/app/owner-top-producer-add-outbound/page'),
       '/commercial-insurance-producer-pay-structure': () => import('@/app/commercial-insurance-producer-pay-structure/page'),
+      '/trucking-insurance-leads': () => import('@/app/trucking-insurance-leads/page'),
       '/win-commercial-accounts-before-renewal': () => import('@/app/win-commercial-accounts-before-renewal/page'),
       '/cold-email-commercial-insurance-agency': () => import('@/app/cold-email-commercial-insurance-agency/page'),
     }

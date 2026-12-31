@@ -331,7 +331,8 @@ export function hubPage(states: TruckingState[]): DataPage {
             />
             <p>
               Download the table as <a href={`${HUB_PATH}/states.csv`} className={LINK} data-testid="csv-link">a CSV</a>. States are ranked by active carriers. Definitions are on each state page. If you write commercial trucking, see{' '}
-              <a href="/commercial-insurance-appointment-setting" className={LINK}>commercial insurance appointment setting</a> and{' '}
+              <a href="/commercial-insurance-appointment-setting" className={LINK}>commercial insurance appointment setting</a>,{' '}
+              <a href="/trucking-insurance-leads" className={LINK}>what trucking insurance leads cost and which carriers to call</a>, and{' '}
               <a href="/commercial-insurance-leads" className={LINK}>whether commercial insurance leads are worth it</a>.
             </p>
           </>

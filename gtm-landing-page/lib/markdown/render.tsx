@@ -35,6 +35,7 @@ import BenefitsProspectingPage from '@/app/employee-benefits-prospecting-switch-
 import ProspectingIncumbentPage from '@/app/prospecting-when-incumbent-agent-finds-out/page'
 import OwnerTopProducerPage from '@/app/owner-top-producer-add-outbound/page'
 import ProducerPayPage from '@/app/commercial-insurance-producer-pay-structure/page'
+import TruckingLeadsPage from '@/app/trucking-insurance-leads/page'
 import WinBeforeRenewalPage from '@/app/win-commercial-accounts-before-renewal/page'
 import ColdEmailAgencyPage from '@/app/cold-email-commercial-insurance-agency/page'
 import BestOutsourcedSdrPage from '@/app/best/outsourced-sdr-companies-for-insurance-agencies/page'
@@ -90,6 +91,7 @@ const ELEMENTS: Record<string, () => ReactElement> = {
   '/prospecting-when-incumbent-agent-finds-out': () => <ProspectingIncumbentPage />,
   '/owner-top-producer-add-outbound': () => <OwnerTopProducerPage />,
   '/commercial-insurance-producer-pay-structure': () => <ProducerPayPage />,
+  '/trucking-insurance-leads': () => <TruckingLeadsPage />,
   '/win-commercial-accounts-before-renewal': () => <WinBeforeRenewalPage />,
   '/cold-email-commercial-insurance-agency': () => <ColdEmailAgencyPage />,
   '/best/outsourced-sdr-companies-for-insurance-agencies': () => <BestOutsourcedSdrPage />,

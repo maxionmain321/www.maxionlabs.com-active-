@@ -43,6 +43,25 @@ const SERP_DATE = '2026-11-16'
 
 export const SEARCH_TARGETS: SearchTarget[] = [
   {
+    query: 'trucking insurance leads',
+    side: 'mixed',
+    evidence: {
+      autocomplete: ['trucking insurance leads', 'commercial trucking insurance leads', 'best trucking insurance leads'],
+      other:
+        'Also returned 2026-12-31: "commercial truck insurance leads" and "truck insurance leads". Off intent and left out: "truckers life insurance leads". Search Console, 2026-10-01 to 12-30: "trucker insurance leads" 2 impressions at position 84 and "lead generation trucking insurance" 1, both on other pages of ours.',
+    },
+    checked: '2026-12-31',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        '9 organic results, all about commercial trucking: 2 are written for agencies (Truckleads.io "Insurance Lead Database for Agencies", TruckInsureLeads "your producers", "your agency"), 6 are lead sellers or guides for commercial agents, 1 is an r/InsuranceAgent thread. None is for truckers, job seekers or life and health.',
+      checked: '2026-12-31',
+    },
+    page: '/trucking-insurance-leads',
+  },
+  {
     query: 'commercial insurance appointment setting',
     side: 'owner',
     evidence: {
@@ -994,6 +1013,9 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   '/win-commercial-accounts-before-renewal',
   // AI-check zero-citation question 2026-12-05: 0 of 7 answers cited us. Google autocomplete empty for three wordings.
   '/cold-email-commercial-insurance-agency',
+  // Daily keyword page 2026-12-31. Google autocomplete returned "trucking insurance leads", "commercial trucking insurance leads" and
+  // "best trucking insurance leads". No volume number: Max chose the free way (2026-12-30), Search Console decides 28 days later.
+  '/trucking-insurance-leads',
   // /best/ batch 1b, Max approved 2026-12-13 (brief C7): AI-answer targets. Autocomplete empty, no volume measured.
   '/best/outsourced-sdr-companies-for-insurance-agencies',
   '/best/lead-generation-companies-for-commercial-insurance',
