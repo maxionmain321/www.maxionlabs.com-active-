@@ -30,7 +30,8 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { createHash } from 'node:crypto'
 import { renderToStaticMarkup } from 'react-dom/server'
-import { ANSWER_PAGES, DATA_PAGES, RESEARCH_PAGES } from '@/lib/site-pages'
+import { allPages, ANSWER_PAGES, DATA_PAGES, RESEARCH_PAGES } from '@/lib/site-pages'
+import { BENEFITS_CALLS, CALLS } from '@/content/research/call-findings'
 import sitemap from '@/app/sitemap'
 import { markdownFor } from '@/lib/markdown/render'
 import { BANNED_TERMS, EM_DASH, EN_DASH } from './helpers/copy-guards'
@@ -233,6 +234,73 @@ export function todoRatchetViolations(todos: { path: string }[], published: Reco
   }
   return out
 }
+
+/**
+ * G8 (suite level, MAX-1057; Max 2026-12-30: a page ships only with something only we can say): a keyword page first published
+ * on or after OWN_CALLS_FROM carries, inside its article, an element with data-owner-calls or a CallDataBox.
+ *
+ * Which pages: every registry row that is an answer page or has a targetQuery. Legal, about, reviews, hub, research, case-study,
+ * tool and home rows are not keyword pages and are never read here. /data/ is exempt: an automatic publisher adds those.
+ * First publish date: the page's own Article datePublished, the same source G7 reads.
+ *
+ * Typed counts: HTML cannot show where a number came from, so the page is rendered a second time in a world where every count in
+ * content/research is OWN_CALLS_SHIFT higher (inShiftedResearch). A count that did not move was typed by hand, even a correct one.
+ * Not checked: whether a story is true to its recording. That is the reviewer's job (seo-guide).
+ */
+export const OWN_CALLS_FROM = '2026-12-31'
+const OWN_CALLS = '[data-owner-calls], [data-call-box]'
+const OWN_CALLS_SHIFT = 1000
+const OWN_CALLS_MIN_WORDS = 15
+/** Keyword pages first published before OWN_CALLS_FROM. Can only shrink, so a new page cannot slip under the date with a copied PUBLISHED. */
+export const OWN_CALLS_OLD_PAGES = 37
+export type OwnCallsPage = { path: string; published: string; html: string; shiftedHtml: string }
+
+const NUM = '(?:\\d[\\d,]*|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty(?:-\\w+)?|thirty)'
+/**
+ * "5 of 25", "five out of the 25". It is a finding when the total is one of our studies (CALLS, BENEFITS_CALLS) or it counts calls,
+ * owners or agencies. One owner's own number ("closes 3 of 10 quotes") is part of a story and is left alone.
+ */
+const COUNT_OF = new RegExp(`\\b(${NUM}) (?:out )?of (?:the |our |these )?(${NUM})\\b`, 'gi')
+/** "5 owners told us", "25 recorded sales calls". A story's own numbers ("200 calls a day", "five producers") are not findings. */
+const COUNT_SAID = new RegExp(
+  `\\b(${NUM}) (?:(?:(?:insurance|agency|independent|commercial|benefits|other) ){0,2}(?:owners|principals|producers|agencies|brokers|partners) (?:on our calls|told us|tell us|said|say|named|raised|mentioned|had paid)|(?:recorded (?:sales )?|sales )calls)\\b`,
+  'gi',
+)
+const COUNTS_OWNERS = /^(?: [\w'-]+){0,3} (?:calls|owners|principals|agencies)\b/i
+const STUDY_SIZES = new Set([CALLS, BENEFITS_CALLS])
+const isShifted = (n: string) => Number(n.replace(/,/g, '')) >= OWN_CALLS_SHIFT
+
+export function ownCallsViolations({ path, published, html, shiftedHtml }: OwnCallsPage): string[] {
+  if (path.startsWith('/data/')) return []
+  if (!published) return [`${path} has no first publish date (Article datePublished)`]
+  if (published < OWN_CALLS_FROM) return []
+  const own = (h: string) => [...new DOMParser().parseFromString(h, 'text/html').querySelectorAll('article')].flatMap((a) => [...a.querySelectorAll(OWN_CALLS)])
+  const text = (el: Element) => (el.textContent ?? '').replace(/\s+/g, ' ').trim()
+  const where = `${path} (first published ${published})`
+
+  const found = own(html)
+  if (!found.length) return [`${where} has no data-owner-calls element and no CallDataBox in its article`]
+  const out: string[] = []
+  if (!found.some((el) => words(text(el)).length >= OWN_CALLS_MIN_WORDS)) out.push(`${where}: its data-owner-calls element holds almost no text`)
+
+  const typed = new Set<string>()
+  for (const el of own(shiftedHtml)) {
+    for (const n of [el, ...el.querySelectorAll('[data-calls]')]) {
+      const v = n.getAttribute('data-calls')
+      if (v !== null && !isShifted(v)) typed.add(`data-calls="${v}"`)
+    }
+    const rest = text(el).replace(COUNT_OF, (m, a: string, b: string, at: number, all: string) => {
+      const finding = isShifted(a) || isShifted(b) || STUDY_SIZES.has(Number(b)) || COUNTS_OWNERS.test(all.slice(at + m.length))
+      if (finding && !(isShifted(a) && isShifted(b))) typed.add(`"${unshift(m)}"`)
+      return '|'
+    })
+    for (const m of rest.matchAll(COUNT_SAID)) if (!isShifted(m[1])) typed.add(`"${m[0]}"`)
+  }
+  for (const t of typed) out.push(`${where}: ${t} is typed by hand; read the count from content/research`)
+  return out
+}
+/** Back to the number the reader sees, for the message. */
+const unshift = (s: string) => s.replace(/\d[\d,]*/g, (d) => (isShifted(d) ? String(Number(d.replace(/,/g, '')) % OWN_CALLS_SHIFT) : d))
 
 type Todo = { path: string; rule: string; why: string }
 /** Real pages that fail a rule and need Max's words or a product decision. Each row must still be true (see the stale test). */
@@ -758,6 +826,55 @@ function realPublished(): Record<string, string> {
   )
 }
 
+/** G8: every count a content/research module exports, OWN_CALLS_SHIFT higher. Entries change in place so the module's own helpers (callCount) move too. */
+function shiftCounts(mod: Record<string, unknown>): Record<string, unknown> {
+  const out: Record<string, unknown> = { ...mod }
+  for (const [name, v] of Object.entries(mod)) {
+    if (typeof v === 'number') out[name] = v + OWN_CALLS_SHIFT
+    else if (typeof v === 'string') out[name] = v.replace(/\d+(?= recorded sales calls)/g, (d) => String(Number(d) + OWN_CALLS_SHIFT))
+    else if (v && typeof v === 'object')
+      for (const row of Object.values(v) as Record<string, unknown>[])
+        if (typeof row?.calls === 'number') for (const k of ['calls', 'of']) if (typeof row[k] === 'number') row[k] = (row[k] as number) + OWN_CALLS_SHIFT
+  }
+  return out
+}
+const researchModules = Object.keys(import.meta.glob('../content/research/*.{ts,tsx}'))
+/**
+ * G8: run `run` with fresh modules and shifted counts. CallDataBox renders nothing here: it takes finding ids only, so it cannot
+ * hold a typed count (test/call-data-boxes.test.tsx), and a data-call-box still standing in this world was written by hand.
+ */
+async function inShiftedResearch<T>(run: () => Promise<T>): Promise<T> {
+  vi.resetModules()
+  for (const m of researchModules) vi.doMock(m, async (original) => shiftCounts(await original<Record<string, unknown>>()))
+  vi.doMock('@/components/answer/CallDataBox', () => ({ CallDataBox: () => null }))
+  try {
+    return await run()
+  } finally {
+    for (const m of [...researchModules, '@/components/answer/CallDataBox']) vi.doUnmock(m)
+    vi.resetModules()
+  }
+}
+async function renderRoute(path: string): Promise<string> {
+  const load = loaders[`../app${path}/page.tsx`]
+  if (!load) throw new Error(`no app route for ${path}`)
+  const Page = (await load()).default as () => React.ReactElement
+  return renderToStaticMarkup(<Page />)
+}
+const firstPublished = (html: string) =>
+  String(ldNodes(new DOMParser().parseFromString(html, 'text/html')).find((n) => n['@type'] === 'Article')?.datePublished ?? '').slice(0, 10)
+/** G8: every keyword page as the check reads it; the second render only for the pages `needsShift` picks. */
+async function ownCallsPages(needsShift: (p: { path: string; published: string }) => boolean): Promise<OwnCallsPage[]> {
+  const keyword = allPages().filter((p) => (p.kind === 'answer' || p.targetQuery) && !p.path.startsWith('/data/'))
+  const pages: OwnCallsPage[] = []
+  for (const { path } of keyword) {
+    const html = realFacts.get(path)?.html ?? (await renderRoute(path))
+    pages.push({ path, published: firstPublished(html), html, shiftedHtml: '' })
+  }
+  const again = pages.filter(needsShift)
+  if (again.length) await inShiftedResearch(async () => { for (const p of again) p.shiftedHtml = await renderRoute(p.path) })
+  return pages
+}
+
 function metaTitle(t: unknown): string {
   if (typeof t === 'string') return t
   const o = t as { absolute?: string; default?: string } | undefined
@@ -847,6 +964,14 @@ describe('every answer page passes the best-practice checklist', () => {
 
   it('G7 todo-ratchet: KNOWN_TODO is at or under the cap and no page published after the cutoff has a row', () => {
     expect(todoRatchetViolations(KNOWN_TODO, realPublished())).toEqual([])
+  })
+
+  // G8. The title is quoted in skill seo-guide and in the daily page prompt: keep it word for word.
+  it('a new keyword page carries something from our own calls', async () => {
+    const pages = await ownCallsPages((p) => p.published >= OWN_CALLS_FROM)
+    expect(pages.flatMap(ownCallsViolations)).toEqual([])
+    const old = pages.filter((p) => p.published < OWN_CALLS_FROM).length
+    expect(old, `${old} keyword pages say they were first published before ${OWN_CALLS_FROM}, there were ${OWN_CALLS_OLD_PAGES}: a new page carries an old PUBLISHED date, set it to the day it ships`).toBeLessThanOrEqual(OWN_CALLS_OLD_PAGES)
   })
 
   it('G3 pending entries name real pages, still need the exception, and are not past their date', () => {
@@ -993,6 +1118,43 @@ export const MUTATIONS: Record<string, (f: Facts) => Facts> = {
   'no-prospect-names': (f) => swap(f, '<p>Pay a base plus a split.</p>', '<p>Pay a base plus a split, says Zzfixture Person.</p>'),
 }
 
+type OwnCallsFixture =
+  | 'none' | 'count from research' | 'CallDataBox' | 'stories only' | 'empty marker'
+  | 'typed count' | 'typed count of another study' | 'typed constant' | 'typed denominator' | 'count in words' | 'count without a total' | 'typed data-calls' | 'hand-made box'
+
+/** A small new page of each kind, built from the real content/research and the real CallDataBox, in the normal and in the shifted world. */
+async function ownCallsFixture(kind: OwnCallsFixture): Promise<Pick<OwnCallsPage, 'html' | 'shiftedHtml'>> {
+  const build = async () => {
+    const { FINDINGS, CALLS } = await import('@/content/research/what-agency-owners-tried-before')
+    const { CallDataBox } = await import('@/components/answer/CallDataBox')
+    const setters = FINDINGS.find((f) => f.id === 'setters')!.calls
+    const typed = 5
+    const tail = 'recorded sales calls the owner had paid for meetings that did not hold up when the day came.'
+    const body: Record<OwnCallsFixture, React.ReactNode> = {
+      none: <p>Buy the list, call it, and see what comes back.</p>,
+      'count from research': <p data-owner-calls="" data-calls={setters}>On {setters} of {CALLS} {tail}</p>,
+      CallDataBox: <CallDataBox findings={['size-floor']} />,
+      'stories only': (
+        <div data-owner-calls="">
+          <p>One owner pays a caller who makes 200 calls a day and gets three meetings a week out of it.</p>
+          <p>One principal said the opposite. He has five producers, closes 3 of 10 quotes, and will not let any of them cold call.</p>
+        </div>
+      ),
+      'empty marker': <div data-owner-calls="" />,
+      'typed count': <p data-owner-calls="">On 5 of 25 {tail}</p>,
+      'typed count of another study': <p data-owner-calls="">On our side, 7 of 40 agency owners had paid for meetings that did not hold up when the day came.</p>,
+      'typed constant': <p data-owner-calls="">On {typed} of {CALLS} {tail}</p>,
+      'typed denominator': <p data-owner-calls="">On {setters} of 25 {tail}</p>,
+      'count in words': <p data-owner-calls="">On five of 25 {tail}</p>,
+      'count without a total': <p data-owner-calls="">5 owners told us they had paid for meetings that did not hold up when the day came.</p>,
+      'typed data-calls': <p data-owner-calls="" data-calls="5">On {setters} of {CALLS} {tail}</p>,
+      'hand-made box': <aside data-call-box="" data-calls="25"><p>On 5 of 25 {tail}</p></aside>,
+    }
+    return renderToStaticMarkup(<article><h1>New guide</h1>{body[kind]}</article>)
+  }
+  return { html: await build(), shiftedHtml: await inShiftedResearch(build) }
+}
+
 describe('mutation proof: every check fails on a deliberately broken page', () => {
   it('the clean fixture passes all 36 checks (so each broken fixture fails for its own reason)', () => {
     const v = violationsFor(good())
@@ -1028,6 +1190,65 @@ describe('mutation proof: every check fails on a deliberately broken page', () =
     expect(todoRatchetViolations([...rows, { path: '/extra' }], {}).length).toBe(1)
     expect(todoRatchetViolations([{ path: '/new' }], { '/new': '2026-12-08' }).length).toBe(1)
     expect(todoRatchetViolations([{ path: '/old' }], { '/old': '2026-12-07' })).toEqual([])
+  })
+
+  describe('G8 own-calls: the check behind "a new keyword page carries something from our own calls"', () => {
+    const judge = async (kind: OwnCallsFixture, over: Partial<OwnCallsPage> = {}) =>
+      ownCallsViolations({ path: '/new-guide', published: OWN_CALLS_FROM, ...(await ownCallsFixture(kind)), ...over })
+
+    it('(a) fails a new page without the element', async () => {
+      expect(await judge('none')).toEqual(['/new-guide (first published 2026-12-31) has no data-owner-calls element and no CallDataBox in its article'])
+    })
+
+    it('(b) passes a new page whose count is read from content/research, one with a CallDataBox, and one with two owner stories and no count', async () => {
+      expect(await judge('count from research')).toEqual([])
+      expect(await judge('CallDataBox')).toEqual([])
+      expect(await judge('stories only')).toEqual([])
+    })
+
+    it.each([
+      ['typed count', '"5 of 25" is typed'],
+      ['typed count of another study', '"7 of 40" is typed'],
+      ['typed constant', '"5 of 25" is typed'],
+      ['typed denominator', '"5 of 25" is typed'],
+      ['count in words', '"five of 25" is typed'],
+      ['count without a total', '"5 owners told us" is typed'],
+      ['typed data-calls', 'data-calls="5" is typed'],
+      ['hand-made box', '"5 of 25" is typed'],
+    ] as const)('(c) fails a new page with a %s, even when the number is right', async (kind, says) => {
+      const found = await judge(kind)
+      expect(found.length, kind).toBeGreaterThan(0)
+      expect(found.join(' | ')).toContain(says)
+    })
+
+    it('(d) exempts a /data/ page, and a page first published before the cutoff', async () => {
+      expect(await judge('none', { path: '/data/trucking/tx' })).toEqual([])
+      expect(await judge('none', { published: '2026-12-30' })).toEqual([])
+    })
+
+    it('holds on real pages: three that carry our calls pass when dated today, and fail once the element is gone', async () => {
+      const models = ['/abstrakt-alternative', '/best/telemarketing-companies-for-insurance-agencies', '/why-insurance-agency-stopped-growing']
+      const pages = (await ownCallsPages((p) => models.includes(p.path))).filter((p) => models.includes(p.path))
+      expect(pages.map((p) => p.path).sort()).toEqual([...models].sort())
+      for (const p of pages) {
+        const today = { ...p, published: OWN_CALLS_FROM }
+        expect(ownCallsViolations(today), p.path).toEqual([])
+        expect(ownCallsViolations({ ...today, html: p.html.replace(/data-owner-calls|data-call-box/g, 'data-gone') }).join(), p.path).toContain('has no data-owner-calls element')
+        // The same page with its counts frozen, which is what a typed number looks like.
+        if (p.path !== '/why-insurance-agency-stopped-growing') expect(ownCallsViolations({ ...today, shiftedHtml: p.html }).join(), p.path).toContain('is typed by hand')
+      }
+    })
+
+    it('the shifted counts do not leak into the normal modules', async () => {
+      const read = async () => (await import('@/content/research/call-findings')).callCount('size-floor')
+      expect(await inShiftedResearch(read)).toBe('1015 of 1025')
+      expect(await read()).toBe('15 of 25')
+    })
+
+    it('fails an empty marker and a page with no first publish date', async () => {
+      expect((await judge('empty marker')).join()).toContain('holds almost no text')
+      expect((await judge('count from research', { published: '' })).join()).toContain('no first publish date')
+    })
   })
 
   it('G3 pending exception expires', () => {
