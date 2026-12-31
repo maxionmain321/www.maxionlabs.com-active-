@@ -175,6 +175,7 @@ Each page carries numbers built from FMCSA open data for one liability insurer (
 - Progressive Northern Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/progressive-northern-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/progressive-northern-insurance-company.csv)
 - Progressive Casualty Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/progressive-casualty-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/progressive-casualty-insurance-company.csv)
 - Progressive Preferred Insurance Co. trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/progressive-preferred-insurance-co (CSV: https://www.maxionlabs.com/data/trucking-insurers/progressive-preferred-insurance-co.csv)
+- Accredited Specialty Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/accredited-specialty-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/accredited-specialty-insurance-company.csv)
 - All insurers in one table (CSV): https://www.maxionlabs.com/data/trucking-insurers/insurers.csv
 
 ## Benefits carriers by plans insured
@@ -365,6 +366,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/trucking-insurers/progressive-northern-insurance-company.md
 - https://www.maxionlabs.com/data/trucking-insurers/progressive-casualty-insurance-company.md
 - https://www.maxionlabs.com/data/trucking-insurers/progressive-preferred-insurance-co.md
+- https://www.maxionlabs.com/data/trucking-insurers/accredited-specialty-insurance-company.md
 - https://www.maxionlabs.com/data/benefits-carriers.md
 - https://www.maxionlabs.com/data/benefits-carriers/metlife.md
 - https://www.maxionlabs.com/data/benefits-carriers/vision-service-plan.md
