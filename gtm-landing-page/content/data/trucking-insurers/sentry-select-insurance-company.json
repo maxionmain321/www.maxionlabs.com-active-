@@ -1,0 +1,258 @@
+{
+ "slug": "sentry-select-insurance-company",
+ "insurer": "Sentry Select Insurance Company",
+ "legal_names": [
+  "SENTRY SELECT INSURANCE COMPANY",
+  "Sentry Select Insurance Company"
+ ],
+ "pulled_at": "2026-12-14T00:21:43Z",
+ "last_full_month": "2026-11",
+ "rank_by_carriers": 15,
+ "insurers_ranked": 643,
+ "metrics": {
+  "carriers_insured": {
+   "value": 2222,
+   "us_filings": 165097,
+   "share_of_us_pct": 1.3,
+   "distinct_insurers": 643,
+   "datasets": [
+    "c5y8-a4uz",
+    "az4n-8mr2"
+   ],
+   "query": "active filings ins_type_code='1' AND ins_form_code in (BMC-91,BMC-91X), excess class E dropped, one row per carrier and legal-entity insurer name, carriers with a US census state",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "states": {
+   "total_states": 45,
+   "top": [
+    {
+     "state": "TX",
+     "state_name": "Texas",
+     "carriers": 230,
+     "state_filings": 17945,
+     "pct": 1.3
+    },
+    {
+     "state": "IL",
+     "state_name": "Illinois",
+     "carriers": 208,
+     "state_filings": 11003,
+     "pct": 1.9
+    },
+    {
+     "state": "CA",
+     "state_name": "California",
+     "carriers": 160,
+     "state_filings": 25380,
+     "pct": 0.6
+    },
+    {
+     "state": "GA",
+     "state_name": "Georgia",
+     "carriers": 131,
+     "state_filings": 5773,
+     "pct": 2.3
+    },
+    {
+     "state": "NY",
+     "state_name": "New York",
+     "carriers": 105,
+     "state_filings": 2266,
+     "pct": 4.6
+    },
+    {
+     "state": "WA",
+     "state_name": "Washington",
+     "carriers": 104,
+     "state_filings": 3935,
+     "pct": 2.6
+    },
+    {
+     "state": "PA",
+     "state_name": "Pennsylvania",
+     "carriers": 97,
+     "state_filings": 7789,
+     "pct": 1.2
+    },
+    {
+     "state": "OH",
+     "state_name": "Ohio",
+     "carriers": 90,
+     "state_filings": 8079,
+     "pct": 1.1
+    },
+    {
+     "state": "NJ",
+     "state_name": "New Jersey",
+     "carriers": 83,
+     "state_filings": 4476,
+     "pct": 1.9
+    },
+    {
+     "state": "KY",
+     "state_name": "Kentucky",
+     "carriers": 78,
+     "state_filings": 1869,
+     "pct": 4.2
+    }
+   ],
+   "top3_carriers": 598,
+   "top3_pct": 26.9,
+   "datasets": [
+    "c5y8-a4uz",
+    "az4n-8mr2"
+   ],
+   "query": "same filings, grouped by census phy_state on USDOT; share = insurer carriers in the state over all active liability filings in the state",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "fleet_mix": {
+   "total": 2202,
+   "bands": [
+    {
+     "band": "1",
+     "count": 406,
+     "pct": 18.4
+    },
+    {
+     "band": "2-5",
+     "count": 741,
+     "pct": 33.7
+    },
+    {
+     "band": "6-20",
+     "count": 713,
+     "pct": 32.4
+    },
+    {
+     "band": "21-100",
+     "count": 311,
+     "pct": 14.1
+    },
+    {
+     "band": "101+",
+     "count": 31,
+     "pct": 1.4
+    },
+    {
+     "band": "not reported",
+     "count": 0,
+     "pct": 0.0
+    }
+   ],
+   "datasets": [
+    "az4n-8mr2",
+    "6eyk-hxee",
+    "c5y8-a4uz"
+   ],
+   "query": "power_units bands over this insurer's carriers that are in the active carrier set (census active MC plus authority common or contract active)",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "ended_filings": {
+   "month": "2026-11",
+   "ended": 105,
+   "cancelled": 11,
+   "replaced": 94,
+   "name_change": 0,
+   "replaced_same_insurer": 47,
+   "replaced_other_insurer": 47,
+   "replaced_no_active_filing": 0,
+   "cancelled_insured_elsewhere": 6,
+   "cancelled_no_active_filing": 5,
+   "destinations": [
+    {
+     "insurer": "Northland Insurance Company",
+     "count": 10
+    },
+    {
+     "insurer": "Great West Casualty Co",
+     "count": 8
+    },
+    {
+     "insurer": "United Financial Casualty Company",
+     "count": 6
+    },
+    {
+     "insurer": "National Interstate Insurance Company",
+     "count": 3
+    },
+    {
+     "insurer": "Canal Insurance Company",
+     "count": 2
+    }
+   ],
+   "destinations_multiple": 0,
+   "won": {
+    "total": 46,
+    "sources": [
+     {
+      "insurer": "Great West Casualty Co",
+      "count": 8
+     },
+     {
+      "insurer": "Sentry Insurance Company",
+      "count": 7
+     },
+     {
+      "insurer": "GEICO Marine Insurance Company",
+      "count": 3
+     },
+     {
+      "insurer": "United Financial Casualty Company",
+      "count": 3
+     },
+     {
+      "insurer": "Canal Insurance Company",
+      "count": 2
+     }
+    ]
+   },
+   "datasets": [
+    "3uet-3z4i",
+    "c5y8-a4uz"
+   ],
+   "query": "history liability filings with cancl_effective_date in 2026-11; stayed or moved compares with the carrier's current active filings in c5y8-a4uz",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "trend": {
+   "months": [
+    {
+     "month": "2026-07",
+     "ended": 111,
+     "cancelled": 98,
+     "replaced": 13
+    },
+    {
+     "month": "2026-08",
+     "ended": 94,
+     "cancelled": 25,
+     "replaced": 69
+    },
+    {
+     "month": "2026-09",
+     "ended": 88,
+     "cancelled": 15,
+     "replaced": 73
+    },
+    {
+     "month": "2026-10",
+     "ended": 236,
+     "cancelled": 130,
+     "replaced": 106
+    },
+    {
+     "month": "2026-11",
+     "ended": 105,
+     "cancelled": 11,
+     "replaced": 94
+    }
+   ],
+   "total": 634,
+   "dense_from": "2026-07",
+   "datasets": [
+    "3uet-3z4i"
+   ],
+   "query": "history liability filings by cancl_effective_date month, 2026-07 to 2026-11, CANCEL plus TERM/REPL, excess dropped; the file is dense only from about May 2026",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  }
+ }
+}
