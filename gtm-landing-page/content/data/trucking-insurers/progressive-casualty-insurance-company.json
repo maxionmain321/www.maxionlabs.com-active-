@@ -1,0 +1,264 @@
+{
+ "slug": "progressive-casualty-insurance-company",
+ "insurer": "Progressive Casualty Insurance Company",
+ "legal_names": [
+  "PROGRESSIVE CASUALTY INS. CO.",
+  "Progressive Casualty Insurance Company"
+ ],
+ "pulled_at": "2026-12-14T00:21:43Z",
+ "last_full_month": "2026-11",
+ "rank_by_carriers": 12,
+ "insurers_ranked": 643,
+ "metrics": {
+  "carriers_insured": {
+   "value": 2752,
+   "us_filings": 165097,
+   "share_of_us_pct": 1.7,
+   "distinct_insurers": 643,
+   "datasets": [
+    "c5y8-a4uz",
+    "az4n-8mr2"
+   ],
+   "query": "active filings ins_type_code='1' AND ins_form_code in (BMC-91,BMC-91X), excess class E dropped, one row per carrier and legal-entity insurer name, carriers with a US census state",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "states": {
+   "total_states": 42,
+   "top": [
+    {
+     "state": "MO",
+     "state_name": "Missouri",
+     "carriers": 846,
+     "state_filings": 2656,
+     "pct": 31.9
+    },
+    {
+     "state": "MD",
+     "state_name": "Maryland",
+     "carriers": 838,
+     "state_filings": 2463,
+     "pct": 34.0
+    },
+    {
+     "state": "CT",
+     "state_name": "Connecticut",
+     "carriers": 382,
+     "state_filings": 1141,
+     "pct": 33.5
+    },
+    {
+     "state": "MA",
+     "state_name": "Massachusetts",
+     "carriers": 333,
+     "state_filings": 1644,
+     "pct": 20.3
+    },
+    {
+     "state": "NY",
+     "state_name": "New York",
+     "carriers": 231,
+     "state_filings": 2266,
+     "pct": 10.2
+    },
+    {
+     "state": "IL",
+     "state_name": "Illinois",
+     "carriers": 11,
+     "state_filings": 11003,
+     "pct": 0.1
+    },
+    {
+     "state": "TX",
+     "state_name": "Texas",
+     "carriers": 11,
+     "state_filings": 17945,
+     "pct": 0.1
+    },
+    {
+     "state": "CA",
+     "state_name": "California",
+     "carriers": 9,
+     "state_filings": 25380,
+     "pct": 0.0
+    },
+    {
+     "state": "GA",
+     "state_name": "Georgia",
+     "carriers": 8,
+     "state_filings": 5773,
+     "pct": 0.1
+    },
+    {
+     "state": "NC",
+     "state_name": "North Carolina",
+     "carriers": 7,
+     "state_filings": 5233,
+     "pct": 0.1
+    }
+   ],
+   "top3_carriers": 2066,
+   "top3_pct": 75.1,
+   "datasets": [
+    "c5y8-a4uz",
+    "az4n-8mr2"
+   ],
+   "query": "same filings, grouped by census phy_state on USDOT; share = insurer carriers in the state over all active liability filings in the state",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "fleet_mix": {
+   "total": 1724,
+   "bands": [
+    {
+     "band": "1",
+     "count": 1031,
+     "pct": 59.8
+    },
+    {
+     "band": "2-5",
+     "count": 557,
+     "pct": 32.3
+    },
+    {
+     "band": "6-20",
+     "count": 113,
+     "pct": 6.6
+    },
+    {
+     "band": "21-100",
+     "count": 4,
+     "pct": 0.2
+    },
+    {
+     "band": "101+",
+     "count": 0,
+     "pct": 0.0
+    },
+    {
+     "band": "not reported",
+     "count": 19,
+     "pct": 1.1
+    }
+   ],
+   "datasets": [
+    "az4n-8mr2",
+    "6eyk-hxee",
+    "c5y8-a4uz"
+   ],
+   "query": "power_units bands over this insurer's carriers that are in the active carrier set (census active MC plus authority common or contract active)",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "ended_filings": {
+   "month": "2026-11",
+   "ended": 255,
+   "cancelled": 82,
+   "replaced": 173,
+   "name_change": 0,
+   "replaced_same_insurer": 102,
+   "replaced_other_insurer": 71,
+   "replaced_no_active_filing": 6,
+   "cancelled_insured_elsewhere": 18,
+   "cancelled_no_active_filing": 64,
+   "destinations": [
+    {
+     "insurer": "Great West Casualty Co",
+     "count": 9
+    },
+    {
+     "insurer": "Northland Insurance Company",
+     "count": 6
+    },
+    {
+     "insurer": "Accredited Specialty Insurance Company",
+     "count": 5
+    },
+    {
+     "insurer": "Agency Insurance Company of Maryland, Inc",
+     "count": 5
+    },
+    {
+     "insurer": "CarrierGuard Transportation Risk Retention Group, Inc.",
+     "count": 5
+    }
+   ],
+   "destinations_multiple": 0,
+   "won": {
+    "total": 49,
+    "sources": [
+     {
+      "insurer": "Great West Casualty Co",
+      "count": 13
+     },
+     {
+      "insurer": "Agency Insurance Company of Maryland, Inc",
+      "count": 4
+     },
+     {
+      "insurer": "Canal Insurance Company",
+      "count": 4
+     },
+     {
+      "insurer": "GEICO General Insurance Company",
+      "count": 3
+     },
+     {
+      "insurer": "Northland Insurance Company",
+      "count": 3
+     }
+    ]
+   },
+   "datasets": [
+    "3uet-3z4i",
+    "c5y8-a4uz"
+   ],
+   "query": "history liability filings with cancl_effective_date in 2026-11; stayed or moved compares with the carrier's current active filings in c5y8-a4uz",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "trend": {
+   "months": [
+    {
+     "month": "2026-07",
+     "ended": 154,
+     "cancelled": 133,
+     "replaced": 21
+    },
+    {
+     "month": "2026-08",
+     "ended": 200,
+     "cancelled": 82,
+     "replaced": 118
+    },
+    {
+     "month": "2026-09",
+     "ended": 229,
+     "cancelled": 66,
+     "replaced": 163
+    },
+    {
+     "month": "2026-10",
+     "ended": 249,
+     "cancelled": 77,
+     "replaced": 172
+    },
+    {
+     "month": "2026-11",
+     "ended": 255,
+     "cancelled": 82,
+     "replaced": 173
+    }
+   ],
+   "total": 1087,
+   "dense_from": "2026-07",
+   "datasets": [
+    "3uet-3z4i"
+   ],
+   "query": "history liability filings by cancl_effective_date month, 2026-07 to 2026-11, CANCEL plus TERM/REPL, excess dropped; the file is dense only from about May 2026",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  }
+ },
+ "group": {
+  "slug": "progressive",
+  "name": "Progressive",
+  "naic_group_code": "155",
+  "verified": true
+ }
+}
