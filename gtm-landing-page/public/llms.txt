@@ -192,6 +192,7 @@ Each page carries numbers built from the Department of Labor Form 5500 bulk file
 - Professional, Scientific, and Technical Services employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/industry/professional-scientific-technical (CSV: https://www.maxionlabs.com/data/employee-benefits/industry/professional-scientific-technical.csv)
 - Finance and Insurance employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/industry/finance-insurance (CSV: https://www.maxionlabs.com/data/employee-benefits/industry/finance-insurance.csv)
 - Construction employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/industry/construction (CSV: https://www.maxionlabs.com/data/employee-benefits/industry/construction.csv)
+- Retail Trade employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/industry/retail-trade (CSV: https://www.maxionlabs.com/data/employee-benefits/industry/retail-trade.csv)
 - All sectors in one table (CSV): https://www.maxionlabs.com/data/employee-benefits/industry/sectors.csv
 
 ## Contractor license data by state
@@ -373,6 +374,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/employee-benefits/industry/professional-scientific-technical.md
 - https://www.maxionlabs.com/data/employee-benefits/industry/finance-insurance.md
 - https://www.maxionlabs.com/data/employee-benefits/industry/construction.md
+- https://www.maxionlabs.com/data/employee-benefits/industry/retail-trade.md
 - https://www.maxionlabs.com/data/contractor-licenses.md
 - https://www.maxionlabs.com/data/contractor-licenses/wa.md
 - https://www.maxionlabs.com/data/contractor-licenses/or.md
