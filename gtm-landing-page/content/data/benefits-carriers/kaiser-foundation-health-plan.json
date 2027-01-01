@@ -1,0 +1,301 @@
+{
+ "carrier_key": "KAISER FOUNDATION HEALTH PLAN INC",
+ "carrier_slug": "kaiser-foundation-health-plan",
+ "carrier_name": "Kaiser Foundation Health Plan, Inc.",
+ "pulled_at": "2026-12-13T16:19:26Z",
+ "plan_year": 2024,
+ "prior_plan_year": 2023,
+ "data_through": "2026-11-24",
+ "rank_by_plans": 8,
+ "carriers_ranked": 6341,
+ "carriers_published": 20,
+ "merged_names": [
+  {
+   "name": "KAISER FOUNDATION HEALTH PLAN, INC.",
+   "rows": 4271
+  },
+  {
+   "name": "KAISER FOUNDATION HEALTH PLAN INC",
+   "rows": 1904
+  },
+  {
+   "name": "KAISER FOUNDATION HEALTH PLAN INC.",
+   "rows": 1352
+  },
+  {
+   "name": "KAISER FOUNDATION HEALTH PLAN, INC",
+   "rows": 165
+  },
+  {
+   "name": "KAISER FOUNDATION HEALTH PLAN , INC.",
+   "rows": 6
+  }
+ ],
+ "merged_name_count": 10,
+ "metrics": {
+  "plans": {
+   "value": 5694,
+   "persons": 2935062,
+   "persons_rows_excluded": 2,
+   "persons_per_plan": 515,
+   "schedule_a_plans_us": 73863,
+   "share_of_schedule_a_plans_pct": 7.7,
+   "us_welfare_plans": 81335,
+   "plans_yoy": {
+    "current": 5694,
+    "prior": 5681,
+    "change": 13,
+    "change_pct": 0.2
+   },
+   "persons_yoy": {
+    "current": 2935062,
+    "prior": 2976636,
+    "change": -41574,
+    "change_pct": -1.4
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "Schedule A rows joined on ACK_ID to the 2024 welfare plans, carrier name normalised to KAISER FOUNDATION HEALTH PLAN INC, exact duplicates dropped; plans = distinct ACK_ID, persons = sum of INS_PRSN_COVERED_EOY_CNT",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "states": {
+   "total": 5694,
+   "states_with_plans": 48,
+   "top": [
+    {
+     "state": "CA",
+     "state_name": "California",
+     "plans": 3546,
+     "share_pct": 62.3
+    },
+    {
+     "state": "TX",
+     "state_name": "Texas",
+     "plans": 246,
+     "share_pct": 4.3
+    },
+    {
+     "state": "NY",
+     "state_name": "New York",
+     "plans": 213,
+     "share_pct": 3.7
+    },
+    {
+     "state": "IL",
+     "state_name": "Illinois",
+     "plans": 146,
+     "share_pct": 2.6
+    },
+    {
+     "state": "FL",
+     "state_name": "Florida",
+     "plans": 129,
+     "share_pct": 2.3
+    },
+    {
+     "state": "NJ",
+     "state_name": "New Jersey",
+     "plans": 97,
+     "share_pct": 1.7
+    },
+    {
+     "state": "VA",
+     "state_name": "Virginia",
+     "plans": 95,
+     "share_pct": 1.7
+    },
+    {
+     "state": "MA",
+     "state_name": "Massachusetts",
+     "plans": 92,
+     "share_pct": 1.6
+    },
+    {
+     "state": "PA",
+     "state_name": "Pennsylvania",
+     "plans": 91,
+     "share_pct": 1.6
+    },
+    {
+     "state": "WA",
+     "state_name": "Washington",
+     "plans": 88,
+     "share_pct": 1.5
+    }
+   ],
+   "top_share_pct": 83.3,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "sponsor state (mail address, else location) of the plans with a Schedule A row from this carrier",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "size_bands": {
+   "total": 5694,
+   "bands": [
+    {
+     "band": "under 100",
+     "count": 52,
+     "pct": 0.9
+    },
+    {
+     "band": "100-199",
+     "count": 1508,
+     "pct": 26.5
+    },
+    {
+     "band": "200-499",
+     "count": 1549,
+     "pct": 27.2
+    },
+    {
+     "band": "500-999",
+     "count": 777,
+     "pct": 13.6
+    },
+    {
+     "band": "1,000-4,999",
+     "count": 1132,
+     "pct": 19.9
+    },
+    {
+     "band": "5,000+",
+     "count": 676,
+     "pct": 11.9
+    },
+    {
+     "band": "not reported",
+     "count": 0,
+     "pct": 0.0
+    }
+   ],
+   "median_participants": 410,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "TOT_PARTCP_BOY_CNT bands over the plans insured by this carrier",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "renewal_months": {
+   "months": [
+    {
+     "month": 1,
+     "count": 4182,
+     "pct": 73.4
+    },
+    {
+     "month": 2,
+     "count": 67,
+     "pct": 1.2
+    },
+    {
+     "month": 3,
+     "count": 87,
+     "pct": 1.5
+    },
+    {
+     "month": 4,
+     "count": 146,
+     "pct": 2.6
+    },
+    {
+     "month": 5,
+     "count": 88,
+     "pct": 1.5
+    },
+    {
+     "month": 6,
+     "count": 162,
+     "pct": 2.8
+    },
+    {
+     "month": 7,
+     "count": 312,
+     "pct": 5.5
+    },
+    {
+     "month": 8,
+     "count": 106,
+     "pct": 1.9
+    },
+    {
+     "month": 9,
+     "count": 138,
+     "pct": 2.4
+    },
+    {
+     "month": 10,
+     "count": 151,
+     "pct": 2.7
+    },
+    {
+     "month": 11,
+     "count": 89,
+     "pct": 1.6
+    },
+    {
+     "month": 12,
+     "count": 166,
+     "pct": 2.9
+    }
+   ],
+   "total": 5694,
+   "peak_month": 1,
+   "peak_pct": 73.4,
+   "peak_count": 4182,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "month of FORM_PLAN_YEAR_BEGIN_DATE over the plans insured by this carrier",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "broker_compensation": {
+   "plans_with_schedule_a": 5694,
+   "plans_reporting": 4221,
+   "share_reporting_pct": 74.1,
+   "excluded_implausible_plans": 0,
+   "total_commissions": 194851636,
+   "total_fees": 629229,
+   "total": 195480865,
+   "median_per_reporting_plan": 26485,
+   "denominator": "plans with a Schedule A",
+   "prior": {
+    "plans_with_schedule_a": 5681,
+    "total": 189746506,
+    "share_reporting_pct": 75.1
+   },
+   "yoy_total": {
+    "current": 195480865,
+    "prior": 189746506,
+    "change": 5734359,
+    "change_pct": 3.0
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "INS_BROKER_COMM_TOT_AMT + INS_BROKER_FEES_TOT_AMT on this carrier's Schedule A rows, summed per plan; reporting = sum above zero; median over reporting plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  }
+ }
+}

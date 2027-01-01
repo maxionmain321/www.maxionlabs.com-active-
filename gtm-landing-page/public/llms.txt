@@ -194,6 +194,7 @@ Each page carries numbers built from the Department of Labor Form 5500 and Sched
 - UnitedHealthcare employee benefits plans, states, renewal months and broker pay: https://www.maxionlabs.com/data/benefits-carriers/unitedhealthcare (CSV: https://www.maxionlabs.com/data/benefits-carriers/unitedhealthcare.csv)
 - United of Omaha Life Insurance Company employee benefits plans, states, renewal months and broker pay: https://www.maxionlabs.com/data/benefits-carriers/united-of-omaha (CSV: https://www.maxionlabs.com/data/benefits-carriers/united-of-omaha.csv)
 - Unum employee benefits plans, states, renewal months and broker pay: https://www.maxionlabs.com/data/benefits-carriers/unum (CSV: https://www.maxionlabs.com/data/benefits-carriers/unum.csv)
+- Kaiser Foundation Health Plan, Inc. employee benefits plans, states, renewal months and broker pay: https://www.maxionlabs.com/data/benefits-carriers/kaiser-foundation-health-plan (CSV: https://www.maxionlabs.com/data/benefits-carriers/kaiser-foundation-health-plan.csv)
 - All carriers in one table (CSV): https://www.maxionlabs.com/data/benefits-carriers/carriers.csv
 
 ## Employee benefits data by industry
@@ -392,6 +393,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/benefits-carriers/unitedhealthcare.md
 - https://www.maxionlabs.com/data/benefits-carriers/united-of-omaha.md
 - https://www.maxionlabs.com/data/benefits-carriers/unum.md
+- https://www.maxionlabs.com/data/benefits-carriers/kaiser-foundation-health-plan.md
 - https://www.maxionlabs.com/data/employee-benefits/industry.md
 - https://www.maxionlabs.com/data/employee-benefits/industry/manufacturing.md
 - https://www.maxionlabs.com/data/employee-benefits/industry/health-care-social-assistance.md
