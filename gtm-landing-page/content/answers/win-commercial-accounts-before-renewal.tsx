@@ -36,7 +36,7 @@ import { CallDataBox } from '@/components/answer/CallDataBox'
  */
 
 export const PUBLISHED = '2026-12-05'
-export const UPDATED = '2026-12-13'
+export const UPDATED = '2027-01-01'
 
 export const PAGE: SitePage = {
   path: '/win-commercial-accounts-before-renewal',
@@ -192,7 +192,8 @@ export const CONTENT: AnswerPageProps = {
           <p>
             The letter goes on the owner&apos;s letterhead, names the carrier and the policy numbers, and carries the
             signer&apos;s name, title and date. It is never backdated. Hylant says most letters let the owner change their mind within 5 to 10 days.
-            Chubb says the old broker keeps the full commission on the current term, and the new broker takes on the E&O exposure.
+            Chubb says the old broker keeps the full commission on the current term, and the new broker takes on the E&O exposure.{' '}
+            <a href="/broker-of-record-letter" className={LINK}>A sample letter and each insurer&apos;s rule</a> are on their own page.
           </p>
           <p>
             The dirty version is a BOR filed days before renewal on the back of the incumbent&apos;s own applications. The Big

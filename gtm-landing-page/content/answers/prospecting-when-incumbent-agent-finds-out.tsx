@@ -23,7 +23,7 @@ import { CallDataBox } from '@/components/answer/CallDataBox'
  */
 
 export const PUBLISHED = '2026-11-30'
-export const UPDATED = '2026-12-13'
+export const UPDATED = '2027-01-01'
 
 export const PAGE: SitePage = {
   path: '/prospecting-when-incumbent-agent-finds-out',
@@ -192,7 +192,11 @@ export const CONTENT: AnswerPageProps = {
           <p>
             Stay polite and don&apos;t escalate. Don&apos;t ask the owner to keep it quiet and don&apos;t trade stories about the
             other agent. An owner who sees you handle it calmly is more likely to call you back at the next renewal than one
-            who watched a fight.
+            who watched a fight. If they move, it takes a{' '}
+            <a href="/broker-of-record-letter" className={LINK}>
+              broker of record letter
+            </a>
+            .
           </p>
           <p>
             If the incumbent, or your own old employer, points at a contract and says you can&apos;t talk to this account, don&apos;t

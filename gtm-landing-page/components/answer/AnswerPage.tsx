@@ -58,13 +58,15 @@ export type ComparisonTableProps = {
   rows: { label: string; cells: React.ReactNode[] }[]
   /** Break out of the text column on desktop so a 6+ column table shows without a sideways scroll. */
   wide?: boolean
+  /** Heading over the row labels. */
+  rowHeader?: string
 }
 
 /**
  * A plain HTML comparison table for a section body. Server-rendered, so AI crawlers (which run no JavaScript)
  * see every cell in the initial HTML. Scrolls sideways on a phone instead of breaking the layout.
  */
-export function ComparisonTable({ caption, columns, rows, wide = false }: ComparisonTableProps) {
+export function ComparisonTable({ caption, columns, rows, wide = false, rowHeader = 'Compare on' }: ComparisonTableProps) {
   return (
     <div className={`-mx-6 px-6 lg:mx-0 lg:px-0 overflow-x-auto ${wide ? 'lg:w-[min(1120px,calc(100vw_-_8rem))]' : ''}`}>
       <table data-testid="comparison-table" className={`min-w-[720px] w-full border-collapse text-sm ${INK}`}>
@@ -72,7 +74,7 @@ export function ComparisonTable({ caption, columns, rows, wide = false }: Compar
         <thead>
           <tr className={`border-b-2 ${LINE}`}>
             <th scope="col" className="text-left align-bottom py-2 pr-3 font-mono text-[11px] tracking-[0.18em] uppercase">
-              <span className={MUTED}>Compare on</span>
+              <span className={MUTED}>{rowHeader}</span>
             </th>
             {columns.map((c) => (
               <th key={c} scope="col" className={`text-left align-bottom py-2 px-3 ${SERIF} text-base font-medium`}>

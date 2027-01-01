@@ -11,6 +11,7 @@ export const GUIDE_LINKS: { path: string; label: string }[] = [
   { path: '/hire-producer-or-book-meetings', label: 'Producer compensation or more meetings?' },
   { path: '/commercial-insurance-leads', label: 'Are commercial insurance leads worth it?' },
   { path: '/trucking-insurance-leads', label: 'Trucking insurance leads' },
+  { path: '/broker-of-record-letter', label: 'Broker of record letter' },
   { path: '/why-insurance-agency-stopped-growing', label: 'Why an agency stops growing' },
   { path: '/insurance-agency-valuation', label: 'New business and agency valuation' },
   { path: '/abstrakt-alternative', label: 'Maxionlabs and Abstrakt compared' },

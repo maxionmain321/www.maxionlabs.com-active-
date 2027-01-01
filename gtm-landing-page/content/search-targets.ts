@@ -43,6 +43,25 @@ const SERP_DATE = '2026-11-16'
 
 export const SEARCH_TARGETS: SearchTarget[] = [
   {
+    query: 'broker of record letter',
+    side: 'mixed',
+    evidence: {
+      autocomplete: ['broker of record letter', 'broker of record letter template', 'broker of record letter sample', 'broker of record letter example', 'broker of record letter insurance', 'broker of record letter acord'],
+      other:
+        'Also returned 2027-01-01: "bor letter insurance", "insurance broker of record letter template", "rescind broker of record letter sample". Bing showed 161 searches in the 10 weeks to 2026-12-19 (MAX-738, 2026-12-30). Search Console, 2026-10-01 to 12-31: no impressions for any "of record", BOR or AOR query.',
+    },
+    checked: '2027-01-01',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        '8 organic results: 4 are written for agents and brokers (Chubb guidelines "to assist brokers", a WIAA agents association sample "moving business to your Agency", a CDPHP broker form, Agentero "for agents"), 4 explain the letter to policyholders (Hylant, Investopedia, AOPA, The Coyle Group). None is for job seekers or life and health agents.',
+      checked: '2027-01-01',
+    },
+    page: '/broker-of-record-letter',
+  },
+  {
     query: 'trucking insurance leads',
     side: 'mixed',
     evidence: {
@@ -1016,6 +1035,9 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   // Daily keyword page 2026-12-31. Google autocomplete returned "trucking insurance leads", "commercial trucking insurance leads" and
   // "best trucking insurance leads". No volume number: Max chose the free way (2026-12-30), Search Console decides 28 days later.
   '/trucking-insurance-leads',
+  // Daily keyword page 2027-01-01. Google autocomplete returned "broker of record letter" with its template, sample, example and
+  // insurance variants. No paid volume number: Max chose the free way (2026-12-30), Search Console decides 28 days later.
+  '/broker-of-record-letter',
   // /best/ batch 1b, Max approved 2026-12-13 (brief C7): AI-answer targets. Autocomplete empty, no volume measured.
   '/best/outsourced-sdr-companies-for-insurance-agencies',
   '/best/lead-generation-companies-for-commercial-insurance',

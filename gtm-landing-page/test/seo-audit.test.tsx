@@ -48,6 +48,8 @@ import ProducerPayPage from '@/app/commercial-insurance-producer-pay-structure/p
 import { CONTENT as producerPayContent } from '@/content/answers/commercial-insurance-producer-pay-structure'
 import TruckingLeadsPage from '@/app/trucking-insurance-leads/page'
 import { CONTENT as truckingLeadsContent } from '@/content/answers/trucking-insurance-leads'
+import BrokerOfRecordPage from '@/app/broker-of-record-letter/page'
+import { CONTENT as brokerOfRecordContent } from '@/content/answers/broker-of-record-letter'
 import WinBeforeRenewalPage from '@/app/win-commercial-accounts-before-renewal/page'
 import { CONTENT as winBeforeRenewalContent } from '@/content/answers/win-commercial-accounts-before-renewal'
 import ColdEmailAgencyPage from '@/app/cold-email-commercial-insurance-agency/page'
@@ -136,6 +138,7 @@ const GUIDES: Guide[] = [
   { path: '/owner-top-producer-add-outbound', make: () => <OwnerTopProducerPage />, content: ownerTopProducerContent, firstCommitted: '2026-11-30' },
   { path: '/commercial-insurance-producer-pay-structure', make: () => <ProducerPayPage />, content: producerPayContent, firstCommitted: '2026-12-05' },
   { path: '/trucking-insurance-leads', make: () => <TruckingLeadsPage />, content: truckingLeadsContent, firstCommitted: '2026-12-31' },
+  { path: '/broker-of-record-letter', make: () => <BrokerOfRecordPage />, content: brokerOfRecordContent, firstCommitted: '2027-01-01' },
   { path: '/win-commercial-accounts-before-renewal', make: () => <WinBeforeRenewalPage />, content: winBeforeRenewalContent, firstCommitted: '2026-12-05' },
   { path: '/cold-email-commercial-insurance-agency', make: () => <ColdEmailAgencyPage />, content: coldEmailAgencyContent, firstCommitted: '2026-12-05' },
 ]
