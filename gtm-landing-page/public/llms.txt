@@ -182,6 +182,7 @@ Each page carries numbers built from FMCSA open data for one liability insurer (
 - Sentry Select Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/sentry-select-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/sentry-select-insurance-company.csv)
 - Acuity, A Mutual Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/acuity-a-mutual-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/acuity-a-mutual-insurance-company.csv)
 - Progressive Express Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/progressive-express-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/progressive-express-insurance-company.csv)
+- Highlander Specialty Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/highlander-specialty-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/highlander-specialty-insurance-company.csv)
 - All insurers in one table (CSV): https://www.maxionlabs.com/data/trucking-insurers/insurers.csv
 
 ## Benefits carriers by plans insured
@@ -382,6 +383,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/trucking-insurers/sentry-select-insurance-company.md
 - https://www.maxionlabs.com/data/trucking-insurers/acuity-a-mutual-insurance-company.md
 - https://www.maxionlabs.com/data/trucking-insurers/progressive-express-insurance-company.md
+- https://www.maxionlabs.com/data/trucking-insurers/highlander-specialty-insurance-company.md
 - https://www.maxionlabs.com/data/benefits-carriers.md
 - https://www.maxionlabs.com/data/benefits-carriers/metlife.md
 - https://www.maxionlabs.com/data/benefits-carriers/vision-service-plan.md
