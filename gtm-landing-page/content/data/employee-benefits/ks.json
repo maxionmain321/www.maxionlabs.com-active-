@@ -1,0 +1,315 @@
+{
+ "state": "KS",
+ "state_name": "Kansas",
+ "pulled_at": "2026-12-13T16:19:26Z",
+ "plan_year": 2024,
+ "prior_plan_year": 2023,
+ "data_through": "2026-11-24",
+ "rank_by_welfare_plans": 32,
+ "states_ranked": 51,
+ "metrics": {
+  "welfare_plans": {
+   "value": 781,
+   "health_plans": 637,
+   "share_of_us_pct": 1.0,
+   "us_total": 81335,
+   "yoy": {
+    "current": 781,
+    "prior": 831,
+    "change": -50,
+    "change_pct": -6.0
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "F_5500_2024_Latest rows with TYPE_WELFARE_BNFT_CODE not empty, TYPE_PENSION_BNFT_CODE empty, FORM_PLAN_YEAR_BEGIN_DATE in 2024, sponsor state KS (mail address, else location)",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "size_bands": {
+   "total": 781,
+   "bands": [
+    {
+     "band": "under 100",
+     "count": 33,
+     "pct": 4.2
+    },
+    {
+     "band": "100-199",
+     "count": 333,
+     "pct": 42.6
+    },
+    {
+     "band": "200-499",
+     "count": 249,
+     "pct": 31.9
+    },
+    {
+     "band": "500-999",
+     "count": 75,
+     "pct": 9.6
+    },
+    {
+     "band": "1,000-4,999",
+     "count": 78,
+     "pct": 10.0
+    },
+    {
+     "band": "5,000+",
+     "count": 13,
+     "pct": 1.7
+    },
+    {
+     "band": "not reported",
+     "count": 0,
+     "pct": 0.0
+    }
+   ],
+   "median_participants": 209,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "TOT_PARTCP_BOY_CNT bands over the KS welfare plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "renewal_months": {
+   "months": [
+    {
+     "month": 1,
+     "count": 515,
+     "pct": 65.9
+    },
+    {
+     "month": 2,
+     "count": 18,
+     "pct": 2.3
+    },
+    {
+     "month": 3,
+     "count": 18,
+     "pct": 2.3
+    },
+    {
+     "month": 4,
+     "count": 22,
+     "pct": 2.8
+    },
+    {
+     "month": 5,
+     "count": 29,
+     "pct": 3.7
+    },
+    {
+     "month": 6,
+     "count": 38,
+     "pct": 4.9
+    },
+    {
+     "month": 7,
+     "count": 53,
+     "pct": 6.8
+    },
+    {
+     "month": 8,
+     "count": 21,
+     "pct": 2.7
+    },
+    {
+     "month": 9,
+     "count": 18,
+     "pct": 2.3
+    },
+    {
+     "month": 10,
+     "count": 29,
+     "pct": 3.7
+    },
+    {
+     "month": 11,
+     "count": 13,
+     "pct": 1.7
+    },
+    {
+     "month": 12,
+     "count": 7,
+     "pct": 0.9
+    }
+   ],
+   "total": 781,
+   "peak_month": 1,
+   "peak_pct": 65.9,
+   "peak_count": 515,
+   "datasets": [
+    "F_5500_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "month of FORM_PLAN_YEAR_BEGIN_DATE over the KS welfare plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "carriers": {
+   "plans_with_schedule_a": 740,
+   "distinct_carriers": 273,
+   "persons_rows_excluded": 3,
+   "by_plans": [
+    {
+     "carrier": "DELTA DENTAL OF KANSAS, INC.",
+     "plans": 209,
+     "persons": 51202
+    },
+    {
+     "carrier": "VISION SERVICE PLAN",
+     "plans": 114,
+     "persons": 108730
+    },
+    {
+     "carrier": "BLUE CROSS AND BLUE SHIELD OF KANSAS",
+     "plans": 112,
+     "persons": 41778
+    },
+    {
+     "carrier": "UNITED OF OMAHA LIFE INSURANCE COMPANY",
+     "plans": 106,
+     "persons": 60765
+    },
+    {
+     "carrier": "SURENCY LIFE AND HEALTH",
+     "plans": 94,
+     "persons": 31250
+    },
+    {
+     "carrier": "MetLife (including Metropolitan Life)",
+     "plans": 92,
+     "persons": 137643
+    },
+    {
+     "carrier": "SUN LIFE ASSURANCE COMPANY OF CANADA",
+     "plans": 71,
+     "persons": 34416
+    },
+    {
+     "carrier": "Unum (including First Unum)",
+     "plans": 54,
+     "persons": 29769
+    },
+    {
+     "carrier": "HARTFORD LIFE AND ACCIDENT",
+     "plans": 50,
+     "persons": 58866
+    },
+    {
+     "carrier": "THE GUARDIAN LIFE INSURANCE COMPANY OF AMERICA",
+     "plans": 48,
+     "persons": 23036
+    }
+   ],
+   "by_persons": [
+    {
+     "carrier": "MetLife (including Metropolitan Life)",
+     "plans": 92,
+     "persons": 137643
+    },
+    {
+     "carrier": "NATIONAL UNION FIRE INS CO OF PITTSBURGH, PA",
+     "plans": 2,
+     "persons": 136954
+    },
+    {
+     "carrier": "VISION SERVICE PLAN",
+     "plans": 114,
+     "persons": 108730
+    },
+    {
+     "carrier": "LIFE INSURANCE COMPANY OF NORTH AMERICA",
+     "plans": 35,
+     "persons": 81916
+    },
+    {
+     "carrier": "UNITED OF OMAHA LIFE INSURANCE COMPANY",
+     "plans": 106,
+     "persons": 60765
+    },
+    {
+     "carrier": "ZURICH AMERICAN INSURANCE COMPANY",
+     "plans": 12,
+     "persons": 59545
+    },
+    {
+     "carrier": "HARTFORD LIFE AND ACCIDENT",
+     "plans": 50,
+     "persons": 58866
+    },
+    {
+     "carrier": "DELTA DENTAL OF KANSAS, INC.",
+     "plans": 209,
+     "persons": 51202
+    },
+    {
+     "carrier": "FIDELITY SECURITY LIFE INSURANCE COMPANY",
+     "plans": 20,
+     "persons": 50337
+    },
+    {
+     "carrier": "RELIASTAR LIFE INSURANCE COMPANY",
+     "plans": 16,
+     "persons": 44673
+    }
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "Schedule A rows joined on ACK_ID to the KS welfare plans, exact duplicates dropped; plans = distinct ACK_ID per carrier, persons = sum of INS_PRSN_COVERED_EOY_CNT",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  },
+  "broker_compensation": {
+   "plans_with_schedule_a": 740,
+   "plans_reporting": 674,
+   "share_reporting_pct": 91.1,
+   "excluded_implausible_plans": 0,
+   "total_commissions": 39977642,
+   "total_fees": 14184223,
+   "total": 54161865,
+   "median_per_reporting_plan": 37548,
+   "denominator": "plans with a Schedule A",
+   "prior": {
+    "plans_with_schedule_a": 773,
+    "total": 51851060,
+    "share_reporting_pct": 90.7
+   },
+   "yoy_total": {
+    "current": 54161865,
+    "prior": 51851060,
+    "change": 2310805,
+    "change_pct": 4.5
+   },
+   "yoy_plans_with_schedule_a": {
+    "current": 740,
+    "prior": 773,
+    "change": -33,
+    "change_pct": -4.3
+   },
+   "prior_datasets": [
+    "F_5500_2023_Latest",
+    "F_SCH_A_2023_Latest"
+   ],
+   "datasets": [
+    "F_5500_2024_Latest",
+    "F_SCH_A_2024_Latest"
+   ],
+   "plan_year": 2024,
+   "query": "INS_BROKER_COMM_TOT_AMT + INS_BROKER_FEES_TOT_AMT summed per plan over its Schedule A rows; reporting = sum above zero; median over reporting plans",
+   "pulled_at": "2026-12-13T16:19:26Z",
+   "data_through": "2026-11-24"
+  }
+ }
+}
