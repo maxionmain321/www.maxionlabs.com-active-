@@ -1,0 +1,263 @@
+{
+ "slug": "progressive-express-insurance-company",
+ "insurer": "Progressive Express Insurance Company",
+ "legal_names": [
+  "PROGRESSIVE EXPRESS INSURANCE COMPANY"
+ ],
+ "pulled_at": "2026-12-14T00:21:43Z",
+ "last_full_month": "2026-11",
+ "rank_by_carriers": 17,
+ "insurers_ranked": 643,
+ "metrics": {
+  "carriers_insured": {
+   "value": 2121,
+   "us_filings": 165097,
+   "share_of_us_pct": 1.3,
+   "distinct_insurers": 643,
+   "datasets": [
+    "c5y8-a4uz",
+    "az4n-8mr2"
+   ],
+   "query": "active filings ins_type_code='1' AND ins_form_code in (BMC-91,BMC-91X), excess class E dropped, one row per carrier and legal-entity insurer name, carriers with a US census state",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "states": {
+   "total_states": 14,
+   "top": [
+    {
+     "state": "FL",
+     "state_name": "Florida",
+     "carriers": 2042,
+     "state_filings": 9400,
+     "pct": 21.7
+    },
+    {
+     "state": "CA",
+     "state_name": "California",
+     "carriers": 58,
+     "state_filings": 25380,
+     "pct": 0.2
+    },
+    {
+     "state": "OH",
+     "state_name": "Ohio",
+     "carriers": 4,
+     "state_filings": 8079,
+     "pct": 0.0
+    },
+    {
+     "state": "NC",
+     "state_name": "North Carolina",
+     "carriers": 3,
+     "state_filings": 5233,
+     "pct": 0.1
+    },
+    {
+     "state": "CO",
+     "state_name": "Colorado",
+     "carriers": 2,
+     "state_filings": 2156,
+     "pct": 0.1
+    },
+    {
+     "state": "GA",
+     "state_name": "Georgia",
+     "carriers": 2,
+     "state_filings": 5773,
+     "pct": 0.0
+    },
+    {
+     "state": "TN",
+     "state_name": "Tennessee",
+     "carriers": 2,
+     "state_filings": 2917,
+     "pct": 0.1
+    },
+    {
+     "state": "TX",
+     "state_name": "Texas",
+     "carriers": 2,
+     "state_filings": 17945,
+     "pct": 0.0
+    },
+    {
+     "state": "AL",
+     "state_name": "Alabama",
+     "carriers": 1,
+     "state_filings": 1704,
+     "pct": 0.1
+    },
+    {
+     "state": "MI",
+     "state_name": "Michigan",
+     "carriers": 1,
+     "state_filings": 3238,
+     "pct": 0.0
+    }
+   ],
+   "top3_carriers": 2104,
+   "top3_pct": 99.2,
+   "datasets": [
+    "c5y8-a4uz",
+    "az4n-8mr2"
+   ],
+   "query": "same filings, grouped by census phy_state on USDOT; share = insurer carriers in the state over all active liability filings in the state",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "fleet_mix": {
+   "total": 1147,
+   "bands": [
+    {
+     "band": "1",
+     "count": 770,
+     "pct": 67.1
+    },
+    {
+     "band": "2-5",
+     "count": 326,
+     "pct": 28.4
+    },
+    {
+     "band": "6-20",
+     "count": 37,
+     "pct": 3.2
+    },
+    {
+     "band": "21-100",
+     "count": 5,
+     "pct": 0.4
+    },
+    {
+     "band": "101+",
+     "count": 0,
+     "pct": 0.0
+    },
+    {
+     "band": "not reported",
+     "count": 9,
+     "pct": 0.8
+    }
+   ],
+   "datasets": [
+    "az4n-8mr2",
+    "6eyk-hxee",
+    "c5y8-a4uz"
+   ],
+   "query": "power_units bands over this insurer's carriers that are in the active carrier set (census active MC plus authority common or contract active)",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "ended_filings": {
+   "month": "2026-11",
+   "ended": 228,
+   "cancelled": 84,
+   "replaced": 144,
+   "name_change": 0,
+   "replaced_same_insurer": 91,
+   "replaced_other_insurer": 53,
+   "replaced_no_active_filing": 5,
+   "cancelled_insured_elsewhere": 14,
+   "cancelled_no_active_filing": 70,
+   "destinations": [
+    {
+     "insurer": "GEICO Marine Insurance Company",
+     "count": 12
+    },
+    {
+     "insurer": "Universal Casualty Risk Retention Group, Inc",
+     "count": 7
+    },
+    {
+     "insurer": "County Hall Insurance Company Inc., A Risk Retention Group",
+     "count": 4
+    },
+    {
+     "insurer": "Canal Insurance Company",
+     "count": 3
+    },
+    {
+     "insurer": "Accredited Surety and Casualty Company, Inc.",
+     "count": 2
+    }
+   ],
+   "destinations_multiple": 0,
+   "won": {
+    "total": 67,
+    "sources": [
+     {
+      "insurer": "GEICO Marine Insurance Company",
+      "count": 25
+     },
+     {
+      "insurer": "Canal Insurance Company",
+      "count": 8
+     },
+     {
+      "insurer": "Northland Insurance Company",
+      "count": 6
+     },
+     {
+      "insurer": "GEICO General Insurance Company",
+      "count": 4
+     },
+     {
+      "insurer": "Trisura Specialty Insurance Company",
+      "count": 4
+     }
+    ]
+   },
+   "datasets": [
+    "3uet-3z4i",
+    "c5y8-a4uz"
+   ],
+   "query": "history liability filings with cancl_effective_date in 2026-11; stayed or moved compares with the carrier's current active filings in c5y8-a4uz",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  },
+  "trend": {
+   "months": [
+    {
+     "month": "2026-07",
+     "ended": 116,
+     "cancelled": 100,
+     "replaced": 16
+    },
+    {
+     "month": "2026-08",
+     "ended": 134,
+     "cancelled": 51,
+     "replaced": 83
+    },
+    {
+     "month": "2026-09",
+     "ended": 178,
+     "cancelled": 56,
+     "replaced": 122
+    },
+    {
+     "month": "2026-10",
+     "ended": 203,
+     "cancelled": 67,
+     "replaced": 136
+    },
+    {
+     "month": "2026-11",
+     "ended": 228,
+     "cancelled": 84,
+     "replaced": 144
+    }
+   ],
+   "total": 859,
+   "dense_from": "2026-07",
+   "datasets": [
+    "3uet-3z4i"
+   ],
+   "query": "history liability filings by cancl_effective_date month, 2026-07 to 2026-11, CANCEL plus TERM/REPL, excess dropped; the file is dense only from about May 2026",
+   "pulled_at": "2026-12-14T00:21:43Z"
+  }
+ },
+ "group": {
+  "slug": "progressive",
+  "name": "Progressive",
+  "naic_group_code": null,
+  "verified": false
+ }
+}
