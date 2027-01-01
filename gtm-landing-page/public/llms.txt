@@ -206,6 +206,7 @@ Each page carries numbers built from the Department of Labor Form 5500 bulk file
 - Construction employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/industry/construction (CSV: https://www.maxionlabs.com/data/employee-benefits/industry/construction.csv)
 - Retail Trade employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/industry/retail-trade (CSV: https://www.maxionlabs.com/data/employee-benefits/industry/retail-trade.csv)
 - Wholesale Trade employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/industry/wholesale-trade (CSV: https://www.maxionlabs.com/data/employee-benefits/industry/wholesale-trade.csv)
+- Other Services (except Public Administration) employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/industry/other-services (CSV: https://www.maxionlabs.com/data/employee-benefits/industry/other-services.csv)
 - All sectors in one table (CSV): https://www.maxionlabs.com/data/employee-benefits/industry/sectors.csv
 
 ## Contractor license data by state
@@ -402,6 +403,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/employee-benefits/industry/construction.md
 - https://www.maxionlabs.com/data/employee-benefits/industry/retail-trade.md
 - https://www.maxionlabs.com/data/employee-benefits/industry/wholesale-trade.md
+- https://www.maxionlabs.com/data/employee-benefits/industry/other-services.md
 - https://www.maxionlabs.com/data/contractor-licenses.md
 - https://www.maxionlabs.com/data/contractor-licenses/wa.md
 - https://www.maxionlabs.com/data/contractor-licenses/or.md
