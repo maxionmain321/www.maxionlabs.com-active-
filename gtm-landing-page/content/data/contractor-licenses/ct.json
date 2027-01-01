@@ -1,0 +1,235 @@
+{
+ "state": "CT",
+ "state_name": "Connecticut",
+ "pulled_at": "2026-12-14T00:19:46Z",
+ "as_of": "2026-12-14",
+ "last_full_month": "2026-11",
+ "board": {
+  "name": "Connecticut Department of Consumer Protection",
+  "url": "https://data.ct.gov/d/ngch-56tr",
+  "noun": "contractor credentials",
+  "unit": "credentials",
+  "sources": [
+   {
+    "label": "Connecticut State Licenses and Credentials, data.ct.gov dataset ngch-56tr",
+    "url": "https://data.ct.gov/d/ngch-56tr"
+   },
+   {
+    "label": "Connecticut State Licensing and Credentialing Organizations, dataset hips-b95a",
+    "url": "https://data.ct.gov/d/hips-b95a"
+   },
+   {
+    "label": "Connecticut open data portal",
+    "url": "https://data.ct.gov/"
+   }
+  ]
+ },
+ "metrics": {
+  "active": {
+   "value": 45613,
+   "unit": "credentials",
+   "classes": [
+    {
+     "label": "Home improvement contractor",
+     "count": 24711,
+     "pct": 54.2
+    },
+    {
+     "label": "Electrical unlimited contractor",
+     "count": 5398,
+     "pct": 11.8
+    },
+    {
+     "label": "New home construction contractor",
+     "count": 3101,
+     "pct": 6.8
+    },
+    {
+     "label": "Plumbing & piping unlimited contractor",
+     "count": 2586,
+     "pct": 5.7
+    },
+    {
+     "label": "Heating, piping & cooling unlimited contractor",
+     "count": 2100,
+     "pct": 4.6
+    },
+    {
+     "label": "Major contractor",
+     "count": 1906,
+     "pct": 4.2
+    },
+    {
+     "label": "Heating, piping & cooling limited contractor",
+     "count": 1648,
+     "pct": 3.6
+    },
+    {
+     "label": "Plumbing & piping limited contractor",
+     "count": 1135,
+     "pct": 2.5
+    }
+   ],
+   "class_count": 27,
+   "datasets": [
+    "data.ct.gov ngch-56tr"
+   ],
+   "query": "credential in the contractor set (home improvement, new home construction, major, electrical, plumbing, heating, sheet metal and similar contractor credentials; asbestos and lead excluded) with status ACTIVE; issue = issuedate",
+   "pulled_at": "2026-12-14T00:19:46Z"
+  },
+  "new": {
+   "months": [
+    {
+     "month": "2025-12",
+     "count": 255
+    },
+    {
+     "month": "2026-01",
+     "count": 290
+    },
+    {
+     "month": "2026-02",
+     "count": 361
+    },
+    {
+     "month": "2026-03",
+     "count": 561
+    },
+    {
+     "month": "2026-04",
+     "count": 568
+    },
+    {
+     "month": "2026-05",
+     "count": 467
+    },
+    {
+     "month": "2026-06",
+     "count": 442
+    },
+    {
+     "month": "2026-07",
+     "count": 433
+    },
+    {
+     "month": "2026-08",
+     "count": 409
+    },
+    {
+     "month": "2026-09",
+     "count": 453
+    },
+    {
+     "month": "2026-10",
+     "count": 356
+    },
+    {
+     "month": "2026-11",
+     "count": 330
+    }
+   ],
+   "last_full_month": {
+    "month": "2026-11",
+    "count": 330
+   },
+   "total": 4925,
+   "prior_total": 3450,
+   "top_classes": [
+    {
+     "label": "Home improvement contractor",
+     "count": 3673
+    },
+    {
+     "label": "New home construction contractor",
+     "count": 490
+    },
+    {
+     "label": "Electrical unlimited contractor",
+     "count": 196
+    },
+    {
+     "label": "Major contractor",
+     "count": 185
+    },
+    {
+     "label": "Plumbing & piping unlimited contractor",
+     "count": 105
+    }
+   ],
+   "datasets": [
+    "data.ct.gov ngch-56tr"
+   ],
+   "query": "records grouped by issue date month (last 12 full months and the 12 before); survivors only: credential in the contractor set (home improvement, new home construction, major, electrical, plumbing, heating, sheet metal and similar contractor credentials; asbestos and lead excluded) with status ACTIVE; issue = issuedate",
+   "pulled_at": "2026-12-14T00:19:46Z"
+  },
+  "expiring": {
+   "window_days": 90,
+   "total": 73,
+   "pct_of_active": 0.2,
+   "buckets": [
+    {
+     "label": "0 to 30 days",
+     "count": 21
+    },
+    {
+     "label": "31 to 60 days",
+     "count": 22
+    },
+    {
+     "label": "61 to 90 days",
+     "count": 30
+    }
+   ],
+   "top_classes": [
+    {
+     "label": "Demolition contractor",
+     "count": 73
+    }
+   ],
+   "datasets": [
+    "data.ct.gov ngch-56tr"
+   ],
+   "query": "active records with an expiration date 0 to 90 days after the pull date",
+   "pulled_at": "2026-12-14T00:19:46Z"
+  },
+  "places": {
+   "kind": "city",
+   "distinct": 1983,
+   "reporting": 45609,
+   "top": [
+    {
+     "place": "Stamford",
+     "count": 1457,
+     "pct": 3.2
+    },
+    {
+     "place": "Norwalk",
+     "count": 1118,
+     "pct": 2.5
+    },
+    {
+     "place": "Danbury",
+     "count": 1108,
+     "pct": 2.4
+    },
+    {
+     "place": "Bridgeport",
+     "count": 1029,
+     "pct": 2.3
+    },
+    {
+     "place": "Waterbury",
+     "count": 986,
+     "pct": 2.2
+    }
+   ],
+   "datasets": [
+    "data.ct.gov ngch-56tr"
+   ],
+   "query": "city on the record",
+   "pulled_at": "2026-12-14T00:19:46Z"
+  }
+ },
+ "rank_by_active": 3,
+ "states_ranked": 6
+}

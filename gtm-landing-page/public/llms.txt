@@ -209,6 +209,7 @@ Each page carries numbers built from the Department of Labor Form 5500 bulk file
 Each page carries numbers built from one state licensing board public file (active licences by class, licences expiring in 90 days, new licences by month, bond and insurance where published), with a CSV of every number on the page.
 - Washington contractor licenses by class, expiring and new: https://www.maxionlabs.com/data/contractor-licenses/wa (CSV: https://www.maxionlabs.com/data/contractor-licenses/wa.csv)
 - Oregon contractor licenses by class, expiring and new: https://www.maxionlabs.com/data/contractor-licenses/or (CSV: https://www.maxionlabs.com/data/contractor-licenses/or.csv)
+- Connecticut contractor licenses by class, expiring and new: https://www.maxionlabs.com/data/contractor-licenses/ct (CSV: https://www.maxionlabs.com/data/contractor-licenses/ct.csv)
 - All states in one table (CSV): https://www.maxionlabs.com/data/contractor-licenses/states.csv
 <!-- /generated:data-sections -->
 
@@ -398,6 +399,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/contractor-licenses.md
 - https://www.maxionlabs.com/data/contractor-licenses/wa.md
 - https://www.maxionlabs.com/data/contractor-licenses/or.md
+- https://www.maxionlabs.com/data/contractor-licenses/ct.md
 <!-- /generated:data-md -->
 
 ## Research
