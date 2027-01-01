@@ -156,6 +156,7 @@ Each page carries numbers built from the Department of Labor Form 5500 bulk file
 - Oklahoma employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/ok (CSV: https://www.maxionlabs.com/data/employee-benefits/ok.csv)
 - Louisiana employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/la (CSV: https://www.maxionlabs.com/data/employee-benefits/la.csv)
 - Utah employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/ut (CSV: https://www.maxionlabs.com/data/employee-benefits/ut.csv)
+- South Carolina employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/sc (CSV: https://www.maxionlabs.com/data/employee-benefits/sc.csv)
 - Wyoming employee benefits plans, renewal months, carriers and broker pay: https://www.maxionlabs.com/data/employee-benefits/wy (CSV: https://www.maxionlabs.com/data/employee-benefits/wy.csv)
 - All states in one table (CSV): https://www.maxionlabs.com/data/employee-benefits/states.csv
 
@@ -355,6 +356,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/employee-benefits/ok.md
 - https://www.maxionlabs.com/data/employee-benefits/la.md
 - https://www.maxionlabs.com/data/employee-benefits/ut.md
+- https://www.maxionlabs.com/data/employee-benefits/sc.md
 - https://www.maxionlabs.com/data/employee-benefits/wy.md
 - https://www.maxionlabs.com/data/trucking-insurers.md
 - https://www.maxionlabs.com/data/trucking-insurers/progressive.md
