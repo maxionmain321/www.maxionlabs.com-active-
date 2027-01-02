@@ -224,6 +224,7 @@ Each page carries numbers built from one state licensing board public file (acti
 ## Business counts by industry
 Each page carries numbers built from Census County Business Patterns for one industry (establishments, employees, annual payroll, establishments by employee size class, top states), with a CSV of every number on the page.
 - Restaurants and Other Eating Places business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/restaurants-and-other-eating-places (CSV: https://www.maxionlabs.com/data/business-counts/restaurants-and-other-eating-places.csv)
+- Real Estate business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/real-estate (CSV: https://www.maxionlabs.com/data/business-counts/real-estate.csv)
 - All industries in one table (CSV): https://www.maxionlabs.com/data/business-counts/industries.csv
 <!-- /generated:data-sections -->
 
@@ -424,6 +425,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/contractor-licenses/ct.md
 - https://www.maxionlabs.com/data/business-counts.md
 - https://www.maxionlabs.com/data/business-counts/restaurants-and-other-eating-places.md
+- https://www.maxionlabs.com/data/business-counts/real-estate.md
 <!-- /generated:data-md -->
 
 ## Research
