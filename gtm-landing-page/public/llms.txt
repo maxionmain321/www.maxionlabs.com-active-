@@ -185,6 +185,7 @@ Each page carries numbers built from FMCSA open data for one liability insurer (
 - Progressive Express Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/progressive-express-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/progressive-express-insurance-company.csv)
 - Highlander Specialty Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/highlander-specialty-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/highlander-specialty-insurance-company.csv)
 - National Interstate Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/national-interstate-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/national-interstate-insurance-company.csv)
+- MS Transverse Specialty Insurance Company trucking carriers, states, fleet size and filings that ended: https://www.maxionlabs.com/data/trucking-insurers/ms-transverse-specialty-insurance-company (CSV: https://www.maxionlabs.com/data/trucking-insurers/ms-transverse-specialty-insurance-company.csv)
 - All insurers in one table (CSV): https://www.maxionlabs.com/data/trucking-insurers/insurers.csv
 
 ## Benefits carriers by plans insured
@@ -390,6 +391,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/trucking-insurers/progressive-express-insurance-company.md
 - https://www.maxionlabs.com/data/trucking-insurers/highlander-specialty-insurance-company.md
 - https://www.maxionlabs.com/data/trucking-insurers/national-interstate-insurance-company.md
+- https://www.maxionlabs.com/data/trucking-insurers/ms-transverse-specialty-insurance-company.md
 - https://www.maxionlabs.com/data/benefits-carriers.md
 - https://www.maxionlabs.com/data/benefits-carriers/metlife.md
 - https://www.maxionlabs.com/data/benefits-carriers/vision-service-plan.md
