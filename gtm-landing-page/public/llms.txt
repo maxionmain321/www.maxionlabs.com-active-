@@ -229,6 +229,7 @@ Each page carries numbers built from Census County Business Patterns for one ind
 - Offices of Physicians business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/offices-of-physicians (CSV: https://www.maxionlabs.com/data/business-counts/offices-of-physicians.csv)
 - Residential Building Construction business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/residential-building-construction (CSV: https://www.maxionlabs.com/data/business-counts/residential-building-construction.csv)
 - Building Equipment Contractors business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/building-equipment-contractors (CSV: https://www.maxionlabs.com/data/business-counts/building-equipment-contractors.csv)
+- Truck Transportation business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/truck-transportation (CSV: https://www.maxionlabs.com/data/business-counts/truck-transportation.csv)
 - All industries in one table (CSV): https://www.maxionlabs.com/data/business-counts/industries.csv
 <!-- /generated:data-sections -->
 
@@ -434,6 +435,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/business-counts/offices-of-physicians.md
 - https://www.maxionlabs.com/data/business-counts/residential-building-construction.md
 - https://www.maxionlabs.com/data/business-counts/building-equipment-contractors.md
+- https://www.maxionlabs.com/data/business-counts/truck-transportation.md
 <!-- /generated:data-md -->
 
 ## Research
