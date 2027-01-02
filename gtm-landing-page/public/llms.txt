@@ -226,6 +226,7 @@ Each page carries numbers built from Census County Business Patterns for one ind
 - Restaurants and Other Eating Places business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/restaurants-and-other-eating-places (CSV: https://www.maxionlabs.com/data/business-counts/restaurants-and-other-eating-places.csv)
 - Real Estate business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/real-estate (CSV: https://www.maxionlabs.com/data/business-counts/real-estate.csv)
 - Merchant Wholesalers, Durable Goods business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/merchant-wholesalers-durable-goods (CSV: https://www.maxionlabs.com/data/business-counts/merchant-wholesalers-durable-goods.csv)
+- Offices of Physicians business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/offices-of-physicians (CSV: https://www.maxionlabs.com/data/business-counts/offices-of-physicians.csv)
 - All industries in one table (CSV): https://www.maxionlabs.com/data/business-counts/industries.csv
 <!-- /generated:data-sections -->
 
@@ -428,6 +429,7 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/business-counts/restaurants-and-other-eating-places.md
 - https://www.maxionlabs.com/data/business-counts/real-estate.md
 - https://www.maxionlabs.com/data/business-counts/merchant-wholesalers-durable-goods.md
+- https://www.maxionlabs.com/data/business-counts/offices-of-physicians.md
 <!-- /generated:data-md -->
 
 ## Research
