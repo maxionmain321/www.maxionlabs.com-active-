@@ -58,6 +58,7 @@ Maxionlabs serves independent commercial insurance agencies only (commercial P&C
 - Benefits carrier data, the insurers ranked by the employee benefits plans they appear on, with their states, plan sizes, renewal months and broker pay, from Department of Labor Form 5500 data (hub, CSV per carrier): https://www.maxionlabs.com/data/benefits-carriers
 - Employee benefits plan data by industry sector, health and welfare plans filing a Form 5500, renewal months, Schedule A carriers, states and broker pay, from Department of Labor data (hub, CSV per sector): https://www.maxionlabs.com/data/employee-benefits/industry
 - Contractor license data by state, active licences by class, licences expiring in 90 days, new licences, bonds and insurance where the board publishes them, from state licensing board files (hub, CSV per state): https://www.maxionlabs.com/data/contractor-licenses
+- Business counts by industry, establishments, employees, payroll per employee and size classes for 20 industries commercial agencies write, from Census County Business Patterns (hub, CSV per industry): https://www.maxionlabs.com/data/business-counts
 <!-- /generated:data-hubs -->
 
 ## Links
@@ -218,6 +219,11 @@ Each page carries numbers built from one state licensing board public file (acti
 - Oregon contractor licenses by class, expiring and new: https://www.maxionlabs.com/data/contractor-licenses/or (CSV: https://www.maxionlabs.com/data/contractor-licenses/or.csv)
 - Connecticut contractor licenses by class, expiring and new: https://www.maxionlabs.com/data/contractor-licenses/ct (CSV: https://www.maxionlabs.com/data/contractor-licenses/ct.csv)
 - All states in one table (CSV): https://www.maxionlabs.com/data/contractor-licenses/states.csv
+
+## Business counts by industry
+Each page carries numbers built from Census County Business Patterns for one industry (establishments, employees, annual payroll, establishments by employee size class, top states), with a CSV of every number on the page.
+- Restaurants and Other Eating Places business counts, employees, payroll and size classes: https://www.maxionlabs.com/data/business-counts/restaurants-and-other-eating-places (CSV: https://www.maxionlabs.com/data/business-counts/restaurants-and-other-eating-places.csv)
+- All industries in one table (CSV): https://www.maxionlabs.com/data/business-counts/industries.csv
 <!-- /generated:data-sections -->
 
 ## Markdown versions
@@ -414,6 +420,8 @@ Plain Markdown copies of the same pages, generated from the same content at buil
 - https://www.maxionlabs.com/data/contractor-licenses/wa.md
 - https://www.maxionlabs.com/data/contractor-licenses/or.md
 - https://www.maxionlabs.com/data/contractor-licenses/ct.md
+- https://www.maxionlabs.com/data/business-counts.md
+- https://www.maxionlabs.com/data/business-counts/restaurants-and-other-eating-places.md
 <!-- /generated:data-md -->
 
 ## Research
