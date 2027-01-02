@@ -19,8 +19,10 @@ export function bestPageAcceptance(opts: {
   rivalNames: string[]
   /** Distinct hosts each cited source must cover. */
   hosts: string[]
+  /** The day this page was last re-read and updated. */
+  read?: string
 }) {
-  const { path, Page, metadata, providers, rivalNames, hosts } = opts
+  const { path, Page, metadata, providers, rivalNames, hosts, read = '2026-12-13' } = opts
   const url = `https://www.maxionlabs.com${path}`
   const article = (c: HTMLElement) => c.querySelector('article')!
 
@@ -60,7 +62,7 @@ export function bestPageAcceptance(opts: {
       }
     })
 
-    it('lists Maxionlabs first and 4 to 7 relevant providers, every rival cell dated 2026-12-13', () => {
+    it(`lists Maxionlabs first and 4 to 7 relevant providers, every rival cell dated ${read}`, () => {
       const { container } = render(<Page />)
       expect(providers.map((p) => p.name).slice(1)).toEqual(rivalNames)
       expect(rivalNames.length).toBeGreaterThanOrEqual(4)
@@ -69,9 +71,9 @@ export function bestPageAcceptance(opts: {
       expect(rows).toEqual(providers.map((p, i) => `${i + 1}. ${p.name}${i === 0 ? ' (our pick)' : ''}`))
       const rivalCells = container.querySelectorAll('[data-testid="comparison-table"] [data-rival]')
       expect(rivalCells.length).toBe(rivalNames.length * 6)
-      for (const el of rivalCells) expect(el.getAttribute('data-read')).toBe('2026-12-13')
+      for (const el of rivalCells) expect(el.getAttribute('data-read')).toBe(read)
       const items = [...container.querySelectorAll('[data-testid="source-item"] a')]
-      for (const a of items) expect(a.textContent).toMatch(/read 2026-12-13/)
+      for (const a of items) expect(a.textContent).toContain(`read ${read}`)
       const srcHosts = items.map((a) => new URL(a.getAttribute('href')!).hostname)
       for (const h of hosts) expect(srcHosts, h).toContain(h)
       for (const a of items) if (!a.getAttribute('href')!.includes('maxionlabs.com')) expect(a.getAttribute('rel')).toContain('nofollow')
@@ -100,11 +102,11 @@ export function bestPageAcceptance(opts: {
       expect(JSON.stringify(ld)).not.toMatch(/AggregateRating|ratingValue/)
     })
 
-    it('shows the byline, Updated 2026-12-13, Sources reviewed 2026-12-13, 9 or more FAQ items and the booking CTA', () => {
+    it(`shows the byline, Updated ${read}, Sources reviewed ${read}, 9 or more FAQ items and the booking CTA`, () => {
       const { container } = render(<Page />)
       const t = article(container).textContent ?? ''
-      expect(t).toMatch(/Updated 2026-12-13/)
-      expect(t).toMatch(/Sources reviewed 2026-12-13/)
+      expect(t).toContain(`Updated ${read}`)
+      expect(t).toContain(`Sources reviewed ${read}`)
       expect(t).toMatch(/Max Pidvalnyi/)
       const faq = container.querySelectorAll('[data-testid="faq-item"]').length
       expect(faq).toBeGreaterThanOrEqual(9)

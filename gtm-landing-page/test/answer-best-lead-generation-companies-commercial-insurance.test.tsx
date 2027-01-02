@@ -12,12 +12,16 @@ bestPageAcceptance({
   providers: PROVIDERS,
   rivalNames: ['Tivly', 'InsureLeads (getinsureleads.com)', 'Abstrakt Marketing Group', 'CFE Marketing', 'LeadSureX', 'Lead Orchard'],
   hosts: ['tivly.com', 'www.getinsureleads.com', 'www.abstraktmg.com', 'cfemarketingservices.com', 'www.leadsurex.com', 'leadorchard.com', 'www.maxionlabs.com'],
+  read: '2027-01-02',
 })
 
 describe('/best/lead-generation-companies-for-commercial-insurance (page specific)', () => {
   it('registers the route, keeps the title and description in range', () => {
     expect(PAGE.kind).toBe('answer')
-    expect(PAGE.updated).toBe('2026-12-13')
+    expect(PAGE.updated).toBe('2027-01-02')
+    expect(PAGE.title).toBe('Best Lead Generation Companies for Commercial Insurance (2027)')
+    expect(CONTENT.h1).toBe('Best lead generation companies for commercial insurance (2027)')
+    expect(JSON.stringify([PAGE, CONTENT.faq, CONTENT.sources])).not.toMatch(/2026/)
     expect(String(metadata.title).length).toBeLessThanOrEqual(65)
     expect(String(metadata.description).length).toBeLessThan(165)
   })

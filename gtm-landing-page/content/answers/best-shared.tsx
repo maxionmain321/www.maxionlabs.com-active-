@@ -64,10 +64,10 @@ export const COMMON: Record<string, Common> = {
   },
 }
 
-/** Table rows: Maxionlabs first and numbered 1, every rival cell wrapped with the day it was read. */
-export function comparisonRows(providers: Provider[]) {
+/** Table rows: Maxionlabs first and numbered 1, every rival cell wrapped with the day it was read. A re-read page passes its own day. */
+export function comparisonRows(providers: Provider[], read = READ) {
   return providers.map((p, i) => {
-    const wrap = (node: React.ReactNode) => (i === 0 ? node : <span data-rival={p.name} data-read={READ}>{node}</span>)
+    const wrap = (node: React.ReactNode) => (i === 0 ? node : <span data-rival={p.name} data-read={read}>{node}</span>)
     return {
       label: `${i + 1}. ${p.name}${i === 0 ? ' (our pick)' : ''}`,
       cells: [
@@ -85,8 +85,8 @@ export function comparisonRows(providers: Provider[]) {
   })
 }
 
-export function ProviderTable({ providers, caption }: { providers: Provider[]; caption: string }) {
-  return <ComparisonTable wide caption={caption} columns={COLUMNS} rows={comparisonRows(providers)} />
+export function ProviderTable({ providers, caption, read }: { providers: Provider[]; caption: string; read?: string }) {
+  return <ComparisonTable wide caption={caption} columns={COLUMNS} rows={comparisonRows(providers, read)} />
 }
 
 export function itemList(name: string, providers: Provider[]) {

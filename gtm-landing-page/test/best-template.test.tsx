@@ -47,7 +47,12 @@ describe.each([
     const text = container.querySelector('article')!.textContent ?? ''
     expect(text).toContain(`Updated ${content.updated}`)
     // A page whose rivals were all re-read later carries its own date.
-    const reviewed = ['/best/telemarketing-companies-for-insurance-agencies', '/abstrakt-alternative'].includes(path) ? '2026-12-30' : read
+    const reread: Record<string, string> = {
+      '/best/telemarketing-companies-for-insurance-agencies': '2026-12-30',
+      '/abstrakt-alternative': '2026-12-30',
+      '/best/lead-generation-companies-for-commercial-insurance': '2027-01-02',
+    }
+    const reviewed = reread[path] ?? read
     expect(text).toContain(`Sources reviewed ${reviewed}`)
     expect(content.sourcesReviewed).toBe(reviewed)
     const ld = JSON.parse(container.querySelector('script[type="application/ld+json"]')!.textContent ?? '{}')
