@@ -1,0 +1,187 @@
+{
+ "slug": "building-equipment-contractors",
+ "naics": "2382",
+ "title": "Building Equipment Contractors",
+ "data_year": 2023,
+ "pulled_at": "2026-12-14T00:32:42Z",
+ "metrics": {
+  "totals": {
+   "establishments": 202656,
+   "employees": 2381266,
+   "annual_payroll_usd": 180929253000,
+   "payroll_per_employee": 75980,
+   "employees_per_establishment": 11.8,
+   "datasets": [
+    "cbp23us",
+    "cbp23st"
+   ],
+   "query": "CBP 2023 national file, lfo '-' (all legal forms), NAICS 2382: est, emp (flag G), ap in $1,000 times 1,000; payroll per employee = ap over emp",
+   "pulled_at": "2026-12-14T00:32:42Z"
+  },
+  "size": {
+   "bands": [
+    {
+     "band": "1 to 4",
+     "establishments": 117398,
+     "pct": 57.9
+    },
+    {
+     "band": "5 to 9",
+     "establishments": 37272,
+     "pct": 18.4
+    },
+    {
+     "band": "10 to 19",
+     "establishments": 23677,
+     "pct": 11.7
+    },
+    {
+     "band": "20 to 49",
+     "establishments": 15802,
+     "pct": 7.8
+    },
+    {
+     "band": "50 to 99",
+     "establishments": 5103,
+     "pct": 2.5
+    },
+    {
+     "band": "100 to 249",
+     "establishments": 2636,
+     "pct": 1.3
+    },
+    {
+     "band": "250 to 499",
+     "establishments": 524,
+     "pct": 0.3
+    },
+    {
+     "band": "500 to 999",
+     "establishments": 179,
+     "pct": 0.1
+    },
+    {
+     "band": "1,000 or more",
+     "establishments": 65,
+     "pct": 0.0
+    }
+   ],
+   "under_20": {
+    "establishments": 178347,
+    "pct": 88.0
+   },
+   "band_20_99": {
+    "establishments": 20905,
+    "pct": 10.3
+   },
+   "band_100_plus": {
+    "establishments": 3404,
+    "pct": 1.7
+   },
+   "employment_20_99": {
+    "employees": 826218,
+    "pct": 34.7
+   },
+   "datasets": [
+    "cbp23us",
+    "cbp23st"
+   ],
+   "query": "CBP 2023 national file, NAICS 2382: establishments by employment size class (n columns, no noise flag); employment in the 20 to 99 band from e20_49 + e50_99 over emp, shown only when all three are flag G",
+   "pulled_at": "2026-12-14T00:32:42Z"
+  },
+  "states": {
+   "states_with_establishments": 51,
+   "top": [
+    {
+     "state": "CA",
+     "state_name": "California",
+     "establishments": 22665,
+     "share_pct": 11.2,
+     "employees": 259566,
+     "payroll_per_employee": 88024
+    },
+    {
+     "state": "FL",
+     "state_name": "Florida",
+     "establishments": 16414,
+     "share_pct": 8.1,
+     "employees": 173114,
+     "payroll_per_employee": 62186
+    },
+    {
+     "state": "TX",
+     "state_name": "Texas",
+     "establishments": 15820,
+     "share_pct": 7.8,
+     "employees": 223843,
+     "payroll_per_employee": 71708
+    },
+    {
+     "state": "NY",
+     "state_name": "New York",
+     "establishments": 12789,
+     "share_pct": 6.3,
+     "employees": 130290,
+     "payroll_per_employee": 82248
+    },
+    {
+     "state": "NC",
+     "state_name": "North Carolina",
+     "establishments": 7308,
+     "share_pct": 3.6,
+     "employees": 80695,
+     "payroll_per_employee": 63182
+    },
+    {
+     "state": "PA",
+     "state_name": "Pennsylvania",
+     "establishments": 7195,
+     "share_pct": 3.6,
+     "employees": 79710,
+     "payroll_per_employee": 79416
+    },
+    {
+     "state": "IL",
+     "state_name": "Illinois",
+     "establishments": 7103,
+     "share_pct": 3.5,
+     "employees": 79478,
+     "payroll_per_employee": 89838
+    },
+    {
+     "state": "NJ",
+     "state_name": "New Jersey",
+     "establishments": 6299,
+     "share_pct": 3.1,
+     "employees": 59377,
+     "payroll_per_employee": 82612
+    },
+    {
+     "state": "MA",
+     "state_name": "Massachusetts",
+     "establishments": 5868,
+     "share_pct": 2.9,
+     "employees": 59728,
+     "payroll_per_employee": 93114
+    },
+    {
+     "state": "GA",
+     "state_name": "Georgia",
+     "establishments": 5858,
+     "share_pct": 2.9,
+     "employees": 71104,
+     "payroll_per_employee": 69746
+    }
+   ],
+   "top3_pct": 27.1,
+   "datasets": [
+    "cbp23us",
+    "cbp23st"
+   ],
+   "query": "CBP 2023 state file, lfo '-', NAICS 2382: top 10 of the 50 states and DC by est; employees and payroll per employee only when the cell flag is G, else not published",
+   "pulled_at": "2026-12-14T00:32:42Z"
+  }
+ },
+ "rank_by_establishments": 6,
+ "industries_ranked": 20
+}
