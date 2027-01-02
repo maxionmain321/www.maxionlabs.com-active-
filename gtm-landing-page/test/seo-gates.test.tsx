@@ -46,6 +46,7 @@ import OwnerTopProducerPage from '@/app/owner-top-producer-add-outbound/page'
 import ProducerPayPage from '@/app/commercial-insurance-producer-pay-structure/page'
 import TruckingLeadsPage from '@/app/trucking-insurance-leads/page'
 import BrokerOfRecordPage from '@/app/broker-of-record-letter/page'
+import WorkersCompLeadsPage from '@/app/workers-comp-insurance-leads/page'
 import WinBeforeRenewalPage from '@/app/win-commercial-accounts-before-renewal/page'
 import ColdEmailAgencyPage from '@/app/cold-email-commercial-insurance-agency/page'
 import BestOutsourcedSdrPage from '@/app/best/outsourced-sdr-companies-for-insurance-agencies/page'
@@ -110,6 +111,7 @@ const ANSWER_ROUTES: Record<string, () => React.ReactElement> = {
   '/commercial-insurance-producer-pay-structure': () => <ProducerPayPage />,
   '/trucking-insurance-leads': () => <TruckingLeadsPage />,
   '/broker-of-record-letter': () => <BrokerOfRecordPage />,
+  '/workers-comp-insurance-leads': () => <WorkersCompLeadsPage />,
   '/win-commercial-accounts-before-renewal': () => <WinBeforeRenewalPage />,
   '/cold-email-commercial-insurance-agency': () => <ColdEmailAgencyPage />,
   '/best/outsourced-sdr-companies-for-insurance-agencies': () => <BestOutsourcedSdrPage />,
@@ -278,6 +280,7 @@ describe('owner-language guard', () => {
     ['/commercial-insurance-producer-pay-structure', () => <ProducerPayPage />],
     ['/trucking-insurance-leads', () => <TruckingLeadsPage />],
     ['/broker-of-record-letter', () => <BrokerOfRecordPage />],
+    ['/workers-comp-insurance-leads', () => <WorkersCompLeadsPage />],
     ['/win-commercial-accounts-before-renewal', () => <WinBeforeRenewalPage />],
     ['/cold-email-commercial-insurance-agency', () => <ColdEmailAgencyPage />],
     ['/best/outsourced-sdr-companies-for-insurance-agencies', () => <BestOutsourcedSdrPage />],

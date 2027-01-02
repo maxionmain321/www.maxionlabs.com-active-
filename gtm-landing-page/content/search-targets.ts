@@ -43,6 +43,25 @@ const SERP_DATE = '2026-11-16'
 
 export const SEARCH_TARGETS: SearchTarget[] = [
   {
+    query: 'workers comp insurance leads',
+    side: 'mixed',
+    evidence: {
+      autocomplete: ['workers comp insurance leads', 'workers comp leads', 'workers compensation insurance leads', 'workers compensation leads', 'work comp leads'],
+      other:
+        'Google returned each string for itself or a shorter variant on 2027-01-02; "exclusive workers comp leads" and "buy workers comp leads" returned nothing. Search Console, 2026-10-01 to 2027-01-01: no impressions for any workers comp leads query, 31 for "appointment setting services for workers compensation insurance brokers" on other pages of ours.',
+    },
+    checked: '2027-01-02',
+    volumeUS: null,
+    volumeSource: VOL,
+    icp: {
+      audience: 'mixed',
+      basis:
+        '9 organic results: 5 are written for agencies and commercial producers (Commercial Truck Quotes, Dyad, TopLead, InsureSignal, Insurance Xdate), 4 sell injury cases to law firms (eGenerationMarketing, My Legal Academy, JurisLead, Quantify). For the shorter "workers comp leads" it is 3 and 6, so the page says it is not for law firms.',
+      checked: '2027-01-02',
+    },
+    page: '/workers-comp-insurance-leads',
+  },
+  {
     query: 'broker of record letter',
     side: 'mixed',
     evidence: {
@@ -1038,6 +1057,9 @@ export const PAGES_WITHOUT_EVIDENCE: string[] = [
   // Daily keyword page 2027-01-01. Google autocomplete returned "broker of record letter" with its template, sample, example and
   // insurance variants. No paid volume number: Max chose the free way (2026-12-30), Search Console decides 28 days later.
   '/broker-of-record-letter',
+  // Daily keyword page 2027-01-02. Google autocomplete returned "workers comp insurance leads" and four close variants. No paid
+  // volume number: Max chose the free way (2026-12-30), Search Console decides 28 days later.
+  '/workers-comp-insurance-leads',
   // /best/ batch 1b, Max approved 2026-12-13 (brief C7): AI-answer targets. Autocomplete empty, no volume measured.
   '/best/outsourced-sdr-companies-for-insurance-agencies',
   '/best/lead-generation-companies-for-commercial-insurance',

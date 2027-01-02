@@ -30,6 +30,7 @@ import { PAGE as producerPay } from '@/content/answers/commercial-insurance-prod
 import { PAGE as winBeforeRenewal } from '@/content/answers/win-commercial-accounts-before-renewal'
 import { PAGE as truckingLeads } from '@/content/answers/trucking-insurance-leads'
 import { PAGE as brokerOfRecord } from '@/content/answers/broker-of-record-letter'
+import { PAGE as workersCompLeads } from '@/content/answers/workers-comp-insurance-leads'
 import { PAGE as coldEmailAgency } from '@/content/answers/cold-email-commercial-insurance-agency'
 import { PAGE as bestOutsourcedSdr } from '@/content/answers/best-outsourced-sdr-companies'
 import { PAGE as bestLeadGeneration } from '@/content/answers/best-lead-generation-companies-commercial-insurance'
@@ -92,7 +93,7 @@ export const STATIC_PAGES: SitePage[] = [
 ]
 
 /** Answer pages own their metadata in content/answers/<route>.tsx; listed here in priority order. */
-export const ANSWER_PAGES: SitePage[] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation, costPerMeeting, appointmentGlossary, targetList, pilot, vaCalling, benefitsProspecting, prospectingIncumbent, ownerTopProducer, leadOrchardAlternative, qcsAlternative, aptixAlternative, producerPay, winBeforeRenewal, coldEmailAgency, setsAndShowsAlternative, bestOutsourcedSdr, bestLeadGeneration, truckingLeads, brokerOfRecord, ...BEST_PAGES.map((b) => b.PAGE)]
+export const ANSWER_PAGES: SitePage[] = [appointmentSetting, hireProducer, leads, stoppedGrowing, abstrakt, bestCompanies, valuation, outsourcedSdr, cfeAlternative, leadsurexAlternative, getInsureLeadsAlternative, workersComp, producerValidation, costPerMeeting, appointmentGlossary, targetList, pilot, vaCalling, benefitsProspecting, prospectingIncumbent, ownerTopProducer, leadOrchardAlternative, qcsAlternative, aptixAlternative, producerPay, winBeforeRenewal, coldEmailAgency, setsAndShowsAlternative, bestOutsourcedSdr, bestLeadGeneration, truckingLeads, brokerOfRecord, workersCompLeads, ...BEST_PAGES.map((b) => b.PAGE)]
 
 /** The /results hub first, then one row per case study, from the same data the pages render. */
 export const RESULTS_PAGES: SitePage[] = [RESULTS_HUB, ...caseStudyPages()]

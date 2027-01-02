@@ -23,7 +23,7 @@ import { ComparisonTable, type AnswerPageProps } from '@/components/answer/Answe
  */
 
 export const PUBLISHED = '2026-12-05'
-export const UPDATED = '2026-12-19'
+export const UPDATED = '2027-01-02'
 
 export const PAGE: SitePage = {
   path: '/cold-email-commercial-insurance-agency',
@@ -99,7 +99,11 @@ export const CONTENT: AnswerPageProps = {
         <>
           <p>
             The list decides more than the copy does. Pick the classes your carriers write, the counties your producers cover,
-            and a size that clears your premium floor. Then email the owner, the person who signs.
+            and a size that clears your premium floor. Then email the owner, the person who signs. For comp, a few states give away{' '}
+            <a href="/workers-comp-insurance-leads" className={LINK}>
+              lists with the policy end date
+            </a>
+            .
           </p>
           <p>
             Renewal timing is the best reason to email. Treat a renewal date on a list as a guess and ask the owner. Two or

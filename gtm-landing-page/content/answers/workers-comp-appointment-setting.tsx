@@ -19,7 +19,7 @@ import { ComparisonTable, type AnswerPageProps } from '@/components/answer/Answe
  */
 
 export const PUBLISHED = '2026-11-30'
-export const UPDATED = '2026-12-15'
+export const UPDATED = '2027-01-02'
 
 export const PAGE: SitePage = {
   path: '/workers-comp-appointment-setting',
@@ -64,7 +64,11 @@ export const CONTENT: AnswerPageProps = {
           </p>
           <p>
             Where the date comes from matters. Treat any renewal date on a list as a guess until the owner says it out
-            loud.
+            loud. Some states publish those dates for free, and I listed four with what&apos;s in each file on{' '}
+            <a href="/workers-comp-insurance-leads" className={LINK}>
+              workers comp insurance leads
+            </a>
+            .
           </p>
         </>
       ),
